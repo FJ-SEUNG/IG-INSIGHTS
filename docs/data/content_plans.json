@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-11-28T07:33:15.515768",
+  "last_updated": "2026-11-29T03:45:01.971151",
   "plans": [
+    {
+      "id": "plan_dfa99572",
+      "created_at": "2026-11-29T03:44:59.970969",
+      "category": "hotplace",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "エースコック「スープを食べる。特濃鶏白湯麺」発売。どろりと旨い超特濃系ラーメン",
+        "url": "https://gourmet.watch.impress.co.jp/docs/news/2157738.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 편의점 신상 컵라면, 진한 닭 육수의 풍미를 그대로!"
+      },
+      "content": {
+        "thumbnail_title": "🍜일본 편의점 신상 컵라면 출시!",
+        "cards": [
+          {
+            "title": "신상 컵라면 출시!",
+            "content": "12월 14일, 에이스코크에서 '스프를 먹는다. 특농 닭백탕면'을 출시합니다. 진하고 걸쭉한 닭 육수의 깊은 맛을 느낄 수 있는 컵라면입니다.",
+            "alt_text": "일본 편의점 진열대에 놓인 에이스코크 특농 닭백탕면 컵라면 이미지"
+          },
+          {
+            "title": "가격은?",
+            "content": "가격은 세금 별도 298엔 전후입니다. 편의점에서 쉽게 구매 가능하며, 따뜻한 한 끼 식사로 제격입니다.",
+            "alt_text": "컵라면 가격표와 함께 보이는 컵라면 이미지"
+          },
+          {
+            "title": "진한 닭 육수",
+            "content": "엄선된 닭 육수를 오랜 시간 끓여내 깊고 진한 풍미를 자랑합니다. 쌀쌀한 날씨에 몸을 녹여줄 따뜻한 국물 요리로 추천합니다.",
+            "alt_text": "김이 모락모락 나는 컵라면 국물 클로즈업 이미지"
+          },
+          {
+            "title": "간편하게 즐겨요",
+            "content": "뜨거운 물만 부으면 완성되는 간편함! 일본 여행 중 빠르고 든든하게 식사하고 싶을 때 편의점에서 찾아보세요.",
+            "alt_text": "뜨거운 물을 붓는 손과 컵라면 이미지"
+          },
+          {
+            "title": "꿀팁!",
+            "content": "개인 취향에 따라 후추나 고추기름을 살짝 추가하면 더욱 풍성한 맛을 즐길 수 있습니다. 편의점 신상 컵라면으로 일본 미식 경험을 더해보세요!",
+            "alt_text": "컵라면 위에 후추를 뿌리는 모습 또는 고추기름을 추가하는 모습 이미지"
+          }
+        ],
+        "caption": "일본 여행 중 편의점 털이 필수! 🍜\n12월 14일, 에이스코크에서 '특농 닭백탕면'이 출시됩니다! \n진하고 걸쭉한 닭 육수의 깊은 풍미를 298엔(세금 별도)에 즐겨보세요.\n쌀쌀한 일본 날씨에 따뜻한 한 끼로 딱! 편의점에서 꼭 찾아보세요!\n\n#일본여행 #편의점신상 #컵라면 #에이스코크 #닭백탕면 #일본편의점 #신상품 #일본맛집 #간편식 #여행꿀팁 #플라잉재팬 #일본식품 #먹스타그램 #여행에미치다 #일본생활",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#편의점신상",
+          "#컵라면",
+          "#에이스코크",
+          "#특농닭백탕면",
+          "#일본편의점",
+          "#신상품",
+          "#일본맛집",
+          "#간편식",
+          "#여행꿀팁",
+          "#일본식품",
+          "#먹스타그램",
+          "#여행에미치다",
+          "#일본생활"
+        ],
+        "alt_texts": [
+          "일본 편의점 진열대에 놓인 에이스코크 특농 닭백탕면 컵라면 이미지",
+          "컵라면 가격표와 함께 보이는 컵라면 이미지",
+          "김이 모락모락 나는 컵라면 국물 클로즈업 이미지",
+          "뜨거운 물을 붓는 손과 컵라면 이미지",
+          "컵라면 위에 후추를 뿌리는 모습 또는 고추기름을 추가하는 모습 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행을 계획 중이거나 현재 일본에 체류 중인 한국인 여행자 / 최적 게시 시간: 오후 6시~8시 (저녁 식사 시간대) / 기대 반응: 신상 정보에 대한 관심, 편의점 방문 욕구 자극, 댓글을 통한 정보 공유 / 이 콘텐츠의 강점: 시의성 있는 편의점 신상 정보, 구체적인 가격 및 출시일 명시, 한국인이 선호하는 맛 (닭백탕면)",
+      "image": {
+        "keyword": "japanese convenience store new cup noodle, ace cook tokunou chintanmen, rich chicken broth ramen",
+        "unsplash_url": "https://unsplash.com/s/photos/japanese-convenience-store-new-cup-noodle,-ace-cook-tokunou-chintanmen,-rich-chicken-broth-ramen",
+        "pexels_url": "https://www.pexels.com/search/japanese%20convenience%20store%20new%20cup%20noodle,%20ace%20cook%20tokunou%20chintanmen,%20rich%20chicken%20broth%20ramen/"
+      }
+    },
+    {
+      "id": "plan_8ba95de4",
+      "created_at": "2026-11-29T03:44:50.679449",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "Yogibo、ぴよりん・イコちゃんのスクイーズを製作へ　クラファンの返礼品として",
+        "url": "https://www.traicy.com/posts/20261129389871/",
+        "date": "Sun, 29 Nov 2026 00:15:37 +0000"
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "인기 캐릭터 굿즈, 놓치면 후회할 한정판 득템 찬스!"
+      },
+      "content": {
+        "thumbnail_title": "✨이코짱&삐요린 굿즈✨",
+        "cards": [
+          {
+            "title": "새로운 굿즈 출시!",
+            "content": "Yogibo와 JR이 협력하여 '삐요린'과 '카모노하시의 이코짱' 스퀴즈를 제작합니다. 귀여운 캐릭터 굿즈를 만나보세요!",
+            "alt_text": "삐요린과 이코짱 캐릭터가 그려진 굿즈 이미지"
+          },
+          {
+            "title": "크라우드 펀딩",
+            "content": "이 굿즈들은 크라우드 펀딩의 리워드로 제공될 예정입니다. 펀딩 참여 기회를 놓치지 마세요!",
+            "alt_text": "크라우드 펀딩 관련 이미지"
+          },
+          {
+            "title": "JR 서일본/도카이",
+            "content": "JR 서일본과 JR 도카이의 협력으로 탄생한 특별한 굿즈입니다. 여행 중 특별한 기념품이 될 거예요.",
+            "alt_text": "JR 서일본 및 JR 도카이 로고 이미지"
+          },
+          {
+            "title": "한정판 굿즈",
+            "content": "이 굿즈는 한정 수량으로 제작될 가능성이 높습니다. 희소성 있는 아이템을 득템할 기회입니다!",
+            "alt_text": "한정판 굿즈임을 나타내는 이미지"
+          },
+          {
+            "title": "구매 팁",
+            "content": "펀딩 기간 및 참여 방법을 미리 확인하세요. 일본 현지에서만 구매 가능한 굿즈일 수 있으니, 관련 정보를 주시하는 것이 좋습니다.",
+            "alt_text": "여행 중 굿즈를 구매하는 사람의 이미지"
+          }
+        ],
+        "caption": "일본 여행 중 귀여운 캐릭터 굿즈를 찾고 있다면 주목! 🐥🐤 JR 서일본 & JR 도카이가 Yogibo와 함께 '삐요린'과 '이코짱' 스퀴즈를 출시합니다. 💖 크라우드 펀딩 리워드로 만날 수 있는 한정판 굿즈! 여행 기념품으로 딱이겠죠? ✨\n\n#일본여행 #플라잉재팬 #이코짱 #삐요린 #JR서일본 #JR도카이 #굿즈 #한정판 #일본기념품 #여행스타그램 #일본직구 #크라우드펀딩 #캐릭터굿즈 #여행꿀팁 #일본쇼핑",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#이코짱",
+          "#삐요린",
+          "#JR서일본",
+          "#JR도카이",
+          "#굿즈",
+          "#한정판",
+          "#일본기념품",
+          "#여행스타그램",
+          "#일본직구",
+          "#크라우드펀딩",
+          "#캐릭터굿즈",
+          "#여행꿀팁",
+          "#일본쇼핑"
+        ],
+        "alt_texts": [
+          "삐요린과 이코짱 캐릭터가 그려진 굿즈 이미지",
+          "크라우드 펀딩 관련 이미지",
+          "JR 서일본 및 JR 도카이 로고 이미지",
+          "한정판 굿즈임을 나타내는 이미지",
+          "여행 중 굿즈를 구매하는 사람의 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 귀여운 캐릭터 굿즈에 관심 있는 20-30대 여성 여행자 / 최적 게시 시간: 평일 오후 6-8시 / 기대 반응: 높은 관심과 공유, 펀딩 참여 문의 / 이 콘텐츠의 강점: 인기 캐릭터와 콜라보, 한정판 희소성, 여행 중 득템 가능성",
+      "image": {
+        "keyword": "Piyolin and Iko-chan squishy toys, Yogibo collaboration, JR West, JR Central, limited edition merchandise, crowdfunding reward, Japan travel souvenir",
+        "unsplash_url": "https://unsplash.com/s/photos/Piyolin-and-Iko-chan-squishy-toys,-Yogibo-collaboration,-JR-West,-JR-Central,-limited-edition-merchandise,-crowdfunding-reward,-Japan-travel-souvenir",
+        "pexels_url": "https://www.pexels.com/search/Piyolin%20and%20Iko-chan%20squishy%20toys,%20Yogibo%20collaboration,%20JR%20West,%20JR%20Central,%20limited%20edition%20merchandise,%20crowdfunding%20reward,%20Japan%20travel%20souvenir/"
+      }
+    },
     {
       "id": "plan_0b1250b2",
       "created_at": "2026-11-28T07:33:13.515644",
@@ -923,160 +1077,6 @@
         "keyword": "Tokyo DisneySea 25th anniversary merchandise, Imagining the Magic, blanket, tote bag, Masashi Asada",
         "unsplash_url": "https://unsplash.com/s/photos/Tokyo-DisneySea-25th-anniversary-merchandise,-Imagining-the-Magic,-blanket,-tote-bag,-Masashi-Asada",
         "pexels_url": "https://www.pexels.com/search/Tokyo%20DisneySea%2025th%20anniversary%20merchandise,%20Imagining%20the%20Magic,%20blanket,%20tote%20bag,%20Masashi%20Asada/"
-      }
-    },
-    {
-      "id": "plan_a408fce0",
-      "created_at": "2026-11-25T08:16:08.277437",
-      "category": "tips",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "ホテルミラコスタ、国内ディズニー初の「ダッフィー＆フレンズ」常設ルームが誕生。宿泊予約は2027年1月開始",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2159013.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "디즈니 덕후들 주목! 호텔 미라코스타에 역대급 다키마쿠라룸이 생긴대요!"
-      },
-      "content": {
-        "thumbnail_title": "미라코스타 🏨 다키마쿠라룸 💖",
-        "cards": [
-          {
-            "title": "새로운 룸 오픈!",
-            "content": "도쿄 디즈니씨 호텔 미라코스타에 '다키마쿠라 & 프렌즈' 테마룸이 드디어 상설 오픈합니다.  호텔 최초로 선보이는 특별한 룸이에요.",
-            "alt_text": "호텔 미라코스타 외관 이미지"
-          },
-          {
-            "title": "오픈일",
-            "content": "2027년 5월 12일부터 투숙이 가능하며, 2027년 1월 12일 오전 11시부터 예약 접수를 시작합니다.",
-            "alt_text": "캘린더에 2027년 1월 12일 표시된 이미지"
-          },
-          {
-            "title": "예약 팁!",
-            "content": "인기가 매우 높을 것으로 예상되니, 예약 시작일과 시간을 꼭 기억해두세요!  놓치면 아쉬울 거예요.",
-            "alt_text": "알람 시계 이미지"
-          },
-          {
-            "title": "숙박 요금",
-            "content": "현재 숙박 요금은 미정입니다.  예약 오픈 시점에 공개될 예정이니 계속 주시해주세요!",
-            "alt_text": "물음표와 함께 표시된 가격 태그 이미지"
-          },
-          {
-            "title": "꿀팁",
-            "content": "다키마쿠라 & 프렌즈를 좋아하는 팬이라면 절대 놓칠 수 없는 기회!  지금부터 여행 계획을 세워보는 건 어떨까요?",
-            "alt_text": "다키마쿠라 캐릭터들이 귀엽게 그려진 이미지"
-          }
-        ],
-        "caption": "💖 디즈니 팬이라면 주목! 💖\n도쿄 디즈니씨 호텔 미라코스타에 '다키마쿠라 & 프렌즈' 테마룸이 2027년 5월 12일 상설 오픈합니다!\n\n✨ 예약 시작: 2027년 1월 12일 오전 11시\n✨ 투숙 시작: 2027년 5월 12일\n\n지금부터 여행 계획 세우고 2027년 1월 12일을 꼭 기억하세요!  \n\n#일본여행 #도쿄디즈니씨 #호텔미라코스타 #다키마쿠라 #디즈니덕후",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#도쿄디즈니씨",
-          "#호텔미라코스타",
-          "#다키마쿠라",
-          "#다키마쿠라프렌즈",
-          "#디즈니",
-          "#일본숙소",
-          "#테마룸",
-          "#디즈니랜드",
-          "#디즈니호텔",
-          "#일본여행정보",
-          "#여행스타그램",
-          "#2027년여행",
-          "#일본"
-        ],
-        "alt_texts": [
-          "호텔 미라코스타 외관 이미지",
-          "캘린더에 2027년 1월 12일 표시된 이미지",
-          "알람 시계 이미지",
-          "물음표와 함께 표시된 가격 태그 이미지",
-          "다키마쿠라 캐릭터들이 귀엽게 그려진 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 도쿄 디즈니씨 방문 예정인 디즈니 팬, 다키마쿠라 & 프렌즈 팬 / 최적 게시 시간: 여행 계획 시즌인 3~6개월 전, 또는 예약 오픈 시점에 맞춰 / 기대 반응: 높은 관심과 공유, 예약 문의 / 이 콘텐츠의 강점: 희소성 높은 최신 정보, 특정 팬층을 확실히 공략",
-      "image": {
-        "keyword": "Tokyo DisneySea Hotel MiraCosta Duffy and Friends room",
-        "unsplash_url": "https://unsplash.com/s/photos/Tokyo-DisneySea-Hotel-MiraCosta-Duffy-and-Friends-room",
-        "pexels_url": "https://www.pexels.com/search/Tokyo%20DisneySea%20Hotel%20MiraCosta%20Duffy%20and%20Friends%20room/"
-      }
-    },
-    {
-      "id": "plan_5cb28691",
-      "created_at": "2026-11-25T08:16:02.999138",
-      "category": "tips",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "カファレル「Suicaのペンギン」をかたどった缶入りチョコレート、東京駅で本日13時から再販スタート",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2159060.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본에서만 만날 수 있는 귀여운 'Suica 펭귄' 한정판 초콜릿 득템 찬스!"
-      },
-      "content": {
-        "thumbnail_title": "🐧Suica펭귄 초콜릿 재입고🐧",
-        "cards": [
-          {
-            "title": "한정판 굿즈",
-            "content": "이탈리아 명품 초콜릿 브랜드 '카파렐'과 'Suica 펭귄'이 만난 특별한 콜라보 상품을 만나보세요.",
-            "alt_text": "Suica 펭귄이 그려진 카파렐 초콜릿 캔 이미지"
-          },
-          {
-            "title": "재입고 소식",
-            "content": "많은 사랑을 받았던 'Suica 펭귄 피콜로 캔'이 11월 25일 오후 1시부터 다시 판매됩니다. 놓치지 마세요!",
-            "alt_text": "초콜릿 캔 재입고를 알리는 안내문 이미지"
-          },
-          {
-            "title": "가격 정보",
-            "content": "가격은 1,868엔입니다. 소중한 사람에게 선물하거나 여행 기념품으로 딱이에요.",
-            "alt_text": "초콜릿 캔 가격 정보가 표시된 이미지"
-          },
-          {
-            "title": "구매 장소",
-            "content": "JR 도쿄역 개찰구 내 '카파렐 그란스타 도쿄점'에서만 구매 가능합니다.",
-            "alt_text": "도쿄역 카파렐 매장 위치를 안내하는 지도 이미지"
-          },
-          {
-            "title": "꿀팁",
-            "content": "인기가 많아 조기 품절될 수 있으니, 도쿄역 방문 시 바로 달려가세요! ✈️",
-            "alt_text": "서둘러 구매하라는 의미의 달리는 펭귄 이미지"
-          }
-        ],
-        "caption": "✈️일본 여행 필수 쇼핑템!✈️\n\n귀염뽀짝 'Suica 펭귄' X 명품 초콜릿 '카파렐'의 만남!\n\n✨'Suica 펭귄 피콜로 캔'✨이 11월 25일 오후 1시, JR 도쿄역에서 재입고됩니다!\n\n가격: 1,868엔\n구매처: 카파렐 그란스타 도쿄점 (JR 도쿄역 개찰구 내)\n\n사랑스러운 펭귄 캔에 담긴 달콤한 초콜릿으로 일본 여행의 추억을 더해보세요! 🎁\n\n#일본여행 #도쿄여행 #Suica펭귄 #카파렐 #일본기념품 #도쿄역 #한정판",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#도쿄여행",
-          "#Suica펭귄",
-          "#카파렐",
-          "#일본한정",
-          "#일본쇼핑",
-          "#도쿄역",
-          "#일본기념품",
-          "#초콜릿",
-          "#여행정보",
-          "#여행필수템",
-          "#일본디저트",
-          "#도쿄쇼핑",
-          "#여행꿀팁"
-        ],
-        "alt_texts": [
-          "Suica 펭귄이 그려진 카파렐 초콜릿 캔 이미지",
-          "초콜릿 캔 재입고를 알리는 안내문 이미지",
-          "초콜릿 캔 가격 정보가 표시된 이미지",
-          "도쿄역 카파렐 매장 위치를 안내하는 지도 이미지",
-          "서둘러 구매하라는 의미의 달리는 펭귄 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 도쿄 여행 예정인 2040 한국인 / 최적 게시 시간: 오후 6시 ~ 9시 / 기대 반응: 구매 인증샷, 정보 공유 댓글, 저장 / 이 콘텐츠의 강점: 귀여운 캐릭터와 명품 브랜드의 콜라보로 희소성 높음, 구체적인 구매 정보 제공",
-      "image": {
-        "keyword": "Caffarel Suica Penguin chocolate can Tokyo Station",
-        "unsplash_url": "https://unsplash.com/s/photos/Caffarel-Suica-Penguin-chocolate-can-Tokyo-Station",
-        "pexels_url": "https://www.pexels.com/search/Caffarel%20Suica%20Penguin%20chocolate%20can%20Tokyo%20Station/"
       }
     }
   ]
