@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-11-30T04:14:00.792013",
+  "last_updated": "2026-11-30T07:56:41.905082",
   "plans": [
+    {
+      "id": "plan_05bec3e7",
+      "created_at": "2026-11-30T07:56:39.904854",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "JAL×宝島社「お財布機能付きスマホショルダー」が60％オフに！　パスポートや航空券もガバッと開いて取り出しやすい",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2160500.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 여행 필수템! JAL 스마트폰 숄더백 60% 할인 득템 찬스!"
+      },
+      "content": {
+        "thumbnail_title": "✈️JAL 스마트폰 숄더 60% OFF!",
+        "cards": [
+          {
+            "title": "파격 할인!",
+            "content": "JAL과 宝島社가 협업한 'JAL 생각 스마트폰 숄더BOOK'이 블랙프라이데이 세일 기간 동안 60% 할인된 1751엔(정가 4378엔)에 판매됩니다. 여행 필수템을 저렴하게 구매할 절호의 기회!",
+            "alt_text": "JAL 스마트폰 숄더백 할인 정보 카드"
+          },
+          {
+            "title": "실용성 최고!",
+            "content": "지갑 기능이 포함된 스마트폰 숄더백으로, 여권, 항공권 등 여행 서류를 간편하게 수납하고 꺼낼 수 있도록 디자인되었습니다. 통장, 카드 등도 넉넉하게 보관 가능해요.",
+            "alt_text": "스마트폰 숄더백 내부 수납 공간 이미지"
+          },
+          {
+            "title": "특별 판매 기간",
+            "content": "이 특별 할인은 12월 11일 오전 11시까지만 진행됩니다. 기간을 놓치지 마세요!",
+            "alt_text": "할인 기간 안내 카드"
+          },
+          {
+            "title": "구매 방법",
+            "content": "宝島チャンネル 공식 EC 사이트에서 구매 가능합니다. 지금 바로 접속해서 득템하세요!",
+            "alt_text": "구매처 안내 카드"
+          },
+          {
+            "title": "여행 꿀팁!",
+            "content": "일본 여행 시 소지품을 안전하고 편리하게 보관하는 것이 중요해요. 특히 중요한 서류나 현금을 한 곳에 보관할 수 있는 스마트폰 숄더백은 여행의 피로를 덜어줄 수 있습니다. JAL 숄더백으로 스마트한 여행을 준비해보세요!",
+            "alt_text": "여행 중 스마트폰 숄더백을 사용하는 모습"
+          }
+        ],
+        "caption": "✈️ 일본 여행 필수템 득템 찬스! JAL과 宝島社가 선보이는 'JAL 생각 스마트폰 숄더BOOK'이 60% 할인된 가격으로 판매 중이에요! 🤩\n\n✨ 1751엔 (정가 4378엔) 파격 할인!\n✨ 지갑, 여권, 항공권 등 수납 OK!\n✨ 12월 11일 오전 11시까지만!\n\n여행 필수템, 지금 바로 宝島チャンネル에서 확인하세요! 👇\n\n#일본여행 #JAL #스마트폰숄더백 #여행필수템 #블랙프라이데이 #할인정보 #일본쇼핑 #여행준비 #꿀팁 #득템 #플라잉재팬",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#JAL",
+          "#일본쇼핑",
+          "#여행필수템",
+          "#블랙프라이데이",
+          "#할인정보",
+          "#스마트폰숄더백",
+          "#여행꿀팁",
+          "#일본여행준비",
+          "#득템찬스",
+          "#宝島社",
+          "#일본여행스타그램",
+          "#여행스타그램",
+          "#일본"
+        ],
+        "alt_texts": [
+          "JAL 스마트폰 숄더백 할인 정보 카드",
+          "스마트폰 숄더백 내부 수납 공간 이미지",
+          "할인 기간 안내 카드",
+          "구매처 안내 카드",
+          "여행 중 스마트폰 숄더백을 사용하는 모습"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행을 계획 중인 20-40대 한국인 / 최적 게시 시간: 평일 저녁 7-9시, 주말 오후 2-5시 / 기대 반응: 정보 공유 및 구매 문의 증가 / 이 콘텐츠의 강점: 실질적인 할인 정보와 여행 편의성을 결합하여 구매 욕구 자극",
+      "image": {
+        "keyword": "JAL smartphone shoulder bag, Japan travel essentials, Black Friday sale, travel accessories",
+        "unsplash_url": "https://unsplash.com/s/photos/JAL-smartphone-shoulder-bag,-Japan-travel-essentials,-Black-Friday-sale,-travel-accessories",
+        "pexels_url": "https://www.pexels.com/search/JAL%20smartphone%20shoulder%20bag,%20Japan%20travel%20essentials,%20Black%20Friday%20sale,%20travel%20accessories/"
+      }
+    },
+    {
+      "id": "plan_61afc977",
+      "created_at": "2026-11-30T07:56:34.583024",
+      "category": "event",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "横浜花博、会場内の飲食・物販ラインアップ決定。ニューオータニ/ハイジカフェなど全エリア45店舗まとめ",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2160533.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "2027년 요코하마에서 열리는 국제원예박람회! 벌써부터 45개 맛집/카페 라인업 공개! 🤤"
+      },
+      "content": {
+        "thumbnail_title": "🌸2027 요코하마 박람회 45곳 맛집!",
+        "cards": [
+          {
+            "title": "박람회 정보",
+            "content": "2027 국제원예박람회가 2027년 11월 30일에 개최 100일 전을 맞아, 박람회장 내 45개 식음료 및 상품 판매점 라인업을 공개했습니다.",
+            "alt_text": "2027 국제원예박람회 개최 예정지 풍경"
+          },
+          {
+            "title": "주요 참여 브랜드",
+            "content": "뉴오타니 호텔의 레스토랑과 하이디 카페 등 유명 브랜드들이 입점 예정입니다. 다양한 미식 경험을 기대해도 좋습니다.",
+            "alt_text": "뉴오타니 호텔 로고와 하이디 카페 이미지"
+          },
+          {
+            "title": "다양한 즐길 거리",
+            "content": "식음료뿐만 아니라 다양한 상품 판매점도 함께 운영될 예정이니, 쇼핑까지 알차게 즐길 수 있습니다.",
+            "alt_text": "다양한 기념품과 상품들이 진열된 모습"
+          },
+          {
+            "title": "미리 준비하세요!",
+            "content": "2027년에 열리는 대규모 행사인 만큼, 미리 정보를 알아두면 더욱 알찬 여행 계획이 가능합니다.",
+            "alt_text": "여행 계획을 세우는 사람의 모습"
+          },
+          {
+            "title": "여행 꿀팁",
+            "content": "현재는 2027년 행사 정보이지만, 요코하마는 언제 방문해도 매력적인 도시입니다. 맛집, 쇼핑, 볼거리 가득한 요코하마 여행 계획해보세요!",
+            "alt_text": "요코하마의 아름다운 야경 사진"
+          }
+        ],
+        "caption": "2027년 요코하마에서 열리는 국제원예박람회! 🌸\n벌써부터 45개에 달하는 맛집, 카페, 상품 판매점 라인업이 공개되었습니다! 🤤\n뉴오타니 호텔, 하이디 카페 등 유명 브랜드들이 참여 예정이라고 하니, 미식과 쇼핑을 동시에 즐길 수 있는 기회!\n\n아직 먼 이야기지만, 요코하마 여행을 계획 중이라면 꼭 참고하세요! 😉\n\n#일본여행 #플라잉재팬 #요코하마 #국제원예박람회 #일본맛집 #일본카페 #요코하마여행 #여행정보 #2027년 #미식여행 #쇼핑 #여행꿀팁 #일본축제 #박람회 #해외여행",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#요코하마",
+          "#국제원예박람회",
+          "#일본맛집",
+          "#일본카페",
+          "#요코하마여행",
+          "#여행정보",
+          "#2027년",
+          "#미식여행",
+          "#쇼핑",
+          "#여행꿀팁",
+          "#일본축제",
+          "#박람회",
+          "#해외여행"
+        ],
+        "alt_texts": [
+          "2027 국제원예박람회 개최 예정지 풍경",
+          "뉴오타니 호텔 로고와 하이디 카페 이미지",
+          "다양한 기념품과 상품들이 진열된 모습",
+          "여행 계획을 세우는 사람의 모습",
+          "요코하마의 아름다운 야경 사진"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행을 계획 중이거나 관심 있는 20-40대 한국인 / 최적 게시 시간: 화요일, 목요일 18시~20시 / 기대 반응: 정보 공유 및 저장, 댓글 문의 / 이 콘텐츠의 강점: 미래의 대규모 행사에 대한 선제적 정보 제공으로 화제성 확보",
+      "image": {
+        "keyword": "Yokohama International Garden Expo 2027 food and shopping lineup",
+        "unsplash_url": "https://unsplash.com/s/photos/Yokohama-International-Garden-Expo-2027-food-and-shopping-lineup",
+        "pexels_url": "https://www.pexels.com/search/Yokohama%20International%20Garden%20Expo%202027%20food%20and%20shopping%20lineup/"
+      }
+    },
     {
       "id": "plan_bdfa50bf",
       "created_at": "2026-11-30T04:13:58.791855",
@@ -923,160 +1077,6 @@
         "keyword": "Hello Kitty kippis mini shoulder bag, Japan shopping, Black Friday sale",
         "unsplash_url": "https://unsplash.com/s/photos/Hello-Kitty-kippis-mini-shoulder-bag,-Japan-shopping,-Black-Friday-sale",
         "pexels_url": "https://www.pexels.com/search/Hello%20Kitty%20kippis%20mini%20shoulder%20bag,%20Japan%20shopping,%20Black%20Friday%20sale/"
-      }
-    },
-    {
-      "id": "plan_cc3136a4",
-      "created_at": "2026-11-26T08:01:39.291180",
-      "category": "event",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "宝島社「スヌーピー」75周年パフバッグが半額に！　巾着/トート/リュックの3WAY、軽くてボリューミーなお出かけサイズ",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2159533.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "스누피 75주년 기념 한정판 가방, 지금 50% 할인 찬스!"
-      },
-      "content": {
-        "thumbnail_title": "💖스누피 75주년 득템 찬스!💖",
-        "cards": [
-          {
-            "title": "반값 할인!",
-            "content": "宝島社에서 스누피 75주년 기념 3WAY 패프백을 50% 할인된 가격인 1920엔에 판매 중입니다. (정상가 3839엔)",
-            "alt_text": "스누피 3WAY 패프백 할인 정보"
-          },
-          {
-            "title": "기간 한정",
-            "content": "블랙프라이데이 세일의 일환으로 진행되며, 할인 기간은 12월 11일 오전 11시까지입니다.",
-            "alt_text": "할인 기간 표시"
-          },
-          {
-            "title": "3WAY 활용",
-            "content": "이번 한정판은 巾着(주머니), 토트백, 백팩으로 3가지 스타일로 연출 가능한 실용적인 디자인입니다.",
-            "alt_text": "스누피 가방 3가지 스타일"
-          },
-          {
-            "title": "가볍고 넉넉",
-            "content": "가볍지만 넉넉한 수납 공간을 자랑하며, 외출 시 필요한 소지품을 충분히 담을 수 있습니다.",
-            "alt_text": "스누피 가방 수납력"
-          },
-          {
-            "title": "구매는 여기서!",
-            "content": "宝島社 공식 EC 사이트인 宝島チャンネル에서 구매 가능합니다. 지금 바로 확인해보세요!",
-            "alt_text": "구매처 정보"
-          }
-        ],
-        "caption": "🇯🇵 스누피 팬 주목! 🇯🇵\n스누피 75주년 기념 3WAY 패프백이 50% 할인된 가격으로 나왔어요!\n\n✨ 1920엔 (정상가 3839엔)\n✨ 12월 11일 오전 11시까지!\n✨ 巾着, 토트, 백팩 3가지 스타일!\n\n가볍고 넉넉한 수납으로 여행 필수템으로 딱! 💖\n宝島社 공식 EC 사이트에서 절찬 판매 중이니 서둘러 득템하세요!\n\n#일본여행 #플라잉재팬 #스누피 #득템찬스 #일본쇼핑 #한정판 #할인정보 #여행준비",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#스누피",
-          "#스누피가방",
-          "#일본쇼핑",
-          "#쇼핑찬스",
-          "#일본직구",
-          "#여행필수템",
-          "#할인정보",
-          "#한정판",
-          "#宝島社",
-          "#블랙프라이데이",
-          "#일본여행준비",
-          "#스누피75주년",
-          "#일본여행꿀팁"
-        ],
-        "alt_texts": [
-          "스누피 3WAY 패프백 할인 정보",
-          "할인 기간 표시",
-          "스누피 가방 3가지 스타일",
-          "스누피 가방 수납력",
-          "구매처 정보"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중인 20-40대 여성 / 최적 게시 시간: 오후 7-9시 / 기대 반응: 높은 참여율 (구매 문의, 정보 공유) / 이 콘텐츠의 강점: 강력한 할인율, 인기 캐릭터와의 콜라보, 실용적인 아이템",
-      "image": {
-        "keyword": "snoopy 75th anniversary 3way puff bag half price japan",
-        "unsplash_url": "https://unsplash.com/s/photos/snoopy-75th-anniversary-3way-puff-bag-half-price-japan",
-        "pexels_url": "https://www.pexels.com/search/snoopy%2075th%20anniversary%203way%20puff%20bag%20half%20price%20japan/"
-      }
-    },
-    {
-      "id": "plan_b41ccca3",
-      "created_at": "2026-11-26T08:01:29.933676",
-      "category": "transport",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "年末年始に夜行新幹線「東海道ルミエールエクスプレス」運行。東京～新大阪の上下2本、新たに1人席とグループ席すみ分け",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2159562.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "연말연시 특별 야간 신칸센 운행! 도쿄-신오사카 이동 시간을 아껴주는 꿀팁!"
-      },
-      "content": {
-        "thumbnail_title": "✨연말연시 야간 신칸센✨",
-        "cards": [
-          {
-            "title": "특별 열차 운행",
-            "content": "연말연시 기간, 도쿄-신오사카 구간에 특별 야간 신칸센 '도카이도 루미에르 익스프레스'가 운행됩니다. 밤에 출발하여 다음 날 아침 도착하는 특별 편성입니다.",
-            "alt_text": "도카이도 신칸센 야간 열차 운행 안내"
-          },
-          {
-            "title": "운행 구간 및 편수",
-            "content": "도쿄 출발 신오사카행 1편, 신오사카 출발 도쿄행 1편, 총 상하행 2편이 운행될 예정입니다.",
-            "alt_text": "도쿄, 신오사카 간 신칸센 운행 노선도"
-          },
-          {
-            "title": "좌석 구분",
-            "content": "이번 특별 열차는 1인석과 그룹석으로 좌석이 구분되어 운영될 예정입니다. 여행 스타일에 맞춰 좌석 선택이 가능합니다.",
-            "alt_text": "신칸센 좌석 종류 안내 (1인석, 그룹석)"
-          },
-          {
-            "title": "이전 운행 이력",
-            "content": "지난 8월, 도쿄발 신오사카행 1일 한정으로 처음 선보였으며, 이번이 3번째 운행입니다. JR 도카이 투어즈의 전용 여행 상품으로 판매됩니다.",
-            "alt_text": "과거 특별 신칸센 운행 모습"
-          },
-          {
-            "title": "이용 팁",
-            "content": "연말연시 이동 시간을 절약하고 싶다면 이 특별 열차를 활용해보세요! 다만, JR 도카이 투어즈 전용 상품으로 일반 티켓 구매와는 다를 수 있으니 상세 정보를 확인하는 것이 좋습니다.",
-            "alt_text": "야간 신칸센 이용객 모습"
-          }
-        ],
-        "caption": "✈️ 한국에서 일본으로 오시는 분들 주목! ✈️\n\n연말연시, 도쿄-신오사카 이동 시 시간을 절약할 수 있는 특별한 신칸센이 운행됩니다!\n\n✨ '도카이도 루미에르 익스프레스' ✨\n밤에 출발해 다음 날 아침 도착하는 야간 신칸센으로, 상하행 각 1편씩 총 2편이 운행됩니다.\n\n✅ 1인석 & 그룹석 구분 운영!\n✅ 이동 시간 단축으로 알찬 여행 가능!\n\n연말연시 일본 여행 계획 중이라면, 이 특별 열차 정보를 꼭 참고하세요! 🚄💨\n\n#일본여행 #도쿄 #신오사카 #신칸센 #교통정보 #연말연시 #꿀팁 #플라잉재팬 #일본교통",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#도쿄",
-          "#신오사카",
-          "#신칸센",
-          "#일본교통",
-          "#연말연시",
-          "#특별열차",
-          "#일본자유여행",
-          "#여행꿀팁",
-          "#일본여행정보",
-          "#도쿄여행",
-          "#오사카여행",
-          "#일본",
-          "#여행스타그램"
-        ],
-        "alt_texts": [
-          "도카이도 신칸센 야간 열차 운행 안내",
-          "도쿄, 신오사카 간 신칸센 운행 노선도",
-          "신칸센 좌석 종류 안내 (1인석, 그룹석)",
-          "과거 특별 신칸센 운행 모습",
-          "야간 신칸센 이용객 모습"
-        ]
-      },
-      "marketer_analysis": "타겟: 연말연시 일본 여행 예정인 한국인 여행자 / 최적 게시 시간: 평일 오후 5-7시 / 기대 반응: 정보 획득 및 공유, 여행 계획에 반영 / 이 콘텐츠의 강점: 시의성 있는 교통 정보, 이동 시간 절약이라는 명확한 이점 제시",
-      "image": {
-        "keyword": "Shinkansen night train, Tokyo to Osaka, Japan travel, JR東海, special express, limited express, travel tips, year-end, New Year",
-        "unsplash_url": "https://unsplash.com/s/photos/Shinkansen-night-train,-Tokyo-to-Osaka,-Japan-travel,-JR東海,-special-express,-limited-express,-travel-tips,-year-end,-New-Year",
-        "pexels_url": "https://www.pexels.com/search/Shinkansen%20night%20train,%20Tokyo%20to%20Osaka,%20Japan%20travel,%20JR東海,%20special%20express,%20limited%20express,%20travel%20tips,%20year-end,%20New%20Year/"
       }
     }
   ]
