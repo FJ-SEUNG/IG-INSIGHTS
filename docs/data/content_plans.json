@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-01T15:51:47.790364",
+  "last_updated": "2026-12-02T18:20:27.911320",
   "plans": [
+    {
+      "id": "plan_0cb0c2d6",
+      "created_at": "2026-12-02T18:20:25.911179",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "グットリ、第2弾「熊本ふっこう応援割」予約スタート。1～2月宿泊分が60％オフ、航空券付きは最大3万円引きに",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2160996.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 여행 경비를 최대 60%까지 할인받을 수 있는 절호의 찬스!"
+      },
+      "content": {
+        "thumbnail_title": "✈️熊本 60% 할인 찬스!",
+        "cards": [
+          {
+            "title": "熊本 할인 시작",
+            "content": "일본 여행 예약 사이트 '굿트립 익스프레스'에서 2차 '구마모토 부흥 응원 할인' 예약이 시작되었습니다. 1월~2월 숙박 시 최대 60% 할인 혜택을 받을 수 있습니다.",
+            "alt_text": "구마모토 지역 지도와 할인율이 강조된 이미지"
+          },
+          {
+            "title": "항공권 포함 시",
+            "content": "이번 할인 프로모션은 항공권이 포함된 패키지 상품의 경우 최대 3만 엔까지 할인 혜택을 제공합니다. 알뜰한 일본 여행을 계획 중이라면 꼭 확인하세요.",
+            "alt_text": "비행기 티켓과 할인 금액이 표시된 이미지"
+          },
+          {
+            "title": "할인 대상",
+            "content": "본 할인은 1월과 2월에 숙박하는 분들을 대상으로 합니다. 구마모토 지역의 아름다운 풍경과 맛집을 저렴하게 즐길 수 있는 기회입니다.",
+            "alt_text": "구마모토의 아름다운 자연 풍경 이미지"
+          },
+          {
+            "title": "예약 방법",
+            "content": "예약은 12월 1일부터 시작되었으며, '굿트립 익스프레스' 웹사이트에서 자세한 내용을 확인하고 예약할 수 있습니다.",
+            "alt_text": "컴퓨터 화면에 예약 사이트가 열려있는 이미지"
+          },
+          {
+            "title": "놓치지 마세요!",
+            "content": "한정된 기간과 수량으로 진행되니, 구마모토 여행을 계획하고 있다면 서둘러 예약하는 것을 추천합니다. 할인율이 매우 높아 조기 마감될 수 있습니다.",
+            "alt_text": "시계와 함께 '서두르세요!' 문구가 강조된 이미지"
+          }
+        ],
+        "caption": "🚨일본 여행 필수 정보!🚨\n\n✈️구마모토 지역 여행 경비를 최대 60%까지 할인받을 수 있는 절호의 찬스가 왔어요!\n\n1월~2월 숙박 시 파격적인 할인이 적용되며, 항공권 포함 시 최대 3만 엔까지 추가 할인!\n\n알뜰하게 구마모토의 매력을 만끽할 기회, 지금 바로 예약하세요! 🇯🇵✨\n\n#일본여행 #구마모토 #일본할인 #여행꿀팁 #플라잉재팬",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#구마모토",
+          "#일본할인",
+          "#여행스타그램",
+          "#일본여행정보",
+          "#해외여행",
+          "#여행꿀팁",
+          "#일본자유여행",
+          "#여행프로모션",
+          "#일본숙소",
+          "#일본항공권",
+          "# Kyushu",
+          "#일본이벤트",
+          "#여행"
+        ],
+        "alt_texts": [
+          "구마모토 지역 지도와 할인율이 강조된 이미지",
+          "비행기 티켓과 할인 금액이 표시된 이미지",
+          "구마모토의 아름다운 자연 풍경 이미지",
+          "컴퓨터 화면에 예약 사이트가 열려있는 이미지",
+          "시계와 함께 '서두르세요!' 문구가 강조된 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 구마모토 지역 여행을 계획 중인 한국인 여행자 / 최적 게시 시간: 저녁 8시~10시 / 기대 반응: 높은 관심과 예약 문의 증가, 정보 공유 확산 / 이 콘텐츠의 강점: 파격적인 할인율로 즉각적인 여행 계획 유도 및 높은 클릭률 기대",
+      "image": {
+        "keyword": "Kumamoto discount, Japan travel deal, flight and hotel package, limited time offer, travel savings",
+        "unsplash_url": "https://unsplash.com/s/photos/Kumamoto-discount,-Japan-travel-deal,-flight-and-hotel-package,-limited-time-offer,-travel-savings",
+        "pexels_url": "https://www.pexels.com/search/Kumamoto%20discount,%20Japan%20travel%20deal,%20flight%20and%20hotel%20package,%20limited%20time%20offer,%20travel%20savings/"
+      }
+    },
+    {
+      "id": "plan_cc5bb72e",
+      "created_at": "2026-12-02T18:20:18.311864",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "京成電鉄、大晦日に終夜運転の臨時ダイヤ。スカイライナー車両の初詣特急「成田山開運号」や柴又行き三が日増発も",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2161256.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "연말연시 일본 여행, 교통편 놓치지 않도록 미리 확인하세요!"
+      },
+      "content": {
+        "thumbnail_title": "✨연말연시 일본 교통 총정리✨",
+        "cards": [
+          {
+            "title": "심야 운행",
+            "content": "12월 31일(대만) 심야, 게이세이 전철은 종야 운행을 실시합니다. 특히 새해 첫 참배객을 위한 '나리타산 카이운호'가 운행됩니다.",
+            "alt_text": "심야 열차 운행 안내"
+          },
+          {
+            "title": "나리타산",
+            "content": "나리타산 신쇼지(成田山新勝寺) 새해 첫 참배를 위한 '나리타산 카이운호'는 스카이라이너 차량으로 운행됩니다. 정확한 운행 시간은 게이세이 전철 홈페이지 확인 필수!",
+            "alt_text": "나리타산 첫 참배 열차"
+          },
+          {
+            "title": "시바마타",
+            "content": "1월 1일부터 3일까지는 시바마타(柴又) 방면 열차도 증편 운행됩니다. 연휴 기간 동안 시바마타 방문 계획이 있다면 참고하세요.",
+            "alt_text": "시바마타행 열차 증편"
+          },
+          {
+            "title": "연말연시",
+            "content": "게이세이 전철은 연말연시 기간 동안 이용객 편의를 위해 임시 증편 다이어를 발표했습니다. 자세한 시간표는 변동될 수 있으니 출발 전 확인은 필수입니다.",
+            "alt_text": "연말연시 특별 운행"
+          },
+          {
+            "title": "꿀팁",
+            "content": "연말연시 일본은 많은 인파로 붐빌 수 있습니다. 특히 심야나 새벽 시간대 교통편은 미리 확인하고 예약하는 것이 좋습니다. 예상치 못한 지연이나 취소에 대비하세요!",
+            "alt_text": "교통편 미리 확인하기"
+          }
+        ],
+        "caption": "안녕하세요, 플라잉재팬입니다! ✈️\n연말연시 일본 여행 계획 중이신가요? 🎌\n게이세이 전철에서 연말연시 특별 운행 정보를 발표했습니다! 특히 12월 31일 종야 운행과 새해 첫 참배를 위한 '나리타산 카이운호' 운행 소식은 꼭 확인하세요.\n시바마타 방면 열차도 증편되니, 연휴 기간 방문 계획이 있다면 놓치지 마세요! 🗓️\n\n#일본여행 #연말연시 #게이세이전철 #나리타산 #시바마타 #교통정보 #일본교통 #새해첫날 #일본축제 #여행꿀팁 #플라잉재팬 #일본여행정보 #여행준비 #연휴여행 #일본이벤트",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#일본교통",
+          "#게이세이전철",
+          "#나리타산",
+          "#시바마타",
+          "#연말연시",
+          "#새해첫날",
+          "#일본여행정보",
+          "#여행준비",
+          "#일본이벤트",
+          "#교통정보",
+          "#여행꿀팁",
+          "#일본축제",
+          "#연휴여행"
+        ],
+        "alt_texts": [
+          "심야 열차 운행 안내",
+          "나리타산 첫 참배 열차",
+          "시바마타행 열차 증편",
+          "연말연시 특별 운행",
+          "교통편 미리 확인하기"
+        ]
+      },
+      "marketer_analysis": "타겟: 연말연시 일본 여행을 계획 중인 한국인 여행자 / 최적 게시 시간: 평일 오후 5시~7시 (퇴근 후 정보 탐색 시간) / 기대 반응: 정보 유용성에 대한 긍정적 피드백, 저장 및 공유 증가 / 이 콘텐츠의 강점: 시기적절한 교통 정보 제공으로 실질적인 여행 준비 도움",
+      "image": {
+        "keyword": "Japanese train, New Year's Eve, Narita-san, Train schedule, Travel Japan",
+        "unsplash_url": "https://unsplash.com/s/photos/Japanese-train,-New-Year's-Eve,-Narita-san,-Train-schedule,-Travel-Japan",
+        "pexels_url": "https://www.pexels.com/search/Japanese%20train,%20New%20Year's%20Eve,%20Narita-san,%20Train%20schedule,%20Travel%20Japan/"
+      }
+    },
     {
       "id": "plan_62f484a9",
       "created_at": "2026-12-01T15:51:45.790187",
@@ -923,160 +1077,6 @@
         "keyword": "Snoopy sheep mini wallet Lawson Japan exclusive limited edition",
         "unsplash_url": "https://unsplash.com/s/photos/Snoopy-sheep-mini-wallet-Lawson-Japan-exclusive-limited-edition",
         "pexels_url": "https://www.pexels.com/search/Snoopy%20sheep%20mini%20wallet%20Lawson%20Japan%20exclusive%20limited%20edition/"
-      }
-    },
-    {
-      "id": "plan_1204080f",
-      "created_at": "2026-11-28T04:44:16.457909",
-      "category": "tips",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "ローソン限定「ひつじスヌーピー」ぬいぐるみポーチ本日発売！　首元のベルが鳴る、ふわもこ手触りのチャーム仕様",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2160118.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 편의점 한정! 귀여운 스누피 굿즈 득템 기회!"
-      },
-      "content": {
-        "thumbnail_title": "💖로손 한정 스누피 파우치💖",
-        "cards": [
-          {
-            "title": "신상 출시!",
-            "content": "11월 28일, 로손 한정 '양 스누피 ぬいぐるみ 파우치'가 드디어 출시했어요! 🐑",
-            "alt_text": "양 스누피 ぬいぐるみ 파우치 이미지"
-          },
-          {
-            "title": "가격 정보",
-            "content": "가격은 3960엔이며, 공식 EC사이트와 로손, HMV&BOOKS online에서만 구매 가능합니다.",
-            "alt_text": "상품 가격 정보 표시"
-          },
-          {
-            "title": "특별한 디테일",
-            "content": "목에 달린 방울이 소리를 내고, 복슬복슬한 촉감의 참(charm) 사양으로 소장 가치를 더했어요.",
-            "alt_text": "스누피 파우치 디테일 클로즈업"
-          },
-          {
-            "title": "구매처 확인",
-            "content": "일반 서점에서는 판매하지 않으니, 로손이나 HMV 온라인을 꼭 확인하세요!",
-            "alt_text": "로손 편의점 외관 이미지"
-          },
-          {
-            "title": "놓치지 마세요!",
-            "content": "일본 여행 중이라면 귀여운 스누피 파우치로 여행의 추억을 더해보세요. 선물용으로도 좋아요!",
-            "alt_text": "여행 중인 사람이 스누피 파우치를 들고 있는 모습"
-          }
-        ],
-        "caption": "일본 여행 필수 코스, 편의점 털이! 🇯🇵✨\n11월 28일, 로손에서만 만날 수 있는 '양 스누피 ぬいぐるみ 파우치'가 출시되었어요! 💖\n\n가격 3960엔, 복슬복슬한 촉감과 방울 소리가 매력 포인트! 🐑🔔\n공식 EC사이트, 로손, HMV&BOOKS online에서만 구매 가능하니 서둘러 득템하세요!\n\n#일본여행 #로손 #스누피 #한정판 #편의점신상",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#로손",
-          "#스누피",
-          "#스누피파우치",
-          "#일본편의점",
-          "#편의점신상",
-          "#일본쇼핑",
-          "#한정판",
-          "#여행꿀팁",
-          "#일본굿즈",
-          "#득템",
-          "#여행스타그램",
-          "#일본여행정보",
-          "#쇼핑스타그램"
-        ],
-        "alt_texts": [
-          "양 스누피 ぬいぐるみ 파우치 이미지",
-          "상품 가격 정보 표시",
-          "스누피 파우치 디테일 클로즈업",
-          "로손 편의점 외관 이미지",
-          "여행 중인 사람이 스누피 파우치를 들고 있는 모습"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중인 20-30대 여성 / 최적 게시 시간: 오후 6-8시 / 기대 반응: 구매 인증샷, 정보 공유 댓글 / 이 콘텐츠의 강점: 귀여운 캐릭터 상품으로 인한 높은 관심 유발, 로손 한정이라는 희소성 강조",
-      "image": {
-        "keyword": "Snoopy sheep plush pouch Lawson limited Japan",
-        "unsplash_url": "https://unsplash.com/s/photos/Snoopy-sheep-plush-pouch-Lawson-limited-Japan",
-        "pexels_url": "https://www.pexels.com/search/Snoopy%20sheep%20plush%20pouch%20Lawson%20limited%20Japan/"
-      }
-    },
-    {
-      "id": "plan_3fb72206",
-      "created_at": "2026-11-28T04:44:09.163473",
-      "category": "season",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "【ボーカリスト琴音の音楽旅】紅葉狩りで埼玉県長瀞へ、川下りと岩畳に地元グルメの日帰り旅",
-        "url": "https://travel.watch.impress.co.jp/docs/series/kotone/2159996.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "한국인 여행객이 놓치기 쉬운 일본 단풍 시즌의 숨겨진 명소와 현지 맛집 정보!"
-      },
-      "content": {
-        "thumbnail_title": "🍁 사이타마 단풍 명소 & 맛집 🇯🇵",
-        "cards": [
-          {
-            "title": "나가토로 단풍",
-            "content": "일본 사이타마현 나가토로에서 절정의 단풍을 즐길 수 있어요. 시원한 가을 날씨 속에서 단풍 명소를 방문해보세요.",
-            "alt_text": "아름다운 붉은색과 노란색으로 물든 나가토로의 단풍 산 풍경"
-          },
-          {
-            "title": "강과 단풍",
-            "content": "나가토로의 명물인 강을 따라 즐기는 래프팅(川下り)은 단풍을 감상하기에 최적의 방법입니다. 약 30분 동안 아름다운 자연을 만끽할 수 있어요.",
-            "alt_text": "강 위에서 래프팅을 즐기며 단풍을 감상하는 사람들"
-          },
-          {
-            "title": "암반 지형",
-            "content": "나가토로의 독특한 암반 지형(岩畳)은 마치 거대한 돌이 겹겹이 쌓인 듯한 신비로운 풍경을 선사합니다. 단풍과 어우러져 더욱 인상적인 볼거리를 제공해요.",
-            "alt_text": "계단처럼 겹겹이 쌓인 독특한 형태의 나가토로 암반 지형"
-          },
-          {
-            "title": "현지 맛집",
-            "content": "나가토로 지역에서만 맛볼 수 있는 특별한 현지 음식을 꼭 맛보세요. 단풍 여행의 즐거움을 더해줄 거예요.",
-            "alt_text": "지역 특색을 살린 일본 전통 음식 사진"
-          },
-          {
-            "title": "당일치기 코스",
-            "content": "도쿄 근교에서 당일치기로 다녀오기 좋은 나가토로! 11월 초중순 단풍 절정을 맞춰 방문하면 최고의 경험을 할 수 있습니다.",
-            "alt_text": "나가토로 지역 지도와 주요 관광 스팟 표시"
-          }
-        ],
-        "caption": "🍁 일본 단풍 시즌, 놓치면 후회할 사이타마 나가토로! 🇯🇵\n\n시원한 가을바람 맞으며 절정의 단풍을 즐길 수 있는 곳, 바로 사이타마현 나가토로예요!\n\n✨ 강을 따라 즐기는 래프팅과 독특한 암반 지형은 잊지 못할 추억을 선사할 거예요.\n✨ 도쿄 근교에서 당일치기로 완벽! 11월 초중순 단풍 절정을 노려보세요.\n✨ 현지 맛집 탐방은 필수! 잊지 못할 미식 경험까지!\n\n이번 가을, 나가토로에서 특별한 일본 여행을 만들어보세요! ✈️",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#일본단풍",
-          "#사이타마",
-          "#나가토로",
-          "#일본근교여행",
-          "#도쿄근교",
-          "#일본가을",
-          "#일본맛집",
-          "#일본여행정보",
-          "#여행스타그램",
-          "#가을여행",
-          "#일본풍경",
-          "#일본자연",
-          "#해외여행"
-        ],
-        "alt_texts": [
-          "아름다운 붉은색과 노란색으로 물든 나가토로의 단풍 산 풍경",
-          "강 위에서 래프팅을 즐기며 단풍을 감상하는 사람들",
-          "계단처럼 겹겹이 쌓인 독특한 형태의 나가토로 암반 지형",
-          "지역 특색을 살린 일본 전통 음식 사진",
-          "나가토로 지역 지도와 주요 관광 스팟 표시"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 단풍 시즌에 맞춰 여행을 계획하는 20-40대 한국인 여행객 / 최적 게시 시간: 평일 오전 9-11시 또는 오후 1-3시 / 기대 반응: 정보 유용성에 대한 긍정적 댓글, 저장 및 공유 증가 / 이 콘텐츠의 강점: 한국인에게 잘 알려지지 않은 숨겨진 단풍 명소 정보와 함께 현지 경험을 강조하여 차별화",
-      "image": {
-        "keyword": "Japan autumn, Saitama Nagatoro, autumn leaves, river rafting, rock formations, local food, day trip from Tokyo",
-        "unsplash_url": "https://unsplash.com/s/photos/Japan-autumn,-Saitama-Nagatoro,-autumn-leaves,-river-rafting,-rock-formations,-local-food,-day-trip-from-Tokyo",
-        "pexels_url": "https://www.pexels.com/search/Japan%20autumn,%20Saitama%20Nagatoro,%20autumn%20leaves,%20river%20rafting,%20rock%20formations,%20local%20food,%20day%20trip%20from%20Tokyo/"
       }
     }
   ]
