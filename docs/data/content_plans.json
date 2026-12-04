@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-04T00:56:03.462467",
+  "last_updated": "2026-12-04T11:32:12.501881",
   "plans": [
+    {
+      "id": "plan_a78c2561",
+      "created_at": "2026-12-04T11:32:10.501650",
+      "category": "tips",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "イワタニのアウトドアヒーターがセールで8000円台に。カセットガス1本で160分動作、災害時の備えにも",
+        "url": "https://travel.watch.impress.co.jp/docs/news/pickup/2162124.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 여행 중 따뜻함과 안전을 책임질 필수템! 역대급 할인 찬스 놓치지 마세요!"
+      },
+      "content": {
+        "thumbnail_title": "🔥겨울 일본여행 필수템🔥",
+        "cards": [
+          {
+            "title": "놓치면 후회",
+            "content": "이와타니 아웃도어 히터 'FW-OH01' 블랙프라이데이 세일 중! 정상가 10,480엔에서 15% 할인된 8,890엔에 구매 가능해요.",
+            "alt_text": "이와타니 아웃도어 히터 FW-OH01 제품 이미지"
+          },
+          {
+            "title": "따뜻함 UP",
+            "content": "카세트 가스 1개로 최대 160분 사용 가능! 캠핑, 차박은 물론, 갑작스러운 추위에도 든든해요.",
+            "alt_text": "카세트 가스가 장착된 아웃도어 히터 이미지"
+          },
+          {
+            "title": "안전 대비",
+            "content": "일본은 겨울철 갑작스러운 기온 변화가 잦고, 예상치 못한 상황 발생 가능성도 있어요. 재난 대비용으로도 유용하답니다.",
+            "alt_text": "눈 내리는 일본 풍경 이미지"
+          },
+          {
+            "title": "휴대 간편",
+            "content": "작고 가벼워 휴대하기 좋고, 설치도 간편해요. 숙소나 렌터카 안에서도 따뜻하게 지낼 수 있어요.",
+            "alt_text": "휴대용 아웃도어 히터를 든 사람 이미지"
+          },
+          {
+            "title": "구매 꿀팁",
+            "content": "할인 기간은 아마존 재팬 블랙프라이데이 세일 기간에 맞춰 진행될 것으로 예상됩니다. 세일 종료 전 서둘러 구매하세요!",
+            "alt_text": "아마존 재팬 로고와 할인율 표시 이미지"
+          }
+        ],
+        "caption": "🇯🇵 따뜻한 일본 겨울 여행을 위한 필수템! \n이와타니 아웃도어 히터가 역대급 할인 중이에요! 🔥\n카세트 가스 1개로 160분 사용 가능! \n갑작스러운 추위와 비상 상황 대비까지 OK! 👍\n지금 바로 아마존 재팬에서 8,890엔에 득템하세요! ✈️",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#일본겨울여행",
+          "#일본쇼핑",
+          "#아웃도어히터",
+          "#이와타니",
+          "#블랙프라이데이",
+          "#일본필수템",
+          "#여행준비",
+          "#일본날씨",
+          "#안전여행",
+          "#일본직구",
+          "#여행스타그램",
+          "#일본어디까지가봤니",
+          "#겨울여행"
+        ],
+        "alt_texts": [
+          "이와타니 아웃도어 히터 FW-OH01 제품 이미지",
+          "카세트 가스가 장착된 아웃도어 히터 이미지",
+          "눈 내리는 일본 풍경 이미지",
+          "휴대용 아웃도어 히터를 든 사람 이미지",
+          "아마존 재팬 로고와 할인율 표시 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 겨울 여행을 계획 중인 한국인 여행자 / 최적 게시 시간: 오후 6시 - 9시 (퇴근 후 및 저녁 시간) / 기대 반응: 높은 할인율에 대한 관심과 구매 문의 증가 / 이 콘텐츠의 강점: 실질적인 겨울철 일본 여행의 따뜻함과 안전을 책임질 수 있는 구체적인 정보와 파격적인 할인 정보 제공",
+      "image": {
+        "keyword": "Iwatani outdoor heater, Japan winter travel, portable heater, camping gear, Amazon Japan sale",
+        "unsplash_url": "https://unsplash.com/s/photos/Iwatani-outdoor-heater,-Japan-winter-travel,-portable-heater,-camping-gear,-Amazon-Japan-sale",
+        "pexels_url": "https://www.pexels.com/search/Iwatani%20outdoor%20heater,%20Japan%20winter%20travel,%20portable%20heater,%20camping%20gear,%20Amazon%20Japan%20sale/"
+      }
+    },
+    {
+      "id": "plan_7daf984f",
+      "created_at": "2026-12-04T11:32:04.011373",
+      "category": "tips",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "エースの7～10日向け92Lスーツケースが40％オフで1万円台に。ドリンクホルダー・サイドフック付き",
+        "url": "https://travel.watch.impress.co.jp/docs/news/pickup/2162143.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 여행 필수품, 캐리어 득템 찬스!"
+      },
+      "content": {
+        "thumbnail_title": "✈️일본 여행 캐리어 40% OFF!✈️",
+        "cards": [
+          {
+            "title": "블랙프라이데이",
+            "content": "아마존 재팬에서 에이스(ACE) 베벨 캐리어를 파격 할인 중이에요. 7~10일 일정에 적합한 92L 대용량 캐리어가 40% 할인된 17,160엔에 판매되고 있습니다.",
+            "alt_text": "블랙프라이데이 세일 배너 이미지"
+          },
+          {
+            "title": "정상가 대비",
+            "content": "정상가 28,600엔이었던 제품이 현재 17,160엔으로, 무려 11,440엔이나 저렴하게 구매할 수 있어요. (기사 작성 시점 기준)",
+            "alt_text": "캐리어 할인율 비교 그래프"
+          },
+          {
+            "title": "기능성 UP!",
+            "content": "음료 거치대와 사이드 훅이 부착되어 있어 여행 중 소지품을 편리하게 보관하고 휴대할 수 있습니다.",
+            "alt_text": "캐리어에 부착된 음료 거치대와 사이드 훅 상세 이미지"
+          },
+          {
+            "title": "색상 선택",
+            "content": "할인 대상 색상은 블랙이며, L 사이즈 기준 가격입니다. 품절 전에 서둘러 확인해보세요!",
+            "alt_text": "검정색 캐리어 이미지"
+          },
+          {
+            "title": "꿀팁!",
+            "content": "일본 도착 전 미리 주문하여 숙소로 배송받으면, 현지에서 무거운 짐을 들고 다니지 않아도 돼요. 세금 및 배송비는 별도 확인 필수!",
+            "alt_text": "캐리어를 끌고 공항을 나서는 여행객 이미지"
+          }
+        ],
+        "caption": "일본 여행 필수품, 캐리어 득템 찬스!✈️\n\n아마존 재팬에서 에이스(ACE) 베벨 92L 캐리어를 40% 할인된 17,160엔에 만나보세요! 🤩\n\n음료 거치대, 사이드 훅 등 편의 기능까지 갖춘 똑똑한 캐리어!\n\n지금 바로 아마존 재팬에서 확인하고, 합리적인 가격으로 여행 준비 끝내세요! 😉",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#일본쇼핑",
+          "#캐리어",
+          "#블랙프라이데이",
+          "#아마존재팬",
+          "#여행준비",
+          "#일본직구",
+          "#할인정보",
+          "#가성비템",
+          "#ACE캐리어",
+          "#여행필수템",
+          "#일본자유여행",
+          "#여행스타그램",
+          "#일본꿀팁"
+        ],
+        "alt_texts": [
+          "블랙프라이데이 세일 배너 이미지",
+          "캐리어 할인율 비교 그래프",
+          "캐리어에 부착된 음료 거치대와 사이드 훅 상세 이미지",
+          "검정색 캐리어 이미지",
+          "캐리어를 끌고 공항을 나서는 여행객 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행을 계획 중인 2030 한국인 / 최적 게시 시간: 평일 저녁 7-9시, 주말 오후 2-4시 / 기대 반응: 높은 관심 및 구매 문의 / 이 콘텐츠의 강점: 구체적인 할인율과 가격, 실용적인 기능 언급으로 구매 욕구 자극",
+      "image": {
+        "keyword": "japan travel suitcase discount amazon japan",
+        "unsplash_url": "https://unsplash.com/s/photos/japan-travel-suitcase-discount-amazon-japan",
+        "pexels_url": "https://www.pexels.com/search/japan%20travel%20suitcase%20discount%20amazon%20japan/"
+      }
+    },
     {
       "id": "plan_37d51b1f",
       "created_at": "2026-12-04T00:56:01.462302",
@@ -923,160 +1077,6 @@
         "keyword": "Kyushu travel discount, Japan accommodation offer, Kumamoto reservation",
         "unsplash_url": "https://unsplash.com/s/photos/Kyushu-travel-discount,-Japan-accommodation-offer,-Kumamoto-reservation",
         "pexels_url": "https://www.pexels.com/search/Kyushu%20travel%20discount,%20Japan%20accommodation%20offer,%20Kumamoto%20reservation/"
-      }
-    },
-    {
-      "id": "plan_05bec3e7",
-      "created_at": "2026-11-30T07:56:39.904854",
-      "category": "transport",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "JAL×宝島社「お財布機能付きスマホショルダー」が60％オフに！　パスポートや航空券もガバッと開いて取り出しやすい",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2160500.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 여행 필수템! JAL 스마트폰 숄더백 60% 할인 득템 찬스!"
-      },
-      "content": {
-        "thumbnail_title": "✈️JAL 스마트폰 숄더 60% OFF!",
-        "cards": [
-          {
-            "title": "파격 할인!",
-            "content": "JAL과 宝島社가 협업한 'JAL 생각 스마트폰 숄더BOOK'이 블랙프라이데이 세일 기간 동안 60% 할인된 1751엔(정가 4378엔)에 판매됩니다. 여행 필수템을 저렴하게 구매할 절호의 기회!",
-            "alt_text": "JAL 스마트폰 숄더백 할인 정보 카드"
-          },
-          {
-            "title": "실용성 최고!",
-            "content": "지갑 기능이 포함된 스마트폰 숄더백으로, 여권, 항공권 등 여행 서류를 간편하게 수납하고 꺼낼 수 있도록 디자인되었습니다. 통장, 카드 등도 넉넉하게 보관 가능해요.",
-            "alt_text": "스마트폰 숄더백 내부 수납 공간 이미지"
-          },
-          {
-            "title": "특별 판매 기간",
-            "content": "이 특별 할인은 12월 11일 오전 11시까지만 진행됩니다. 기간을 놓치지 마세요!",
-            "alt_text": "할인 기간 안내 카드"
-          },
-          {
-            "title": "구매 방법",
-            "content": "宝島チャンネル 공식 EC 사이트에서 구매 가능합니다. 지금 바로 접속해서 득템하세요!",
-            "alt_text": "구매처 안내 카드"
-          },
-          {
-            "title": "여행 꿀팁!",
-            "content": "일본 여행 시 소지품을 안전하고 편리하게 보관하는 것이 중요해요. 특히 중요한 서류나 현금을 한 곳에 보관할 수 있는 스마트폰 숄더백은 여행의 피로를 덜어줄 수 있습니다. JAL 숄더백으로 스마트한 여행을 준비해보세요!",
-            "alt_text": "여행 중 스마트폰 숄더백을 사용하는 모습"
-          }
-        ],
-        "caption": "✈️ 일본 여행 필수템 득템 찬스! JAL과 宝島社가 선보이는 'JAL 생각 스마트폰 숄더BOOK'이 60% 할인된 가격으로 판매 중이에요! 🤩\n\n✨ 1751엔 (정가 4378엔) 파격 할인!\n✨ 지갑, 여권, 항공권 등 수납 OK!\n✨ 12월 11일 오전 11시까지만!\n\n여행 필수템, 지금 바로 宝島チャンネル에서 확인하세요! 👇\n\n#일본여행 #JAL #스마트폰숄더백 #여행필수템 #블랙프라이데이 #할인정보 #일본쇼핑 #여행준비 #꿀팁 #득템 #플라잉재팬",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#JAL",
-          "#일본쇼핑",
-          "#여행필수템",
-          "#블랙프라이데이",
-          "#할인정보",
-          "#스마트폰숄더백",
-          "#여행꿀팁",
-          "#일본여행준비",
-          "#득템찬스",
-          "#宝島社",
-          "#일본여행스타그램",
-          "#여행스타그램",
-          "#일본"
-        ],
-        "alt_texts": [
-          "JAL 스마트폰 숄더백 할인 정보 카드",
-          "스마트폰 숄더백 내부 수납 공간 이미지",
-          "할인 기간 안내 카드",
-          "구매처 안내 카드",
-          "여행 중 스마트폰 숄더백을 사용하는 모습"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중인 20-40대 한국인 / 최적 게시 시간: 평일 저녁 7-9시, 주말 오후 2-5시 / 기대 반응: 정보 공유 및 구매 문의 증가 / 이 콘텐츠의 강점: 실질적인 할인 정보와 여행 편의성을 결합하여 구매 욕구 자극",
-      "image": {
-        "keyword": "JAL smartphone shoulder bag, Japan travel essentials, Black Friday sale, travel accessories",
-        "unsplash_url": "https://unsplash.com/s/photos/JAL-smartphone-shoulder-bag,-Japan-travel-essentials,-Black-Friday-sale,-travel-accessories",
-        "pexels_url": "https://www.pexels.com/search/JAL%20smartphone%20shoulder%20bag,%20Japan%20travel%20essentials,%20Black%20Friday%20sale,%20travel%20accessories/"
-      }
-    },
-    {
-      "id": "plan_61afc977",
-      "created_at": "2026-11-30T07:56:34.583024",
-      "category": "event",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "横浜花博、会場内の飲食・物販ラインアップ決定。ニューオータニ/ハイジカフェなど全エリア45店舗まとめ",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2160533.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "2027년 요코하마에서 열리는 국제원예박람회! 벌써부터 45개 맛집/카페 라인업 공개! 🤤"
-      },
-      "content": {
-        "thumbnail_title": "🌸2027 요코하마 박람회 45곳 맛집!",
-        "cards": [
-          {
-            "title": "박람회 정보",
-            "content": "2027 국제원예박람회가 2027년 11월 30일에 개최 100일 전을 맞아, 박람회장 내 45개 식음료 및 상품 판매점 라인업을 공개했습니다.",
-            "alt_text": "2027 국제원예박람회 개최 예정지 풍경"
-          },
-          {
-            "title": "주요 참여 브랜드",
-            "content": "뉴오타니 호텔의 레스토랑과 하이디 카페 등 유명 브랜드들이 입점 예정입니다. 다양한 미식 경험을 기대해도 좋습니다.",
-            "alt_text": "뉴오타니 호텔 로고와 하이디 카페 이미지"
-          },
-          {
-            "title": "다양한 즐길 거리",
-            "content": "식음료뿐만 아니라 다양한 상품 판매점도 함께 운영될 예정이니, 쇼핑까지 알차게 즐길 수 있습니다.",
-            "alt_text": "다양한 기념품과 상품들이 진열된 모습"
-          },
-          {
-            "title": "미리 준비하세요!",
-            "content": "2027년에 열리는 대규모 행사인 만큼, 미리 정보를 알아두면 더욱 알찬 여행 계획이 가능합니다.",
-            "alt_text": "여행 계획을 세우는 사람의 모습"
-          },
-          {
-            "title": "여행 꿀팁",
-            "content": "현재는 2027년 행사 정보이지만, 요코하마는 언제 방문해도 매력적인 도시입니다. 맛집, 쇼핑, 볼거리 가득한 요코하마 여행 계획해보세요!",
-            "alt_text": "요코하마의 아름다운 야경 사진"
-          }
-        ],
-        "caption": "2027년 요코하마에서 열리는 국제원예박람회! 🌸\n벌써부터 45개에 달하는 맛집, 카페, 상품 판매점 라인업이 공개되었습니다! 🤤\n뉴오타니 호텔, 하이디 카페 등 유명 브랜드들이 참여 예정이라고 하니, 미식과 쇼핑을 동시에 즐길 수 있는 기회!\n\n아직 먼 이야기지만, 요코하마 여행을 계획 중이라면 꼭 참고하세요! 😉\n\n#일본여행 #플라잉재팬 #요코하마 #국제원예박람회 #일본맛집 #일본카페 #요코하마여행 #여행정보 #2027년 #미식여행 #쇼핑 #여행꿀팁 #일본축제 #박람회 #해외여행",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#요코하마",
-          "#국제원예박람회",
-          "#일본맛집",
-          "#일본카페",
-          "#요코하마여행",
-          "#여행정보",
-          "#2027년",
-          "#미식여행",
-          "#쇼핑",
-          "#여행꿀팁",
-          "#일본축제",
-          "#박람회",
-          "#해외여행"
-        ],
-        "alt_texts": [
-          "2027 국제원예박람회 개최 예정지 풍경",
-          "뉴오타니 호텔 로고와 하이디 카페 이미지",
-          "다양한 기념품과 상품들이 진열된 모습",
-          "여행 계획을 세우는 사람의 모습",
-          "요코하마의 아름다운 야경 사진"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중이거나 관심 있는 20-40대 한국인 / 최적 게시 시간: 화요일, 목요일 18시~20시 / 기대 반응: 정보 공유 및 저장, 댓글 문의 / 이 콘텐츠의 강점: 미래의 대규모 행사에 대한 선제적 정보 제공으로 화제성 확보",
-      "image": {
-        "keyword": "Yokohama International Garden Expo 2027 food and shopping lineup",
-        "unsplash_url": "https://unsplash.com/s/photos/Yokohama-International-Garden-Expo-2027-food-and-shopping-lineup",
-        "pexels_url": "https://www.pexels.com/search/Yokohama%20International%20Garden%20Expo%202027%20food%20and%20shopping%20lineup/"
       }
     }
   ]
