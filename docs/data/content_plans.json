@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-04T11:32:12.501881",
+  "last_updated": "2026-12-05T04:22:06.654594",
   "plans": [
+    {
+      "id": "plan_00383cb3",
+      "created_at": "2026-12-05T04:22:04.654415",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "東京プリンスホテル、「ショコラ×いちご アフタヌーンティー」を提供　12月1日から",
+        "url": "https://www.traicy.com/posts/20261205387459/",
+        "date": "Fri, 04 Dec 2026 23:15:52 +0000"
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "겨울 한정! 도쿄 프린스 호텔에서 딸기&초콜릿 애프터눈 티를 즐겨보세요!"
+      },
+      "content": {
+        "thumbnail_title": "🍓🍫 도쿄 딸기 초콜릿 애프터눈 티☕️",
+        "cards": [
+          {
+            "title": "기간 한정",
+            "content": "도쿄 프린스 호텔에서 '쇼콜라×딸기 애프터눈 티'를 2024년 12월 1일부터 2025년 3월 12일까지 기간 한정으로 제공합니다.",
+            "alt_text": "애프터눈 티 세트가 놓인 테이블"
+          },
+          {
+            "title": "메뉴 구성",
+            "content": "진한 발로나 초콜릿 테린느와 풍성한 딸기 디저트로 구성된 고급스러운 애프터눈 티를 맛볼 수 있습니다.",
+            "alt_text": "다양한 딸기 디저트와 초콜릿 디저트"
+          },
+          {
+            "title": "특별한 경험",
+            "content": "달콤한 초콜릿과 상큼한 딸기의 완벽한 조화를 도쿄의 아름다운 풍경과 함께 즐기며 특별한 시간을 보낼 수 있습니다.",
+            "alt_text": "창가에 앉아 애프터눈 티를 즐기는 사람"
+          },
+          {
+            "title": "예약 정보",
+            "content": "인기가 예상되므로 방문 전 예약은 필수입니다. 공식 웹사이트 또는 전화로 문의하세요.",
+            "alt_text": "예약 문의 전화번호와 웹사이트 주소"
+          },
+          {
+            "title": "꿀팁",
+            "content": "겨울 시즌 도쿄 여행 중 로맨틱한 시간을 보내고 싶다면 꼭 방문해보세요. 친구, 연인과 함께 방문하기 좋습니다.",
+            "alt_text": "애프터눈 티를 함께 즐기는 커플"
+          }
+        ],
+        "caption": "겨울 시즌 도쿄 여행 필수 코스! 🍓🍫 도쿄 프린스 호텔에서만 맛볼 수 있는 '쇼콜라×딸기 애프터눈 티'가 2024년 12월 1일부터 2025년 3월 12일까지 기간 한정으로 열립니다. 진한 초콜릿과 상큼한 딸기의 완벽한 조화를 경험해보세요! ☕️✨\n\n✅ 기간: 2024.12.01 ~ 2025.03.12\n✅ 장소: 도쿄 프린스 호텔\n✅ 예약 필수!\n\n#일본여행 #도쿄여행 #도쿄호텔 #애프터눈티 #딸기디저트 #초콜릿디저트 #겨울여행 #도쿄카페 #플라잉재팬 #호텔스타그램 #여행스타그램 #먹스타그램 #일본디저트 #기간한정 #도쿄핫플",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#도쿄여행",
+          "#도쿄",
+          "#도쿄호텔",
+          "#애프터눈티",
+          "#딸기",
+          "#초콜릿",
+          "#겨울여행",
+          "#도쿄카페",
+          "#호텔스타그램",
+          "#여행스타그램",
+          "#먹스타그램",
+          "#일본디저트",
+          "#기간한정"
+        ],
+        "alt_texts": [
+          "애프터눈 티 세트가 놓인 테이블",
+          "다양한 딸기 디저트와 초콜릿 디저트",
+          "창가에 앉아 애프터눈 티를 즐기는 사람",
+          "예약 문의 전화번호와 웹사이트 주소",
+          "애프터눈 티를 함께 즐기는 커플"
+        ]
+      },
+      "marketer_analysis": "타겟: 겨울 시즌 도쿄 여행을 계획 중인 20-40대 여성 / 최적 게시 시간: 오후 6-8시 / 기대 반응: 좋아요, 저장, 댓글 문의 / 이 콘텐츠의 강점: 시즌 한정 메뉴, 고급스러운 경험, 도쿄 여행의 특별함 강조",
+      "image": {
+        "keyword": "Tokyo Prince Hotel, chocolate strawberry afternoon tea, limited time offer, winter dessert, luxury hotel, Japan travel",
+        "unsplash_url": "https://unsplash.com/s/photos/Tokyo-Prince-Hotel,-chocolate-strawberry-afternoon-tea,-limited-time-offer,-winter-dessert,-luxury-hotel,-Japan-travel",
+        "pexels_url": "https://www.pexels.com/search/Tokyo%20Prince%20Hotel,%20chocolate%20strawberry%20afternoon%20tea,%20limited%20time%20offer,%20winter%20dessert,%20luxury%20hotel,%20Japan%20travel/"
+      }
+    },
+    {
+      "id": "plan_2d8f6045",
+      "created_at": "2026-12-05T04:21:59.453668",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "スカイマーク、東京/羽田〜神戸・鹿児島線で臨時便　12月・1月に計23便",
+        "url": "https://www.traicy.com/posts/20261205395197/",
+        "date": "Sat, 05 Dec 2026 01:15:18 +0000"
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "겨울철 도쿄-고베/가고시마 여행 계획 중이라면 주목! 스카이마크 임시편 증편 소식 놓치지 마세요!"
+      },
+      "content": {
+        "thumbnail_title": "✈️도쿄-고베/가고시마 ✈️임시편 23편 증편!",
+        "cards": [
+          {
+            "title": "임시편 운항",
+            "content": "스카이마크가 도쿄 하네다-고베, 가고시마 노선에 12월과 1월 총 23편의 임시편을 운항합니다. 겨울철 일본 여행 시 유용하게 활용해 보세요.",
+            "alt_text": "스카이마크 항공기 이미지"
+          },
+          {
+            "title": "12월 운항편",
+            "content": "12월에는 도쿄 하네다-가고시마 노선에 10편의 임시편이 추가됩니다. 가고시마 여행 계획 중이라면 서둘러 예약하세요.",
+            "alt_text": "가고시마 풍경 이미지"
+          },
+          {
+            "title": "1월 운항편",
+            "content": "1월에는 도쿄 하네다-고베 노선에 1편, 도쿄 하네다-가고시마 노선에 12편의 임시편이 운항됩니다. 고베와 가고시마 방문 계획 시 참고하세요.",
+            "alt_text": "고베 풍경 이미지"
+          },
+          {
+            "title": "총 23편",
+            "content": "총 23편의 임시편이 증편되어 겨울철 도쿄를 중심으로 고베와 가고시마를 방문하는 여행객들에게 더 많은 선택지를 제공합니다.",
+            "alt_text": "일본 지도 이미지"
+          },
+          {
+            "title": "예약 팁",
+            "content": "임시편은 조기 마감될 수 있으니, 여행 계획이 있다면 스카이마크 공식 홈페이지에서 운항 스케줄을 확인하고 미리 예약하는 것을 추천합니다.",
+            "alt_text": "예약 화면 이미지"
+          }
+        ],
+        "caption": "✈️ 12월, 1월 도쿄-고베/가고시마 여행 계획 중이신가요? \n스카이마크에서 임시 항공편을 23편 증편 운항합니다! \n겨울철 일본 여행, 더 편안하게 다녀오세요! 🇯🇵\n\n#일본여행 #스카이마크 #항공권 #도쿄여행 #고베여행 #가고시마여행 #일본항공권 #겨울여행 #여행정보",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#스카이마크",
+          "#일본항공",
+          "#도쿄여행",
+          "#고베여행",
+          "#가고시마여행",
+          "#일본교통",
+          "#겨울일본",
+          "#일본소식",
+          "#여행꿀팁",
+          "#항공권정보",
+          "#일본",
+          "#여행",
+          "#일본정보"
+        ],
+        "alt_texts": [
+          "스카이마크 항공기 이미지",
+          "가고시마 풍경 이미지",
+          "고베 풍경 이미지",
+          "일본 지도 이미지",
+          "예약 화면 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 12월~1월 일본, 특히 도쿄, 고베, 가고시마 여행 예정인 한국인 여행자 / 최적 게시 시간: 여행 정보 탐색이 활발한 저녁 시간 (19시~21시) / 기대 반응: 정보성 콘텐츠로 인한 저장 및 문의 증가 / 이 콘텐츠의 강점: 시기적절한 임시편 증편 정보 제공으로 여행 계획에 직접적인 도움 제공",
+      "image": {
+        "keyword": "skymark airlines, tokyo, kobe, kagoshima, flight, winter travel",
+        "unsplash_url": "https://unsplash.com/s/photos/skymark-airlines,-tokyo,-kobe,-kagoshima,-flight,-winter-travel",
+        "pexels_url": "https://www.pexels.com/search/skymark%20airlines,%20tokyo,%20kobe,%20kagoshima,%20flight,%20winter%20travel/"
+      }
+    },
     {
       "id": "plan_a78c2561",
       "created_at": "2026-12-04T11:32:10.501650",
@@ -923,160 +1077,6 @@
         "keyword": "Japan Kyushu travel discount JAL online booking",
         "unsplash_url": "https://unsplash.com/s/photos/Japan-Kyushu-travel-discount-JAL-online-booking",
         "pexels_url": "https://www.pexels.com/search/Japan%20Kyushu%20travel%20discount%20JAL%20online%20booking/"
-      }
-    },
-    {
-      "id": "plan_c5e5a431",
-      "created_at": "2026-12-01T11:49:50.023625",
-      "category": "transport",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "ANA、佐賀の「九州ふっこう応援割」2日14時予約再開。福岡も受付中、航空券＋ホテルが最大3万円引き",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2160986.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "놓치면 후회! 최대 3만엔 할인받고 떠나는 규슈 여행 찬스! ✈️"
-      },
-      "content": {
-        "thumbnail_title": "✈️3만엔 할인! 규슈 여행 찬스!",
-        "cards": [
-          {
-            "title": "사saga 예약 재개!",
-            "content": "ANA 항공, 규슈 지역 여행 지원 사업 '규슈 후코 신 지원 할인' 사가현 예약이 12월 2일 오후 2시부터 재개됩니다. 최대 3만엔 할인 혜택을 놓치지 마세요!",
-            "alt_text": "ANA 항공 로고와 함께 '규슈 후코 신 지원 할인' 안내 이미지"
-          },
-          {
-            "title": "후쿠오카도 OK!",
-            "content": "사가현뿐만 아니라 후쿠오카현도 현재 접수 중입니다. 항공권과 호텔을 묶어 예약하면 파격적인 할인을 받을 수 있어요.",
-            "alt_text": "후쿠오카 타워와 함께 '규슈 후코 신 지원 할인' 안내 이미지"
-          },
-          {
-            "title": "최대 3만엔 할인",
-            "content": "이번 여행 지원 사업을 통해 최대 3만엔까지 할인 혜택을 받을 수 있습니다. 알뜰한 규슈 여행을 계획해 보세요!",
-            "alt_text": "할인율 표시와 함께 '최대 3만엔 할인' 문구가 강조된 이미지"
-          },
-          {
-            "title": "ANA 전용 웹페이지",
-            "content": "예약은 ANA 공식 웹페이지에서만 가능합니다. 12월 2일 오후 2시 이후, 서둘러 예약하세요!",
-            "alt_text": "ANA 공식 웹페이지 접속 화면 이미지"
-          },
-          {
-            "title": "꿀팁!",
-            "content": "여행 기간, 숙박 일수 등에 따라 할인 금액이 달라질 수 있습니다. 자세한 내용은 ANA 웹페이지에서 확인하시고, 인기 지역은 조기 마감될 수 있으니 서두르세요!",
-            "alt_text": "여행 가방과 함께 '서두르세요!' 문구가 적힌 이미지"
-          }
-        ],
-        "caption": "📢 ANA, 사가현 '규슈 후코 신 지원 할인' 예약 재개! 12월 2일 오후 2시부터 ANA 전용 웹페이지에서 신청 가능해요. ✈️ 후쿠오카도 접수 중! 항공권+호텔 묶어 예약 시 최대 3만엔 할인 혜택! 💸 알뜰하고 알찬 규슈 여행, 절호의 찬스를 놓치지 마세요! 지금 바로 예약 GO GO! 👇\n\n#일본여행 #ANA #규슈여행 #후쿠오카여행 #사가현여행 #여행할인 #항공권할인 #호텔할인 #여행꿀팁 #플라잉재팬 #일본가자 #여행스타그램 #여행정보 #규슈 #후코신지원할인",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#ANA",
-          "#규슈여행",
-          "#후쿠오카여행",
-          "#사가현",
-          "#여행할인",
-          "#항공권할인",
-          "#호텔할인",
-          "#규슈후코신지원할인",
-          "#일본알뜰여행",
-          "#여행정보",
-          "#해외여행",
-          "#일본",
-          "#여행스타그램"
-        ],
-        "alt_texts": [
-          "ANA 항공 로고와 함께 '규슈 후코 신 지원 할인' 안내 이미지",
-          "후쿠오카 타워와 함께 '규슈 후코 신 지원 할인' 안내 이미지",
-          "할인율 표시와 함께 '최대 3만엔 할인' 문구가 강조된 이미지",
-          "ANA 공식 웹페이지 접속 화면 이미지",
-          "여행 가방과 함께 '서두르세요!' 문구가 적힌 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 규슈 지역 여행을 계획 중인 한국인 여행자 / 최적 게시 시간: 오후 7시 ~ 9시 (퇴근 후 정보 탐색 시간) / 기대 반응: 높은 관심과 예약 문의 증가 / 이 콘텐츠의 강점: 구체적인 할인 금액과 예약 정보를 명확히 제시하여 즉각적인 행동 유도",
-      "image": {
-        "keyword": "ANA, Kyushu, discount, travel, Japan, Fukuoka, Saga, limited offer, airplane ticket, hotel",
-        "unsplash_url": "https://unsplash.com/s/photos/ANA,-Kyushu,-discount,-travel,-Japan,-Fukuoka,-Saga,-limited-offer,-airplane-ticket,-hotel",
-        "pexels_url": "https://www.pexels.com/search/ANA,%20Kyushu,%20discount,%20travel,%20Japan,%20Fukuoka,%20Saga,%20limited%20offer,%20airplane%20ticket,%20hotel/"
-      }
-    },
-    {
-      "id": "plan_286f8a5a",
-      "created_at": "2026-12-01T11:49:44.529653",
-      "category": "tips",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "旅行支援「九州ふっこう応援割」まとめ。熊本は第2弾の予約スタート、予約サイト別の受付状況を確認しよう【12月版】",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2161003.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 규슈 지역 여행 시 최대 50% 할인 혜택을 받을 수 있는 절호의 찬스!"
-      },
-      "content": {
-        "thumbnail_title": " Kyushu 할인 🇯🇵 50% 득템!",
-        "cards": [
-          {
-            "title": "九州 여행 지원",
-            "content": "일본 규슈 7개 현에서 '규슈 부흥 응원 할인'이 10월 1일 숙박부터 시작되었습니다. 최대 50% 할인 혜택을 놓치지 마세요!",
-            "alt_text": "규슈 지역 지도와 함께 '규슈 부흥 응원 할인' 문구가 적힌 이미지"
-          },
-          {
-            "title": "쿠마모토 2차",
-            "content": "쿠마모토현은 12월 1일부터 2027년 1월~2월 숙박을 대상으로 하는 2차 예약 접수를 시작했습니다. 서둘러 예약하세요!",
-            "alt_text": "쿠마모토성 사진과 함께 '2차 예약 시작' 문구가 적힌 이미지"
-          },
-          {
-            "title": "예약 사이트 확인",
-            "content": "각 예약 사이트별 접수 상황이 다르니, 이용하려는 사이트에서 정확한 예약 가능 여부를 미리 확인하는 것이 중요합니다.",
-            "alt_text": "다양한 여행 예약 웹사이트 로고를 콜라주한 이미지"
-          },
-          {
-            "title": "할인 대상 숙박",
-            "content": "본 할인은 2027년 1월~2월 숙박까지 적용될 예정이며, 지역 및 숙소에 따라 할인율 및 적용 기간이 상이할 수 있습니다.",
-            "alt_text": "일본 전통 료칸 사진과 함께 '숙박 할인' 문구가 적힌 이미지"
-          },
-          {
-            "title": "꿀팁!",
-            "content": "인기 있는 지역이나 숙소는 조기 마감될 수 있으니, 여행 계획을 세우자마자 바로 예약하는 것을 추천합니다. 늦으면 후회할지도 몰라요!",
-            "alt_text": "달력에 체크 표시가 되어 있는 이미지, '빠른 예약 필수!' 문구 포함"
-          }
-        ],
-        "caption": "🇯🇵 일본 규슈 여행 계획 중이신가요? \n\n지금 바로 '규슈 부흥 응원 할인'으로 최대 50% 할인받고 알뜰하게 여행하세요! \n\n특히 쿠마모토현은 2027년 1월-2월 숙박 대상 2차 예약이 시작되었으니 서둘러야 해요!\n\n여행 계획 세우자마자 바로 예약하는 센스! 잊지 마세요 😉\n\n#규슈여행 #일본할인 #여행꿀팁 #플라잉재팬",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#규슈여행",
-          "#일본할인",
-          "#여행지원",
-          "#쿠마모토",
-          "#후쿠오카",
-          "#오이타",
-          "#나가사키",
-          "#사가",
-          "#미야자키",
-          "#가고시마",
-          "#료칸할인",
-          "#일본숙소",
-          "#여행정보"
-        ],
-        "alt_texts": [
-          "규슈 지역 지도와 함께 '규슈 부흥 응원 할인' 문구가 적힌 이미지",
-          "쿠마모토성 사진과 함께 '2차 예약 시작' 문구가 적힌 이미지",
-          "다양한 여행 예약 웹사이트 로고를 콜라주한 이미지",
-          "일본 전통 료칸 사진과 함께 '숙박 할인' 문구가 적힌 이미지",
-          "달력에 체크 표시가 되어 있는 이미지, '빠른 예약 필수!' 문구 포함"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 규슈 지역 여행을 계획 중인 한국인 여행자 / 최적 게시 시간: 화요일, 목요일 오후 6시-9시 / 기대 반응: 예약 문의 증가, 정보 공유 활발 / 이 콘텐츠의 강점: 실질적인 할인 정보 제공으로 즉각적인 여행 계획 수정 유도",
-      "image": {
-        "keyword": "Kyushu travel discount, Japan accommodation offer, Kumamoto reservation",
-        "unsplash_url": "https://unsplash.com/s/photos/Kyushu-travel-discount,-Japan-accommodation-offer,-Kumamoto-reservation",
-        "pexels_url": "https://www.pexels.com/search/Kyushu%20travel%20discount,%20Japan%20accommodation%20offer,%20Kumamoto%20reservation/"
       }
     }
   ]
