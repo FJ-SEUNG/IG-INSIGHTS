@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-05T07:28:12.398891",
+  "last_updated": "2026-12-06T03:56:49.684149",
   "plans": [
+    {
+      "id": "plan_3ba2bf98",
+      "created_at": "2026-12-06T03:56:47.683967",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "ザ・キャピトルホテル東急、クリスマスパフェや限定コースを提供　12月1日から",
+        "url": "https://www.traicy.com/posts/20261206388134/",
+        "date": "Sun, 06 Dec 2026 00:15:34 +0000"
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "도쿄 최고급 호텔에서 즐기는 크리스마스 스페셜 메뉴!"
+      },
+      "content": {
+        "thumbnail_title": "🎄도쿄 캐피톨 호텔 크리스마스 🎄",
+        "cards": [
+          {
+            "title": "특별 코스",
+            "content": "더 캐피톨 호텔 도큐에서 12월 1일부터 25일까지 크리스마스 한정 특별 메뉴를 제공합니다. 잊지 못할 연말을 위한 미식 경험을 선사합니다.",
+            "alt_text": "고급스러운 레스토랑 내부의 테이블 세팅"
+          },
+          {
+            "title": "올데이 다이닝",
+            "content": "올데이 다이닝 'ORIGAMI'에서는 12월 19일부터 '크리스마스 아뮤즈'와 '해산물과 아보카도 딥의 크리스마스 트리' 등 특별한 요리를 선보입니다.",
+            "alt_text": "아름다운 크리스마스 트리 모양의 음식"
+          },
+          {
+            "title": "크리스마스 파페",
+            "content": "크리스마스 시즌을 맞아 특별히 준비된 럭셔리한 크리스마스 파페를 맛볼 수 있습니다. 달콤함과 특별함이 가득한 디저트 타임을 즐겨보세요.",
+            "alt_text": "화려하고 먹음직스러운 크리스마스 파페"
+          },
+          {
+            "title": "예약 필수",
+            "content": "인기가 많을 것으로 예상되니, 방문 전 호텔에 문의하여 예약하시는 것을 강력히 추천합니다. 특히 주말이나 저녁 시간대는 서둘러 예약하세요.",
+            "alt_text": "레스토랑 예약 안내판"
+          },
+          {
+            "title": "연말 분위기",
+            "content": "연인, 가족과 함께 도쿄의 최고급 호텔에서 로맨틱하고 따뜻한 크리스마스 분위기를 만끽하며 특별한 추억을 만들어 보세요.",
+            "alt_text": "호텔 로비의 아름다운 크리스마스 장식"
+          }
+        ],
+        "caption": "✨ 도쿄에서 로맨틱한 연말을 보내고 싶다면? \n더 캐피톨 호텔 도큐에서 12월 1일부터 25일까지 특별한 크리스마스 메뉴를 선보입니다! 🎄 \n고급스러운 다이닝 코스와 달콤한 크리스마스 파페로 잊지 못할 순간을 만들어 보세요. \n\n📍 기간: 2023년 12월 1일 ~ 12월 25일\n📍 장소: 더 캐피톨 호텔 도큐 (올데이 다이닝 'ORIGAMI' 등)\n\n#일본여행 #도쿄여행 #크리스마스 #연말 #호텔추천 #미식여행 #플라잉재팬",
+        "hashtags": [
+          "#일본여행",
+          "#도쿄여행",
+          "#크리스마스",
+          "#연말",
+          "#호텔추천",
+          "#미식여행",
+          "#캐피톨호텔",
+          "#도쿄맛집",
+          "#크리스마스디너",
+          "#한정메뉴",
+          "#겨울여행",
+          "#플라잉재팬",
+          "#일본크리스마스",
+          "#도쿄호텔",
+          "#여행정보"
+        ],
+        "alt_texts": [
+          "고급스러운 레스토랑 내부의 테이블 세팅",
+          "아름다운 크리스마스 트리 모양의 음식",
+          "화려하고 먹음직스러운 크리스마스 파페",
+          "레스토랑 예약 안내판",
+          "호텔 로비의 아름다운 크리스마스 장식"
+        ]
+      },
+      "marketer_analysis": "타겟: 연말 시즌 도쿄 방문 예정인 2030 커플 및 가족 여행객 / 최적 게시 시간: 평일 오후 7시 ~ 9시 / 기대 반응: 높은 관심과 문의, 레스토랑 예약 정보 탐색 / 이 콘텐츠의 강점: 고급 호텔의 특별한 시즌 한정 메뉴 정보로 희소성 높음",
+      "image": {
+        "keyword": "Christmas luxury hotel dinner Tokyo",
+        "unsplash_url": "https://unsplash.com/s/photos/Christmas-luxury-hotel-dinner-Tokyo",
+        "pexels_url": "https://www.pexels.com/search/Christmas%20luxury%20hotel%20dinner%20Tokyo/"
+      }
+    },
+    {
+      "id": "plan_c4aab0c8",
+      "created_at": "2026-12-06T03:56:42.786140",
+      "category": "hotplace",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "日本RV協会、新たに36か所の車中泊スポット認定。貸切プール付き「藤Land RVパーク」や日帰り天然温泉施設の「RVパーク かすかべ湯元温泉」ほか",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2162022.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본에서 자유로운 여행을 꿈꾸는 당신을 위한 새로운 차박 성지 36곳 대공개!"
+      },
+      "content": {
+        "thumbnail_title": "🚗일본 신상 차박 스팟 36곳!🚗",
+        "cards": [
+          {
+            "title": "새로운 RV파크",
+            "content": "일본RV협회가 11월 말 기준, 총 36곳의 신규 차박 시설 'RV파크'를 추가로 인정했습니다. 이제 일본 전역에서 더욱 편리하게 차박을 즐길 수 있게 되었어요.",
+            "alt_text": "새롭게 인정된 일본 RV파크 지도 이미지"
+          },
+          {
+            "title": "프라이빗 풀장",
+            "content": "이 중에는 프라이빗 풀장이 있는 '후지랜드 RV 파크'와 같은 특별한 시설도 포함되어 있습니다. 나만의 공간에서 특별한 휴식을 경험해보세요.",
+            "alt_text": "개인 풀장이 있는 RV 파크 시설 이미지"
+          },
+          {
+            "title": "온천 연계",
+            "content": "또한, 일일 천연 온천 시설과 연결된 'RV파크 카스카베 유모토 온천'도 새롭게 추가되었습니다. 차박과 함께 온천욕까지 즐길 수 있는 최고의 조합이에요.",
+            "alt_text": "온천 시설과 연결된 RV 파크 이미지"
+          },
+          {
+            "title": "다양한 경험",
+            "content": "이번에 추가된 36곳은 단순히 잠만 자는 공간을 넘어, 각 지역의 특색과 관광을 연계할 수 있는 다양한 매력을 갖춘 곳들로 채워졌습니다.",
+            "alt_text": "다양한 자연 경관 속 RV 파크 이미지"
+          },
+          {
+            "title": "차박 꿀팁",
+            "content": "일본 차박 여행 시, 예약은 필수! 특히 인기 있는 RV파크는 미리 예약해야 원하는 날짜에 이용 가능합니다. RV파크 공식 홈페이지에서 상세 정보를 확인하고 예약하세요.",
+            "alt_text": "RV 차량이 주차된 캠핑장의 밤 풍경 이미지"
+          }
+        ],
+        "caption": "🚗일본 차박 여행 꿈꾸는 분들 주목!🚗\n일본RV협회에서 11월 말 기준으로 무려 36곳의 신규 차박 시설 'RV파크'를 추가로 인정했어요.\n프라이빗 풀장이 있는 곳부터 천연 온천과 연결된 곳까지! ♨️\n이제 일본에서 더욱 다채롭고 편리한 차박 여행을 즐길 수 있게 되었답니다.\n나만의 속도로 일본을 누비고 싶다면, 새로운 RV파크 정보를 꼭 확인해보세요! 😉",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#일본차박",
+          "#RV파크",
+          "#일본숙소",
+          "#일본자유여행",
+          "#일본캠핑",
+          "#차박성지",
+          "#일본RV",
+          "#일본자동차여행",
+          "#일본여행정보",
+          "#여행꿀팁",
+          "#일본명소",
+          "#일본근교",
+          "#일본여행준비"
+        ],
+        "alt_texts": [
+          "새롭게 인정된 일본 RV파크 지도 이미지",
+          "개인 풀장이 있는 RV 파크 시설 이미지",
+          "온천 시설과 연결된 RV 파크 이미지",
+          "다양한 자연 경관 속 RV 파크 이미지",
+          "RV 차량이 주차된 캠핑장의 밤 풍경 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본에서 자유롭고 활동적인 여행을 선호하는 2030 한국인 여행자 / 최적 게시 시간: 평일 저녁 7시~9시 / 기대 반응: 정보성 콘텐츠에 대한 관심 및 저장, 공유 / 이 콘텐츠의 강점: 실제 여행에 직접적으로 도움을 주는 구체적인 정보 (신규 시설 36곳, 특징별 소개) 제공",
+      "image": {
+        "keyword": "Japan RV park, campervan site Japan, new camping spots Japan, private pool RV park, hot spring RV park Japan",
+        "unsplash_url": "https://unsplash.com/s/photos/Japan-RV-park,-campervan-site-Japan,-new-camping-spots-Japan,-private-pool-RV-park,-hot-spring-RV-park-Japan",
+        "pexels_url": "https://www.pexels.com/search/Japan%20RV%20park,%20campervan%20site%20Japan,%20new%20camping%20spots%20Japan,%20private%20pool%20RV%20park,%20hot%20spring%20RV%20park%20Japan/"
+      }
+    },
     {
       "id": "plan_8200565e",
       "created_at": "2026-12-05T07:28:10.398715",
@@ -923,160 +1077,6 @@
         "keyword": "Tokyo Station Bento Expo, Japanese bento, Gransta Tokyo, New Year's travel food, Japan train station food",
         "unsplash_url": "https://unsplash.com/s/photos/Tokyo-Station-Bento-Expo,-Japanese-bento,-Gransta-Tokyo,-New-Year's-travel-food,-Japan-train-station-food",
         "pexels_url": "https://www.pexels.com/search/Tokyo%20Station%20Bento%20Expo,%20Japanese%20bento,%20Gransta%20Tokyo,%20New%20Year's%20travel%20food,%20Japan%20train%20station%20food/"
-      }
-    },
-    {
-      "id": "plan_0cb0c2d6",
-      "created_at": "2026-12-02T18:20:25.911179",
-      "category": "transport",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "グットリ、第2弾「熊本ふっこう応援割」予約スタート。1～2月宿泊分が60％オフ、航空券付きは最大3万円引きに",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2160996.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 여행 경비를 최대 60%까지 할인받을 수 있는 절호의 찬스!"
-      },
-      "content": {
-        "thumbnail_title": "✈️熊本 60% 할인 찬스!",
-        "cards": [
-          {
-            "title": "熊本 할인 시작",
-            "content": "일본 여행 예약 사이트 '굿트립 익스프레스'에서 2차 '구마모토 부흥 응원 할인' 예약이 시작되었습니다. 1월~2월 숙박 시 최대 60% 할인 혜택을 받을 수 있습니다.",
-            "alt_text": "구마모토 지역 지도와 할인율이 강조된 이미지"
-          },
-          {
-            "title": "항공권 포함 시",
-            "content": "이번 할인 프로모션은 항공권이 포함된 패키지 상품의 경우 최대 3만 엔까지 할인 혜택을 제공합니다. 알뜰한 일본 여행을 계획 중이라면 꼭 확인하세요.",
-            "alt_text": "비행기 티켓과 할인 금액이 표시된 이미지"
-          },
-          {
-            "title": "할인 대상",
-            "content": "본 할인은 1월과 2월에 숙박하는 분들을 대상으로 합니다. 구마모토 지역의 아름다운 풍경과 맛집을 저렴하게 즐길 수 있는 기회입니다.",
-            "alt_text": "구마모토의 아름다운 자연 풍경 이미지"
-          },
-          {
-            "title": "예약 방법",
-            "content": "예약은 12월 1일부터 시작되었으며, '굿트립 익스프레스' 웹사이트에서 자세한 내용을 확인하고 예약할 수 있습니다.",
-            "alt_text": "컴퓨터 화면에 예약 사이트가 열려있는 이미지"
-          },
-          {
-            "title": "놓치지 마세요!",
-            "content": "한정된 기간과 수량으로 진행되니, 구마모토 여행을 계획하고 있다면 서둘러 예약하는 것을 추천합니다. 할인율이 매우 높아 조기 마감될 수 있습니다.",
-            "alt_text": "시계와 함께 '서두르세요!' 문구가 강조된 이미지"
-          }
-        ],
-        "caption": "🚨일본 여행 필수 정보!🚨\n\n✈️구마모토 지역 여행 경비를 최대 60%까지 할인받을 수 있는 절호의 찬스가 왔어요!\n\n1월~2월 숙박 시 파격적인 할인이 적용되며, 항공권 포함 시 최대 3만 엔까지 추가 할인!\n\n알뜰하게 구마모토의 매력을 만끽할 기회, 지금 바로 예약하세요! 🇯🇵✨\n\n#일본여행 #구마모토 #일본할인 #여행꿀팁 #플라잉재팬",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#구마모토",
-          "#일본할인",
-          "#여행스타그램",
-          "#일본여행정보",
-          "#해외여행",
-          "#여행꿀팁",
-          "#일본자유여행",
-          "#여행프로모션",
-          "#일본숙소",
-          "#일본항공권",
-          "# Kyushu",
-          "#일본이벤트",
-          "#여행"
-        ],
-        "alt_texts": [
-          "구마모토 지역 지도와 할인율이 강조된 이미지",
-          "비행기 티켓과 할인 금액이 표시된 이미지",
-          "구마모토의 아름다운 자연 풍경 이미지",
-          "컴퓨터 화면에 예약 사이트가 열려있는 이미지",
-          "시계와 함께 '서두르세요!' 문구가 강조된 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 구마모토 지역 여행을 계획 중인 한국인 여행자 / 최적 게시 시간: 저녁 8시~10시 / 기대 반응: 높은 관심과 예약 문의 증가, 정보 공유 확산 / 이 콘텐츠의 강점: 파격적인 할인율로 즉각적인 여행 계획 유도 및 높은 클릭률 기대",
-      "image": {
-        "keyword": "Kumamoto discount, Japan travel deal, flight and hotel package, limited time offer, travel savings",
-        "unsplash_url": "https://unsplash.com/s/photos/Kumamoto-discount,-Japan-travel-deal,-flight-and-hotel-package,-limited-time-offer,-travel-savings",
-        "pexels_url": "https://www.pexels.com/search/Kumamoto%20discount,%20Japan%20travel%20deal,%20flight%20and%20hotel%20package,%20limited%20time%20offer,%20travel%20savings/"
-      }
-    },
-    {
-      "id": "plan_cc5bb72e",
-      "created_at": "2026-12-02T18:20:18.311864",
-      "category": "transport",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "京成電鉄、大晦日に終夜運転の臨時ダイヤ。スカイライナー車両の初詣特急「成田山開運号」や柴又行き三が日増発も",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2161256.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "연말연시 일본 여행, 교통편 놓치지 않도록 미리 확인하세요!"
-      },
-      "content": {
-        "thumbnail_title": "✨연말연시 일본 교통 총정리✨",
-        "cards": [
-          {
-            "title": "심야 운행",
-            "content": "12월 31일(대만) 심야, 게이세이 전철은 종야 운행을 실시합니다. 특히 새해 첫 참배객을 위한 '나리타산 카이운호'가 운행됩니다.",
-            "alt_text": "심야 열차 운행 안내"
-          },
-          {
-            "title": "나리타산",
-            "content": "나리타산 신쇼지(成田山新勝寺) 새해 첫 참배를 위한 '나리타산 카이운호'는 스카이라이너 차량으로 운행됩니다. 정확한 운행 시간은 게이세이 전철 홈페이지 확인 필수!",
-            "alt_text": "나리타산 첫 참배 열차"
-          },
-          {
-            "title": "시바마타",
-            "content": "1월 1일부터 3일까지는 시바마타(柴又) 방면 열차도 증편 운행됩니다. 연휴 기간 동안 시바마타 방문 계획이 있다면 참고하세요.",
-            "alt_text": "시바마타행 열차 증편"
-          },
-          {
-            "title": "연말연시",
-            "content": "게이세이 전철은 연말연시 기간 동안 이용객 편의를 위해 임시 증편 다이어를 발표했습니다. 자세한 시간표는 변동될 수 있으니 출발 전 확인은 필수입니다.",
-            "alt_text": "연말연시 특별 운행"
-          },
-          {
-            "title": "꿀팁",
-            "content": "연말연시 일본은 많은 인파로 붐빌 수 있습니다. 특히 심야나 새벽 시간대 교통편은 미리 확인하고 예약하는 것이 좋습니다. 예상치 못한 지연이나 취소에 대비하세요!",
-            "alt_text": "교통편 미리 확인하기"
-          }
-        ],
-        "caption": "안녕하세요, 플라잉재팬입니다! ✈️\n연말연시 일본 여행 계획 중이신가요? 🎌\n게이세이 전철에서 연말연시 특별 운행 정보를 발표했습니다! 특히 12월 31일 종야 운행과 새해 첫 참배를 위한 '나리타산 카이운호' 운행 소식은 꼭 확인하세요.\n시바마타 방면 열차도 증편되니, 연휴 기간 방문 계획이 있다면 놓치지 마세요! 🗓️\n\n#일본여행 #연말연시 #게이세이전철 #나리타산 #시바마타 #교통정보 #일본교통 #새해첫날 #일본축제 #여행꿀팁 #플라잉재팬 #일본여행정보 #여행준비 #연휴여행 #일본이벤트",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#일본교통",
-          "#게이세이전철",
-          "#나리타산",
-          "#시바마타",
-          "#연말연시",
-          "#새해첫날",
-          "#일본여행정보",
-          "#여행준비",
-          "#일본이벤트",
-          "#교통정보",
-          "#여행꿀팁",
-          "#일본축제",
-          "#연휴여행"
-        ],
-        "alt_texts": [
-          "심야 열차 운행 안내",
-          "나리타산 첫 참배 열차",
-          "시바마타행 열차 증편",
-          "연말연시 특별 운행",
-          "교통편 미리 확인하기"
-        ]
-      },
-      "marketer_analysis": "타겟: 연말연시 일본 여행을 계획 중인 한국인 여행자 / 최적 게시 시간: 평일 오후 5시~7시 (퇴근 후 정보 탐색 시간) / 기대 반응: 정보 유용성에 대한 긍정적 피드백, 저장 및 공유 증가 / 이 콘텐츠의 강점: 시기적절한 교통 정보 제공으로 실질적인 여행 준비 도움",
-      "image": {
-        "keyword": "Japanese train, New Year's Eve, Narita-san, Train schedule, Travel Japan",
-        "unsplash_url": "https://unsplash.com/s/photos/Japanese-train,-New-Year's-Eve,-Narita-san,-Train-schedule,-Travel-Japan",
-        "pexels_url": "https://www.pexels.com/search/Japanese%20train,%20New%20Year's%20Eve,%20Narita-san,%20Train%20schedule,%20Travel%20Japan/"
       }
     }
   ]
