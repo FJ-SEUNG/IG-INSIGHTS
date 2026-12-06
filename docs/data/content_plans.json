@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-06T03:56:49.684149",
+  "last_updated": "2026-12-06T07:14:53.398843",
   "plans": [
+    {
+      "id": "plan_b9c2a9fb",
+      "created_at": "2026-12-06T07:14:51.398673",
+      "category": "hotplace",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "「アパホテルステイ〈小松グランド〉」、11月2日リブランドオープン　オールインクルーシブ",
+        "url": "https://www.traicy.com/posts/20261206388098/",
+        "date": "Sat, 05 Dec 2026 22:15:45 +0000"
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 여행 중 숙박 고민 끝! 올인클루시브 호텔로 편안하게 쉬어가세요!"
+      },
+      "content": {
+        "thumbnail_title": "✨아파호텔 리브랜딩✨",
+        "cards": [
+          {
+            "title": "새로운 시작",
+            "content": "기존 '아파호텔〈고마쓰 그랜드〉'가 2023년 11월 2일 '아파호텔스테이〈고마쓰 그랜드〉'로 리브랜딩 오픈했어요.",
+            "alt_text": "호텔 외관 이미지"
+          },
+          {
+            "title": "올인클루시브",
+            "content": "이번 리브랜딩의 가장 큰 특징은 '올인클루시브' 컨셉으로, 숙박과 식사, 서비스 등을 한 번에 해결할 수 있습니다.",
+            "alt_text": "호텔 내부 라운지 이미지"
+          },
+          {
+            "title": "다양한 객실",
+            "content": "싱글, 더블, 트윈, 트리플, 화양실, 스위트 등 총 125개의 객실이 준비되어 있어 여행 스타일에 맞춰 선택 가능해요.",
+            "alt_text": "다양한 타입의 객실 이미지"
+          },
+          {
+            "title": "위치 정보",
+            "content": "일본 이시카와현 고마쓰시에 위치하며, 지역 관광과 함께 편안한 휴식을 제공합니다.",
+            "alt_text": "호텔 위치 지도 이미지"
+          },
+          {
+            "title": "꿀팁",
+            "content": "올인클루시브 혜택을 최대한 활용하여 추가 비용 없이 풍성한 여행을 즐겨보세요. 미리 예약하면 더 좋습니다!",
+            "alt_text": "호텔에서 제공하는 음식 이미지"
+          }
+        ],
+        "caption": "일본 여행 중 편안한 숙소를 찾고 계신가요? 🇯🇵\n이시카와현 고마쓰에 위치한 '아파호텔스테이〈고마쓰 그랜드〉'가 11월 2일, 올인클루시브 컨셉으로 새롭게 오픈했어요!\n총 125개의 다양한 객실과 함께 숙박, 식사, 서비스를 한 번에 해결할 수 있어 더욱 편리하답니다.\n일본 여행의 새로운 쉼표를 이곳에서 경험해보세요! ✨",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#아파호텔",
+          "#고마쓰",
+          "#이시카와현",
+          "#일본숙소",
+          "#올인클루시브",
+          "#호텔추천",
+          "#일본호텔",
+          "#여행정보",
+          "#일본자유여행",
+          "#일본가볼만한곳",
+          "#해외여행",
+          "#호캉스",
+          "#신규오픈"
+        ],
+        "alt_texts": [
+          "호텔 외관 이미지",
+          "호텔 내부 라운지 이미지",
+          "다양한 타입의 객실 이미지",
+          "호텔 위치 지도 이미지",
+          "호텔에서 제공하는 음식 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행을 계획 중인 2040 한국인 / 최적 게시 시간: 평일 저녁 7-9시, 주말 오후 3-5시 / 기대 반응: 숙박 정보에 대한 관심 및 문의 증가, 예약 전환율 상승 / 이 콘텐츠의 강점: 최신 리브랜딩 정보와 올인클루시브라는 매력적인 컨셉을 결합하여 실질적인 여행 계획에 도움을 줄 수 있음.",
+      "image": {
+        "keyword": "APA Hotel Stay Komatsu Grand, all-inclusive hotel, Japan travel accommodation, Ishikawa prefecture hotel, new hotel opening",
+        "unsplash_url": "https://unsplash.com/s/photos/APA-Hotel-Stay-Komatsu-Grand,-all-inclusive-hotel,-Japan-travel-accommodation,-Ishikawa-prefecture-hotel,-new-hotel-opening",
+        "pexels_url": "https://www.pexels.com/search/APA%20Hotel%20Stay%20Komatsu%20Grand,%20all-inclusive%20hotel,%20Japan%20travel%20accommodation,%20Ishikawa%20prefecture%20hotel,%20new%20hotel%20opening/"
+      }
+    },
+    {
+      "id": "plan_17c49ee4",
+      "created_at": "2026-12-06T07:14:46.276822",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "大阪ステーションホテル、「Afternoon Tea “VOYAGE” La saison des Sora-uki fraises」を提供　12月26日から",
+        "url": "https://www.traicy.com/posts/20261206394760/",
+        "date": "Sat, 05 Dec 2026 23:15:59 +0000"
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "오사카 스테이션 호텔에서 즐기는 특별한 딸기 애프터눈 티!"
+      },
+      "content": {
+        "thumbnail_title": "🍓오사카 호텔 애프터눈 티🍓",
+        "cards": [
+          {
+            "title": "특별한 시즌",
+            "content": "오사카 스테이션 호텔에서 12월 26일부터 '겨울 딸기' 시즌을 맞아 'Afternoon Tea “VOYAGE” La saison des Sora-uki fraises'를 제공합니다.",
+            "alt_text": "오사카 스테이션 호텔 외관"
+          },
+          {
+            "title": "메뉴 이름",
+            "content": "애프터눈 티 세트의 정식 명칭은 'Afternoon Tea “VOYAGE” La saison des Sora-uki fraises' 입니다. 겨울 딸기의 맛을 테마로 합니다.",
+            "alt_text": "애프터눈 티 메뉴 이미지"
+          },
+          {
+            "title": "제공 기간",
+            "content": "이 특별한 애프터눈 티는 2024년 12월 26일부터 시작됩니다. 정확한 종료일은 추후 공지될 예정입니다.",
+            "alt_text": "달력 이미지에 12월 26일 표시"
+          },
+          {
+            "title": "장소",
+            "content": "오사카 스테이션 호텔 (THE OSAKA STATION HOTEL, Autograph Collection)에서 만나볼 수 있습니다. 오사카역과 연결되어 편리합니다.",
+            "alt_text": "호텔 내부 라운지 모습"
+          },
+          {
+            "title": "꿀팁",
+            "content": "겨울 시즌 한정 메뉴이므로, 방문 계획이 있다면 미리 호텔 웹사이트를 통해 예약하는 것을 추천합니다. 특히 주말이나 공휴일은 예약이 빨리 마감될 수 있습니다.",
+            "alt_text": "예약 페이지 스크린샷"
+          }
+        ],
+        "caption": "오사카 여행 중이라면 놓칠 수 없는 특별한 경험! 🍓 \n오사카 스테이션 호텔에서 12월 26일부터 겨울 딸기를 테마로 한 'Afternoon Tea “VOYAGE” La saison des Sora-uki fraises'를 선보입니다. \n달콤한 겨울 딸기와 함께 여유로운 시간을 즐겨보세요! \n📌 예약은 필수!",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#오사카여행",
+          "#오사카호텔",
+          "#애프터눈티",
+          "#겨울딸기",
+          "#오사카맛집",
+          "#호텔추천",
+          "#일본디저트",
+          "#여행정보",
+          "#12월여행",
+          "#일본가볼만한곳",
+          "#오사카",
+          "#딸기디저트",
+          "#호캉스"
+        ],
+        "alt_texts": [
+          "오사카 스테이션 호텔 외관",
+          "애프터눈 티 메뉴 이미지",
+          "달력 이미지에 12월 26일 표시",
+          "호텔 내부 라운지 모습",
+          "예약 페이지 스크린샷"
+        ]
+      },
+      "marketer_analysis": "타겟: 오사카 여행 예정인 2040 한국인 여성 / 최적 게시 시간: 오후 6시 ~ 8시 / 기대 반응: 높은 관심과 예약 문의, 저장 / 이 콘텐츠의 강점: 시즌 한정 메뉴, 유명 호텔, 구체적인 날짜와 메뉴명 제공",
+      "image": {
+        "keyword": "Osaka Station Hotel afternoon tea, strawberry, winter limited, Japanese dessert, luxury hotel",
+        "unsplash_url": "https://unsplash.com/s/photos/Osaka-Station-Hotel-afternoon-tea,-strawberry,-winter-limited,-Japanese-dessert,-luxury-hotel",
+        "pexels_url": "https://www.pexels.com/search/Osaka%20Station%20Hotel%20afternoon%20tea,%20strawberry,%20winter%20limited,%20Japanese%20dessert,%20luxury%20hotel/"
+      }
+    },
     {
       "id": "plan_3ba2bf98",
       "created_at": "2026-12-06T03:56:47.683967",
@@ -923,160 +1077,6 @@
         "keyword": "tokyo disneyland, tokyo disneysea, 25th anniversary, special menu, night view, event",
         "unsplash_url": "https://unsplash.com/s/photos/tokyo-disneyland,-tokyo-disneysea,-25th-anniversary,-special-menu,-night-view,-event",
         "pexels_url": "https://www.pexels.com/search/tokyo%20disneyland,%20tokyo%20disneysea,%2025th%20anniversary,%20special%20menu,%20night%20view,%20event/"
-      }
-    },
-    {
-      "id": "plan_d476be76",
-      "created_at": "2026-12-02T21:22:46.403607",
-      "category": "transport",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "セントレア、秋田・仙台・新潟路線利用者限定。12月～2月は駐車場最大2日分が無料に",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2161323.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 여행 시 주차비 부담 확 줄여주는 꿀팁!"
-      },
-      "content": {
-        "thumbnail_title": "✈️일본 주차비 2일 무료!",
-        "cards": [
-          {
-            "title": "주차비 무료!",
-            "content": "일본 중부 국제공항 센트레아에서 12월부터 2월까지 '센트레아 주차장 최대 2일 무료 캠페인'을 실시합니다.",
-            "alt_text": "일본 센트레아 공항 주차장 무료 캠페인 안내 이미지"
-          },
-          {
-            "title": "대상 노선",
-            "content": "아키타, 센다이, 니가타 노선 이용객이라면 누구나 혜택을 받을 수 있습니다.",
-            "alt_text": "아키타, 센다이, 니가타 노선 아이콘 이미지"
-          },
-          {
-            "title": "기간 확인!",
-            "content": "캠페인 기간은 2023년 12월부터 2024년 2월까지입니다. 겨울 여행 계획 시 참고하세요!",
-            "alt_text": "달력 아이콘과 함께 캠페인 기간 표시 이미지"
-          },
-          {
-            "title": "주차 꿀팁",
-            "content": "최대 2일까지 무료 주차가 가능하니, 짧은 여행 시 주차비 부담을 크게 줄일 수 있습니다.",
-            "alt_text": "자동차와 돈 아이콘을 활용한 주차비 절약 이미지"
-          },
-          {
-            "title": "이용 시 주의사항",
-            "content": "정확한 대상 노선 및 무료 주차 조건은 센트레아 공항 홈페이지에서 확인하시는 것이 좋습니다.",
-            "alt_text": "주의 표시와 함께 공항 로고 이미지"
-          }
-        ],
-        "caption": "일본 센트레아 공항 이용 시 주차비 걱정 끝! ✈️\n아키타, 센다이, 니가타 노선 이용객 대상 12월~2월까지 최대 2일 주차비 무료 캠페인이 진행됩니다.\n겨울 일본 여행 계획 중이라면 꼭 챙겨야 할 꿀팁! 🤩\n\n#일본여행 #센트레아공항 #주차비무료 #일본주차 #겨울여행 #일본여행꿀팁 #플라잉재팬",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#센트레아",
-          "#나고야",
-          "#일본주차",
-          "#일본여행꿀팁",
-          "#겨울여행",
-          "#일본항공권",
-          "#일본교통",
-          "#여행정보",
-          "#주차비절약",
-          "#일본자유여행",
-          "#여행스타그램",
-          "#일본",
-          "#해외여행"
-        ],
-        "alt_texts": [
-          "일본 센트레아 공항 주차장 무료 캠페인 안내 이미지",
-          "아키타, 센다이, 니가타 노선 아이콘 이미지",
-          "달력 아이콘과 함께 캠페인 기간 표시 이미지",
-          "자동차와 돈 아이콘을 활용한 주차비 절약 이미지",
-          "주의 표시와 함께 공항 로고 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 센트레아 공항을 이용하는 한국인 여행자 / 최적 게시 시간: 오후 6시~8시 (퇴근 후 정보 탐색 시간) / 기대 반응: 정보성 게시물에 대한 높은 관심, 저장율 증가 / 이 콘텐츠의 강점: 실질적인 비용 절감 혜택 정보 제공, 명확한 대상 및 기간 명시",
-      "image": {
-        "keyword": "Centrair Airport parking free campaign",
-        "unsplash_url": "https://unsplash.com/s/photos/Centrair-Airport-parking-free-campaign",
-        "pexels_url": "https://www.pexels.com/search/Centrair%20Airport%20parking%20free%20campaign/"
-      }
-    },
-    {
-      "id": "plan_5078c71a",
-      "created_at": "2026-12-02T21:22:41.041224",
-      "category": "event",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "年末年始に食べたい駅弁はどれ？　グランスタ東京の売上No.1弁当が集結「TOKYO BENTO EXPO（駅すぽ）」12月21日～1月末開催",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2161397.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 도쿄역에서 연말연시를 책임질 역대급 도시락 페어가 열려요! 🍱"
-      },
-      "content": {
-        "thumbnail_title": "도쿄역 🍱 도시락 박람회!",
-        "cards": [
-          {
-            "title": "기간 확인!",
-            "content": "2024년 12월 21일부터 2027년 1월 31일까지, 무려 2년 넘게 진행되는 'TOKYO BENTO EXPO'에 참여하세요!",
-            "alt_text": "행사 기간을 명시한 캘린더 이미지"
-          },
-          {
-            "title": "어디서 열리나요?",
-            "content": "JR 도쿄역의 에키나카 상업 시설 '그랑스타 도쿄'에서 개최됩니다. 도쿄 여행의 시작과 끝을 책임질 최적의 장소죠!",
-            "alt_text": "도쿄역 그랑스타 내부 이미지"
-          },
-          {
-            "title": "역대급 라인업!",
-            "content": "그랑스타 도쿄의 역대 판매량 1위 도시락들이 한자리에 모입니다. 어떤 도시락이 여러분의 취향을 저격할까요?",
-            "alt_text": "다양한 일본 도시락 사진 콜라주"
-          },
-          {
-            "title": "연말연시 필수템!",
-            "content": "오랜 시간 동안 사랑받아온 명물 도시락들을 맛보며 일본 여행의 특별한 추억을 만들어보세요. 기차 안에서 먹어도 꿀맛!",
-            "alt_text": "창밖 풍경을 보며 도시락을 먹는 사람 이미지"
-          },
-          {
-            "title": "꿀팁!",
-            "content": "인기 도시락은 조기 소진될 수 있으니, 방문 전 SNS 등을 통해 라인업을 확인하고 서둘러 방문하는 것을 추천해요!",
-            "alt_text": "빠르게 걸어가는 사람의 발 이미지"
-          }
-        ],
-        "caption": "일본 도쿄역에서 열리는 'TOKYO BENTO EXPO' 소식! 🍱\n2024년 12월 21일부터 2027년 1월 31일까지, 도쿄역 그랑스타에서 역대급 도시락들을 만나보세요.\n연말연시 특별한 식사를 계획 중이라면 놓치지 마세요!\n\n#일본여행 #도쿄여행 #도쿄역 #도시락 #일본음식 #먹스타그램 #여행정보 #플라잉재팬",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#도쿄여행",
-          "#도쿄역",
-          "#도쿄맛집",
-          "#일본도시락",
-          "#에키벤",
-          "#TOKYOBENTOEXPO",
-          "#그랑스타도쿄",
-          "#연말여행",
-          "#겨울여행",
-          "#여행꿀팁",
-          "#일본음식",
-          "#먹스타그램",
-          "#여행스타그램"
-        ],
-        "alt_texts": [
-          "행사 기간을 명시한 캘린더 이미지",
-          "도쿄역 그랑스타 내부 이미지",
-          "다양한 일본 도시락 사진 콜라주",
-          "창밖 풍경을 보며 도시락을 먹는 사람 이미지",
-          "빠르게 걸어가는 사람의 발 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 도쿄 여행을 계획 중인 한국인 여행객 / 최적 게시 시간: 여행 정보 탐색이 활발한 저녁 시간 (19-21시) / 기대 반응: 정보 공유 및 저장, 댓글 문의 / 이 콘텐츠의 강점: 구체적인 기간, 장소, 행사 내용 포함으로 실질적인 여행 계획에 도움",
-      "image": {
-        "keyword": "Tokyo Station Bento Expo, Japanese bento, Gransta Tokyo, New Year's travel food, Japan train station food",
-        "unsplash_url": "https://unsplash.com/s/photos/Tokyo-Station-Bento-Expo,-Japanese-bento,-Gransta-Tokyo,-New-Year's-travel-food,-Japan-train-station-food",
-        "pexels_url": "https://www.pexels.com/search/Tokyo%20Station%20Bento%20Expo,%20Japanese%20bento,%20Gransta%20Tokyo,%20New%20Year's%20travel%20food,%20Japan%20train%20station%20food/"
       }
     }
   ]
