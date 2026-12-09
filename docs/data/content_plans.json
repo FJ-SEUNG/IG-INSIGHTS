@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-09T07:41:16.434393",
+  "last_updated": "2026-12-09T11:02:21.118989",
   "plans": [
+    {
+      "id": "plan_8395dcf9",
+      "created_at": "2026-12-09T11:02:19.118818",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "キャセイパシフィック航空、「プレミアムエコノミー プラス」を販売　日本〜香港間はビジネスクラスに",
+        "url": "https://www.traicy.com/posts/20261209395697/",
+        "date": "Wed, 09 Dec 2026 06:45:03 +0000"
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본-홍콩 구간 비즈니스 업그레이드 혜택 놓치지 마세요!"
+      },
+      "content": {
+        "thumbnail_title": "✈️캐세이패시픽, 꿀팁! ✈️",
+        "cards": [
+          {
+            "title": "프리미엄 이코노미+",
+            "content": "캐세이패시픽 항공이 12월 1일부터 '프리미엄 이코노미 플러스'를 판매 시작했습니다. 기존 프리미엄 이코노미 운임에 추가 요금을 지불하면 이용 가능합니다.",
+            "alt_text": "캐세이패시픽 항공 로고"
+          },
+          {
+            "title": "일본-홍콩 구간",
+            "content": "특히 일본에서 홍콩으로 가는 구간은 비즈니스 클래스로 업그레이드 혜택을 받을 수 있습니다. 장거리 비행 시 편안함을 더할 수 있는 좋은 기회입니다.",
+            "alt_text": "일본 지도와 홍콩 지도"
+          },
+          {
+            "title": "홍콩 이후 구간",
+            "content": "홍콩에서 최종 목적지까지는 프리미엄 이코노미 클래스가 제공됩니다. 비즈니스 클래스급 편안함과 프리미엄 이코노미의 실용성을 동시에 누릴 수 있습니다.",
+            "alt_text": "비즈니스 클래스 좌석 사진"
+          },
+          {
+            "title": "이용 방법",
+            "content": "프리미엄 이코노미 에센셜 운임에 추가 요금을 지불하는 방식으로 이용 가능합니다. 정확한 추가 요금은 예약 시 확인이 필요합니다.",
+            "alt_text": "항공권 예약 페이지 이미지"
+          },
+          {
+            "title": "이용 팁",
+            "content": "일본 여행 후 홍콩을 경유하여 제3국으로 이동하는 계획이 있다면, 이번 '프리미엄 이코노미 플러스'를 적극 활용해보세요. 편안한 여행의 시작을 도와줄 것입니다.",
+            "alt_text": "여행 가방과 여권 사진"
+          }
+        ],
+        "caption": "🇯🇵✈️ 캐세이패시픽 항공, '프리미엄 이코노미 플러스' 출시! \n일본-홍콩 구간은 비즈니스 클래스로 업그레이드! 🤩\n편안한 여행을 위한 최고의 선택이 될 거예요.\n\n#일본여행 #캐세이패시픽 #프리미엄이코노미 #비즈니스클래스 #항공권꿀팁",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#캐세이패시픽",
+          "#프리미엄이코노미",
+          "#비즈니스클래스",
+          "#항공권",
+          "#일본항공권",
+          "#홍콩",
+          "#일본경유",
+          "#여행스타그램",
+          "#일본",
+          "#여행꿀팁",
+          "#항공사",
+          "#여행준비",
+          "#해외여행"
+        ],
+        "alt_texts": [
+          "캐세이패시픽 항공 로고",
+          "일본 지도와 홍콩 지도",
+          "비즈니스 클래스 좌석 사진",
+          "항공권 예약 페이지 이미지",
+          "여행 가방과 여권 사진"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행 후 홍콩 또는 제3국으로 이동하는 한국인 여행자 / 최적 게시 시간: 평일 오후 5시 ~ 7시 / 기대 반응: 정보성 콘텐츠에 대한 긍정적 반응 및 예약 문의 증가 / 이 콘텐츠의 강점: 실질적인 업그레이드 혜택 정보 제공으로 즉각적인 관심 유발",
+      "image": {
+        "keyword": "Cathay Pacific Premium Economy Plus upgrade Japan to Hong Kong business class",
+        "unsplash_url": "https://unsplash.com/s/photos/Cathay-Pacific-Premium-Economy-Plus-upgrade-Japan-to-Hong-Kong-business-class",
+        "pexels_url": "https://www.pexels.com/search/Cathay%20Pacific%20Premium%20Economy%20Plus%20upgrade%20Japan%20to%20Hong%20Kong%20business%20class/"
+      }
+    },
+    {
+      "id": "plan_756c8042",
+      "created_at": "2026-12-09T11:02:09.899574",
+      "category": "tips",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "スーパーホテル京都福知山天然温泉、2027年1月20日開業。福知山城が至近、北近畿エリアの観光拠点として",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2163222.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "2027년 오픈! 후쿠치야마 성 바로 앞, 킨키 북부 여행의 새 거점이 될 신상 호텔 정보!"
+      },
+      "content": {
+        "thumbnail_title": "✨2027년 1월 20일 오픈!✨",
+        "cards": [
+          {
+            "title": "슈퍼호텔 신규 오픈!",
+            "content": "슈퍼호텔이 2027년 1월 20일, '슈퍼호텔 교토후쿠치야마천연온천'을 오픈합니다. 교토부 후쿠치야마시에 위치하며, 후쿠치야마성까지 도보로 이동 가능한 최고의 입지를 자랑합니다.",
+            "alt_text": "일본 교토 후쿠치야마에 새로 오픈 예정인 슈퍼호텔 외관 예상 이미지"
+          },
+          {
+            "title": "킨키 북부 여행 최적",
+            "content": "이 호텔은 킨키 북부 지역 관광의 거점으로 활용될 예정입니다. 아름다운 자연과 역사 유적을 품은 킨키 북부 여행을 계획 중이라면 주목해주세요.",
+            "alt_text": "아름다운 자연 풍경과 함께 보이는 교토 후쿠치야마 지역의 관광지 이미지"
+          },
+          {
+            "title": "천연온천 즐기기",
+            "content": "호텔 이름에서 알 수 있듯, 천연온천을 갖추고 있어 여행의 피로를 풀기에 좋습니다. 온천을 즐기며 편안한 휴식을 취할 수 있습니다.",
+            "alt_text": "따뜻한 온천탕에서 휴식을 취하는 사람의 이미지"
+          },
+          {
+            "title": "후쿠치야마성 인접",
+            "content": "숙소에서 도보로 이동 가능한 거리에 후쿠치야마성이 있어, 역사와 문화를 함께 즐길 수 있는 장점이 있습니다. 멋진 성곽을 배경으로 인생샷을 남겨보세요.",
+            "alt_text": "웅장한 후쿠치야마성 전경 이미지"
+          },
+          {
+            "title": "여행 계획 시 참고",
+            "content": "2027년 오픈 예정이니, 당장 여행 계획에는 반영하기 어렵지만 킨키 북부 지역 여행을 염두에 두고 있다면 미리 알아두면 좋은 정보입니다. 최신 정보는 계속 업데이트될 예정입니다.",
+            "alt_text": "여행 계획을 세우는 사람의 손과 지도, 노트북이 보이는 이미지"
+          }
+        ],
+        "caption": "✨2027년 1월 20일, 교토 후쿠치야마에 새로운 숙소가 오픈합니다!✨\n\n후쿠치야마성 바로 앞에 위치한 '슈퍼호텔 교토후쿠치야마천연온천'은 킨키 북부 지역 여행의 완벽한 거점이 될 거예요. 🏯 천연온천과 함께 편안한 휴식은 덤! ♨️\n\n미리 알아두고 2027년 킨키 북부 여행 계획 세워보세요! ✈️\n\n#일본신상호텔 #교토여행 #후쿠치야마 #킨키북부",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#교토여행",
+          "#후쿠치야마",
+          "#킨키북부",
+          "#일본호텔",
+          "#신상호텔",
+          "#2027년오픈",
+          "#슈퍼호텔",
+          "#천연온천",
+          "#후쿠치야마성",
+          "#일본숙소",
+          "#여행정보",
+          "#일본가볼만한곳",
+          "#해외여행"
+        ],
+        "alt_texts": [
+          "일본 교토 후쿠치야마에 새로 오픈 예정인 슈퍼호텔 외관 예상 이미지",
+          "아름다운 자연 풍경과 함께 보이는 교토 후쿠치야마 지역의 관광지 이미지",
+          "따뜻한 온천탕에서 휴식을 취하는 사람의 이미지",
+          "웅장한 후쿠치야마성 전경 이미지",
+          "여행 계획을 세우는 사람의 손과 지도, 노트북이 보이는 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 2027년 이후 킨키 북부 지역 여행을 계획하는 한국인 여행자 / 최적 게시 시간: 여행 계획 시즌인 3~6월, 9~12월 / 기대 반응: 정보 탐색 및 저장, 댓글 문의 / 이 콘텐츠의 강점: 구체적인 오픈 날짜와 위치 정보, 랜드마크와의 인접성 강조",
+      "image": {
+        "keyword": "Super Hotel Kyoto Fukuchiyama Natural Hot Spring, Fukuchiyama Castle, Kyoto, Japan, new hotel opening 2027",
+        "unsplash_url": "https://unsplash.com/s/photos/Super-Hotel-Kyoto-Fukuchiyama-Natural-Hot-Spring,-Fukuchiyama-Castle,-Kyoto,-Japan,-new-hotel-opening-2027",
+        "pexels_url": "https://www.pexels.com/search/Super%20Hotel%20Kyoto%20Fukuchiyama%20Natural%20Hot%20Spring,%20Fukuchiyama%20Castle,%20Kyoto,%20Japan,%20new%20hotel%20opening%202027/"
+      }
+    },
     {
       "id": "plan_4fcf4322",
       "created_at": "2026-12-09T07:41:14.434196",
@@ -923,160 +1077,6 @@
         "keyword": "Osaka Station Hotel afternoon tea, strawberry, winter limited, Japanese dessert, luxury hotel",
         "unsplash_url": "https://unsplash.com/s/photos/Osaka-Station-Hotel-afternoon-tea,-strawberry,-winter-limited,-Japanese-dessert,-luxury-hotel",
         "pexels_url": "https://www.pexels.com/search/Osaka%20Station%20Hotel%20afternoon%20tea,%20strawberry,%20winter%20limited,%20Japanese%20dessert,%20luxury%20hotel/"
-      }
-    },
-    {
-      "id": "plan_3ba2bf98",
-      "created_at": "2026-12-06T03:56:47.683967",
-      "category": "transport",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "ザ・キャピトルホテル東急、クリスマスパフェや限定コースを提供　12月1日から",
-        "url": "https://www.traicy.com/posts/20261206388134/",
-        "date": "Sun, 06 Dec 2026 00:15:34 +0000"
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "도쿄 최고급 호텔에서 즐기는 크리스마스 스페셜 메뉴!"
-      },
-      "content": {
-        "thumbnail_title": "🎄도쿄 캐피톨 호텔 크리스마스 🎄",
-        "cards": [
-          {
-            "title": "특별 코스",
-            "content": "더 캐피톨 호텔 도큐에서 12월 1일부터 25일까지 크리스마스 한정 특별 메뉴를 제공합니다. 잊지 못할 연말을 위한 미식 경험을 선사합니다.",
-            "alt_text": "고급스러운 레스토랑 내부의 테이블 세팅"
-          },
-          {
-            "title": "올데이 다이닝",
-            "content": "올데이 다이닝 'ORIGAMI'에서는 12월 19일부터 '크리스마스 아뮤즈'와 '해산물과 아보카도 딥의 크리스마스 트리' 등 특별한 요리를 선보입니다.",
-            "alt_text": "아름다운 크리스마스 트리 모양의 음식"
-          },
-          {
-            "title": "크리스마스 파페",
-            "content": "크리스마스 시즌을 맞아 특별히 준비된 럭셔리한 크리스마스 파페를 맛볼 수 있습니다. 달콤함과 특별함이 가득한 디저트 타임을 즐겨보세요.",
-            "alt_text": "화려하고 먹음직스러운 크리스마스 파페"
-          },
-          {
-            "title": "예약 필수",
-            "content": "인기가 많을 것으로 예상되니, 방문 전 호텔에 문의하여 예약하시는 것을 강력히 추천합니다. 특히 주말이나 저녁 시간대는 서둘러 예약하세요.",
-            "alt_text": "레스토랑 예약 안내판"
-          },
-          {
-            "title": "연말 분위기",
-            "content": "연인, 가족과 함께 도쿄의 최고급 호텔에서 로맨틱하고 따뜻한 크리스마스 분위기를 만끽하며 특별한 추억을 만들어 보세요.",
-            "alt_text": "호텔 로비의 아름다운 크리스마스 장식"
-          }
-        ],
-        "caption": "✨ 도쿄에서 로맨틱한 연말을 보내고 싶다면? \n더 캐피톨 호텔 도큐에서 12월 1일부터 25일까지 특별한 크리스마스 메뉴를 선보입니다! 🎄 \n고급스러운 다이닝 코스와 달콤한 크리스마스 파페로 잊지 못할 순간을 만들어 보세요. \n\n📍 기간: 2023년 12월 1일 ~ 12월 25일\n📍 장소: 더 캐피톨 호텔 도큐 (올데이 다이닝 'ORIGAMI' 등)\n\n#일본여행 #도쿄여행 #크리스마스 #연말 #호텔추천 #미식여행 #플라잉재팬",
-        "hashtags": [
-          "#일본여행",
-          "#도쿄여행",
-          "#크리스마스",
-          "#연말",
-          "#호텔추천",
-          "#미식여행",
-          "#캐피톨호텔",
-          "#도쿄맛집",
-          "#크리스마스디너",
-          "#한정메뉴",
-          "#겨울여행",
-          "#플라잉재팬",
-          "#일본크리스마스",
-          "#도쿄호텔",
-          "#여행정보"
-        ],
-        "alt_texts": [
-          "고급스러운 레스토랑 내부의 테이블 세팅",
-          "아름다운 크리스마스 트리 모양의 음식",
-          "화려하고 먹음직스러운 크리스마스 파페",
-          "레스토랑 예약 안내판",
-          "호텔 로비의 아름다운 크리스마스 장식"
-        ]
-      },
-      "marketer_analysis": "타겟: 연말 시즌 도쿄 방문 예정인 2030 커플 및 가족 여행객 / 최적 게시 시간: 평일 오후 7시 ~ 9시 / 기대 반응: 높은 관심과 문의, 레스토랑 예약 정보 탐색 / 이 콘텐츠의 강점: 고급 호텔의 특별한 시즌 한정 메뉴 정보로 희소성 높음",
-      "image": {
-        "keyword": "Christmas luxury hotel dinner Tokyo",
-        "unsplash_url": "https://unsplash.com/s/photos/Christmas-luxury-hotel-dinner-Tokyo",
-        "pexels_url": "https://www.pexels.com/search/Christmas%20luxury%20hotel%20dinner%20Tokyo/"
-      }
-    },
-    {
-      "id": "plan_c4aab0c8",
-      "created_at": "2026-12-06T03:56:42.786140",
-      "category": "hotplace",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "日本RV協会、新たに36か所の車中泊スポット認定。貸切プール付き「藤Land RVパーク」や日帰り天然温泉施設の「RVパーク かすかべ湯元温泉」ほか",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2162022.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본에서 자유로운 여행을 꿈꾸는 당신을 위한 새로운 차박 성지 36곳 대공개!"
-      },
-      "content": {
-        "thumbnail_title": "🚗일본 신상 차박 스팟 36곳!🚗",
-        "cards": [
-          {
-            "title": "새로운 RV파크",
-            "content": "일본RV협회가 11월 말 기준, 총 36곳의 신규 차박 시설 'RV파크'를 추가로 인정했습니다. 이제 일본 전역에서 더욱 편리하게 차박을 즐길 수 있게 되었어요.",
-            "alt_text": "새롭게 인정된 일본 RV파크 지도 이미지"
-          },
-          {
-            "title": "프라이빗 풀장",
-            "content": "이 중에는 프라이빗 풀장이 있는 '후지랜드 RV 파크'와 같은 특별한 시설도 포함되어 있습니다. 나만의 공간에서 특별한 휴식을 경험해보세요.",
-            "alt_text": "개인 풀장이 있는 RV 파크 시설 이미지"
-          },
-          {
-            "title": "온천 연계",
-            "content": "또한, 일일 천연 온천 시설과 연결된 'RV파크 카스카베 유모토 온천'도 새롭게 추가되었습니다. 차박과 함께 온천욕까지 즐길 수 있는 최고의 조합이에요.",
-            "alt_text": "온천 시설과 연결된 RV 파크 이미지"
-          },
-          {
-            "title": "다양한 경험",
-            "content": "이번에 추가된 36곳은 단순히 잠만 자는 공간을 넘어, 각 지역의 특색과 관광을 연계할 수 있는 다양한 매력을 갖춘 곳들로 채워졌습니다.",
-            "alt_text": "다양한 자연 경관 속 RV 파크 이미지"
-          },
-          {
-            "title": "차박 꿀팁",
-            "content": "일본 차박 여행 시, 예약은 필수! 특히 인기 있는 RV파크는 미리 예약해야 원하는 날짜에 이용 가능합니다. RV파크 공식 홈페이지에서 상세 정보를 확인하고 예약하세요.",
-            "alt_text": "RV 차량이 주차된 캠핑장의 밤 풍경 이미지"
-          }
-        ],
-        "caption": "🚗일본 차박 여행 꿈꾸는 분들 주목!🚗\n일본RV협회에서 11월 말 기준으로 무려 36곳의 신규 차박 시설 'RV파크'를 추가로 인정했어요.\n프라이빗 풀장이 있는 곳부터 천연 온천과 연결된 곳까지! ♨️\n이제 일본에서 더욱 다채롭고 편리한 차박 여행을 즐길 수 있게 되었답니다.\n나만의 속도로 일본을 누비고 싶다면, 새로운 RV파크 정보를 꼭 확인해보세요! 😉",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#일본차박",
-          "#RV파크",
-          "#일본숙소",
-          "#일본자유여행",
-          "#일본캠핑",
-          "#차박성지",
-          "#일본RV",
-          "#일본자동차여행",
-          "#일본여행정보",
-          "#여행꿀팁",
-          "#일본명소",
-          "#일본근교",
-          "#일본여행준비"
-        ],
-        "alt_texts": [
-          "새롭게 인정된 일본 RV파크 지도 이미지",
-          "개인 풀장이 있는 RV 파크 시설 이미지",
-          "온천 시설과 연결된 RV 파크 이미지",
-          "다양한 자연 경관 속 RV 파크 이미지",
-          "RV 차량이 주차된 캠핑장의 밤 풍경 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본에서 자유롭고 활동적인 여행을 선호하는 2030 한국인 여행자 / 최적 게시 시간: 평일 저녁 7시~9시 / 기대 반응: 정보성 콘텐츠에 대한 관심 및 저장, 공유 / 이 콘텐츠의 강점: 실제 여행에 직접적으로 도움을 주는 구체적인 정보 (신규 시설 36곳, 특징별 소개) 제공",
-      "image": {
-        "keyword": "Japan RV park, campervan site Japan, new camping spots Japan, private pool RV park, hot spring RV park Japan",
-        "unsplash_url": "https://unsplash.com/s/photos/Japan-RV-park,-campervan-site-Japan,-new-camping-spots-Japan,-private-pool-RV-park,-hot-spring-RV-park-Japan",
-        "pexels_url": "https://www.pexels.com/search/Japan%20RV%20park,%20campervan%20site%20Japan,%20new%20camping%20spots%20Japan,%20private%20pool%20RV%20park,%20hot%20spring%20RV%20park%20Japan/"
       }
     }
   ]
