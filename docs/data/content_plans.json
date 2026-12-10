@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-09T11:02:21.118989",
+  "last_updated": "2026-12-10T11:17:14.619690",
   "plans": [
+    {
+      "id": "plan_fd3b96a0",
+      "created_at": "2026-12-10T11:17:12.619523",
+      "category": "hotplace",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "ディズニーのエレクトリカルパレードがリニューアル。新たに「リメンバー・ミー」「インサイド・ヘッド」仲間入り、懐かしのテントウムシたち再登場",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2163757.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "디즈니랜드 에レクトリ컬 퍼레이드가 2027년 새롭게 돌아온다! 💖"
+      },
+      "content": {
+        "thumbnail_title": "✨도쿄 디즈니랜드 퍼레이드 리뉴얼✨",
+        "cards": [
+          {
+            "title": "퍼레이드 리뉴얼",
+            "content": "도쿄 디즈니랜드의 '도쿄 디즈니랜드 에レクトリ컬 퍼레이드・드림라이츠'가 2027년 2월 15일부터 새롭게 단장하여 공연됩니다. 2001년 시작 이후 5번째 리뉴얼이에요!",
+            "alt_text": "도쿄 디즈니랜드 에レクトリ컬 퍼레이드 드림라이츠 공연 이미지"
+          },
+          {
+            "title": "새로운 친구들",
+            "content": "이번 리뉴얼에는 영화 '리멤버 미'와 '인사이드 아웃'의 캐릭터들이 새롭게 합류합니다. 반가운 얼굴인 옛날 텐트 모양 조명 친구들도 다시 만날 수 있어요!",
+            "alt_text": "영화 인사이드 아웃 캐릭터 이미지"
+          },
+          {
+            "title": "공연 시간",
+            "content": "퍼레이드는 약 45분 동안 진행되며, 도쿄 디즈니랜드 파크 전체를 무대로 펼쳐집니다.",
+            "alt_text": "디즈니랜드 파크 지도 이미지"
+          },
+          {
+            "title": "기대 포인트",
+            "content": "익숙한 멜로디와 화려한 조명, 그리고 새로운 캐릭터들의 만남으로 더욱 풍성해질 퍼레이드를 기대해보세요! 잊지 못할 추억을 만들 수 있을 거예요.",
+            "alt_text": "화려한 디즈니랜드 퍼레이드 야경 이미지"
+          },
+          {
+            "title": "여행 꿀팁",
+            "content": "2027년 2월 15일 이후 일본 여행 계획이 있다면, 새롭게 리뉴얼된 퍼레이드를 관람하는 것을 추천해요! 미리 티켓 예매는 필수겠죠?",
+            "alt_text": "도쿄 디즈니랜드 티켓 이미지"
+          }
+        ],
+        "caption": "💖도쿄 디즈니랜드 에レクトリ컬 퍼레이드, 2027년 2월 15일 새롭게 만나요!💖\n\n✨'리멤버 미', '인사이드 아웃' 캐릭터와 옛날 텐트 조명 친구들이 합류✨\n⏰약 45분간 파크 전역에서 펼쳐지는 환상적인 시간!\n\n2027년 일본 여행 계획 중이라면, 놓치지 마세요! 🤩\n#도쿄디즈니랜드 #에レクトリ컬퍼레이드 #디즈니랜드 #일본여행",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#도쿄디즈니랜드",
+          "#디즈니랜드",
+          "#에レクトリ컬퍼레이드",
+          "#디즈니퍼레이드",
+          "#도쿄여행",
+          "#일본자유여행",
+          "#여행정보",
+          "#해외여행",
+          "#도쿄",
+          "#여행꿀팁",
+          "#디즈니",
+          "#2027년여행",
+          "#퍼레이드"
+        ],
+        "alt_texts": [
+          "도쿄 디즈니랜드 에レクトリ컬 퍼레이드 드림라이츠 공연 이미지",
+          "영화 인사이드 아웃 캐릭터 이미지",
+          "디즈니랜드 파크 지도 이미지",
+          "화려한 디즈니랜드 퍼레이드 야경 이미지",
+          "도쿄 디즈니랜드 티켓 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 디즈니 콘텐츠에 관심 있는 한국인 여행객 / 최적 게시 시간: 저녁 8-10시 / 기대 반응: 높은 관심과 기대감 표출, 2027년 여행 계획에 대한 언급 / 이 콘텐츠의 강점: 시기적으로 앞서가는 정보 제공, 새로운 콘텐츠에 대한 기대감 고조",
+      "image": {
+        "keyword": "Tokyo Disneyland Electrical Parade, New Characters, Remember Me, Inside Out, Disneyland Park",
+        "unsplash_url": "https://unsplash.com/s/photos/Tokyo-Disneyland-Electrical-Parade,-New-Characters,-Remember-Me,-Inside-Out,-Disneyland-Park",
+        "pexels_url": "https://www.pexels.com/search/Tokyo%20Disneyland%20Electrical%20Parade,%20New%20Characters,%20Remember%20Me,%20Inside%20Out,%20Disneyland%20Park/"
+      }
+    },
+    {
+      "id": "plan_bcf8c823",
+      "created_at": "2026-12-10T11:17:07.312341",
+      "category": "tips",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "ゼンリン×スヌーピー、47都道府県ピンバッジ/Tシャツ/トートバッグ発売。日本地図がテーマの「Map Design GALLERY×PEANUTS」第2弾",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2163713.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 여행 중 독특한 기념품을 찾는 여행객에게 매력적인 스누피 콜라보 굿즈 출시 소식!"
+      },
+      "content": {
+        "thumbnail_title": "💖스누피X일본지도 굿즈 나왔다!",
+        "cards": [
+          {
+            "title": "콜라보 2탄",
+            "content": "지도 디자인 문구/잡화 브랜드 'Map Design GALLERY'와 'PEANUTS'의 콜라보레이션 2탄이 출시됩니다. 일본 전국 47개 도도부현을 테마로 한 핀뱃지, 티셔츠, 토트백 등 다양한 굿즈를 만나보세요.",
+            "alt_text": "스누피와 일본 지도가 디자인된 굿즈 이미지"
+          },
+          {
+            "title": "판매 시작일",
+            "content": "공식 온라인 스토어에서는 12월 17일부터, 각 취급점에서는 12월 20일부터 구매 가능합니다. 일본 여행 계획 중이라면 날짜를 체크해두세요!",
+            "alt_text": "달력 이미지에 12월 17일, 20일 표시"
+          },
+          {
+            "title": "지역별 핀뱃지",
+            "content": "특히 47개 도도부현의 특징을 담은 핀뱃지는 일본 각 지역을 여행하며 기념품으로 모으기 좋습니다. 나만의 일본 여행 루트를 핀뱃지로 만들어보세요.",
+            "alt_text": "일본 지도 위에 다양한 핀뱃지가 놓여있는 이미지"
+          },
+          {
+            "title": "다양한 굿즈",
+            "content": "핀뱃지 외에도 스누피와 일본 지도가 디자인된 티셔츠, 토트백 등 실용적인 아이템들도 함께 출시됩니다. 여행 패션이나 기념품으로 활용하기 좋아요.",
+            "alt_text": "스누피와 일본 지도가 그려진 티셔츠와 토트백 이미지"
+          },
+          {
+            "title": "구매 팁",
+            "content": "여행 일정에 맞춰 온라인 스토어 또는 방문 예정 지역의 취급점을 미리 확인하는 것이 좋습니다. 특히 인기 상품은 조기 품절될 수 있으니 서두르세요!",
+            "alt_text": "쇼핑백 이미지와 함께 '품절주의' 텍스트"
+          }
+        ],
+        "caption": "✈️ 스누피 팬이라면 주목! 💖\n일본 지도와 스누피가 만난 특별한 콜라보 굿즈 2탄이 드디어 출시됩니다! 🇯🇵\n\n📍 12월 17일 온라인 스토어 선출시, 12월 20일부터 매장 판매 시작!\n📍 47개 도도부현 테마 핀뱃지, 티셔츠, 토트백 등 득템 찬스!\n📍 나만의 일본 여행 기념품으로 딱!  souvenir shop에서 득템하세요!\n\n#일본여행 #스누피 #스누피굿즈 #일본한정 #기념품 #여행선물 #플라잉재팬",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#스누피",
+          "#스누피굿즈",
+          "#일본한정",
+          "#일본기념품",
+          "#여행선물",
+          "#도쿄여행",
+          "#오사카여행",
+          "#후쿠오카여행",
+          "#삿포로여행",
+          "#여행스타그램",
+          "#일본쇼핑",
+          "#득템",
+          "#PEANUTS"
+        ],
+        "alt_texts": [
+          "스누피와 일본 지도가 디자인된 굿즈 이미지",
+          "달력 이미지에 12월 17일, 20일 표시",
+          "일본 지도 위에 다양한 핀뱃지가 놓여있는 이미지",
+          "스누피와 일본 지도가 그려진 티셔츠와 토트백 이미지",
+          "쇼핑백 이미지와 함께 '품절주의' 텍스트"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행을 계획 중인 20-30대 여성 / 최적 게시 시간: 평일 저녁 7-9시, 주말 오후 1-3시 / 기대 반응: 높은 관심과 구매 문의, 스토리에 공유 빈도 증가 / 이 콘텐츠의 강점: 귀여운 캐릭터와 일본 여행 테마의 결합으로 높은 시각적 매력과 소장 욕구 자극",
+      "image": {
+        "keyword": "snoopy japan map merchandise",
+        "unsplash_url": "https://unsplash.com/s/photos/snoopy-japan-map-merchandise",
+        "pexels_url": "https://www.pexels.com/search/snoopy%20japan%20map%20merchandise/"
+      }
+    },
     {
       "id": "plan_8395dcf9",
       "created_at": "2026-12-09T11:02:19.118818",
@@ -923,160 +1077,6 @@
         "keyword": "Luxury hotel Hakone private onsen suite villa",
         "unsplash_url": "https://unsplash.com/s/photos/Luxury-hotel-Hakone-private-onsen-suite-villa",
         "pexels_url": "https://www.pexels.com/search/Luxury%20hotel%20Hakone%20private%20onsen%20suite%20villa/"
-      }
-    },
-    {
-      "id": "plan_b9c2a9fb",
-      "created_at": "2026-12-06T07:14:51.398673",
-      "category": "hotplace",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "「アパホテルステイ〈小松グランド〉」、11月2日リブランドオープン　オールインクルーシブ",
-        "url": "https://www.traicy.com/posts/20261206388098/",
-        "date": "Sat, 05 Dec 2026 22:15:45 +0000"
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 여행 중 숙박 고민 끝! 올인클루시브 호텔로 편안하게 쉬어가세요!"
-      },
-      "content": {
-        "thumbnail_title": "✨아파호텔 리브랜딩✨",
-        "cards": [
-          {
-            "title": "새로운 시작",
-            "content": "기존 '아파호텔〈고마쓰 그랜드〉'가 2023년 11월 2일 '아파호텔스테이〈고마쓰 그랜드〉'로 리브랜딩 오픈했어요.",
-            "alt_text": "호텔 외관 이미지"
-          },
-          {
-            "title": "올인클루시브",
-            "content": "이번 리브랜딩의 가장 큰 특징은 '올인클루시브' 컨셉으로, 숙박과 식사, 서비스 등을 한 번에 해결할 수 있습니다.",
-            "alt_text": "호텔 내부 라운지 이미지"
-          },
-          {
-            "title": "다양한 객실",
-            "content": "싱글, 더블, 트윈, 트리플, 화양실, 스위트 등 총 125개의 객실이 준비되어 있어 여행 스타일에 맞춰 선택 가능해요.",
-            "alt_text": "다양한 타입의 객실 이미지"
-          },
-          {
-            "title": "위치 정보",
-            "content": "일본 이시카와현 고마쓰시에 위치하며, 지역 관광과 함께 편안한 휴식을 제공합니다.",
-            "alt_text": "호텔 위치 지도 이미지"
-          },
-          {
-            "title": "꿀팁",
-            "content": "올인클루시브 혜택을 최대한 활용하여 추가 비용 없이 풍성한 여행을 즐겨보세요. 미리 예약하면 더 좋습니다!",
-            "alt_text": "호텔에서 제공하는 음식 이미지"
-          }
-        ],
-        "caption": "일본 여행 중 편안한 숙소를 찾고 계신가요? 🇯🇵\n이시카와현 고마쓰에 위치한 '아파호텔스테이〈고마쓰 그랜드〉'가 11월 2일, 올인클루시브 컨셉으로 새롭게 오픈했어요!\n총 125개의 다양한 객실과 함께 숙박, 식사, 서비스를 한 번에 해결할 수 있어 더욱 편리하답니다.\n일본 여행의 새로운 쉼표를 이곳에서 경험해보세요! ✨",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#아파호텔",
-          "#고마쓰",
-          "#이시카와현",
-          "#일본숙소",
-          "#올인클루시브",
-          "#호텔추천",
-          "#일본호텔",
-          "#여행정보",
-          "#일본자유여행",
-          "#일본가볼만한곳",
-          "#해외여행",
-          "#호캉스",
-          "#신규오픈"
-        ],
-        "alt_texts": [
-          "호텔 외관 이미지",
-          "호텔 내부 라운지 이미지",
-          "다양한 타입의 객실 이미지",
-          "호텔 위치 지도 이미지",
-          "호텔에서 제공하는 음식 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중인 2040 한국인 / 최적 게시 시간: 평일 저녁 7-9시, 주말 오후 3-5시 / 기대 반응: 숙박 정보에 대한 관심 및 문의 증가, 예약 전환율 상승 / 이 콘텐츠의 강점: 최신 리브랜딩 정보와 올인클루시브라는 매력적인 컨셉을 결합하여 실질적인 여행 계획에 도움을 줄 수 있음.",
-      "image": {
-        "keyword": "APA Hotel Stay Komatsu Grand, all-inclusive hotel, Japan travel accommodation, Ishikawa prefecture hotel, new hotel opening",
-        "unsplash_url": "https://unsplash.com/s/photos/APA-Hotel-Stay-Komatsu-Grand,-all-inclusive-hotel,-Japan-travel-accommodation,-Ishikawa-prefecture-hotel,-new-hotel-opening",
-        "pexels_url": "https://www.pexels.com/search/APA%20Hotel%20Stay%20Komatsu%20Grand,%20all-inclusive%20hotel,%20Japan%20travel%20accommodation,%20Ishikawa%20prefecture%20hotel,%20new%20hotel%20opening/"
-      }
-    },
-    {
-      "id": "plan_17c49ee4",
-      "created_at": "2026-12-06T07:14:46.276822",
-      "category": "transport",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "大阪ステーションホテル、「Afternoon Tea “VOYAGE” La saison des Sora-uki fraises」を提供　12月26日から",
-        "url": "https://www.traicy.com/posts/20261206394760/",
-        "date": "Sat, 05 Dec 2026 23:15:59 +0000"
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "오사카 스테이션 호텔에서 즐기는 특별한 딸기 애프터눈 티!"
-      },
-      "content": {
-        "thumbnail_title": "🍓오사카 호텔 애프터눈 티🍓",
-        "cards": [
-          {
-            "title": "특별한 시즌",
-            "content": "오사카 스테이션 호텔에서 12월 26일부터 '겨울 딸기' 시즌을 맞아 'Afternoon Tea “VOYAGE” La saison des Sora-uki fraises'를 제공합니다.",
-            "alt_text": "오사카 스테이션 호텔 외관"
-          },
-          {
-            "title": "메뉴 이름",
-            "content": "애프터눈 티 세트의 정식 명칭은 'Afternoon Tea “VOYAGE” La saison des Sora-uki fraises' 입니다. 겨울 딸기의 맛을 테마로 합니다.",
-            "alt_text": "애프터눈 티 메뉴 이미지"
-          },
-          {
-            "title": "제공 기간",
-            "content": "이 특별한 애프터눈 티는 2024년 12월 26일부터 시작됩니다. 정확한 종료일은 추후 공지될 예정입니다.",
-            "alt_text": "달력 이미지에 12월 26일 표시"
-          },
-          {
-            "title": "장소",
-            "content": "오사카 스테이션 호텔 (THE OSAKA STATION HOTEL, Autograph Collection)에서 만나볼 수 있습니다. 오사카역과 연결되어 편리합니다.",
-            "alt_text": "호텔 내부 라운지 모습"
-          },
-          {
-            "title": "꿀팁",
-            "content": "겨울 시즌 한정 메뉴이므로, 방문 계획이 있다면 미리 호텔 웹사이트를 통해 예약하는 것을 추천합니다. 특히 주말이나 공휴일은 예약이 빨리 마감될 수 있습니다.",
-            "alt_text": "예약 페이지 스크린샷"
-          }
-        ],
-        "caption": "오사카 여행 중이라면 놓칠 수 없는 특별한 경험! 🍓 \n오사카 스테이션 호텔에서 12월 26일부터 겨울 딸기를 테마로 한 'Afternoon Tea “VOYAGE” La saison des Sora-uki fraises'를 선보입니다. \n달콤한 겨울 딸기와 함께 여유로운 시간을 즐겨보세요! \n📌 예약은 필수!",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#오사카여행",
-          "#오사카호텔",
-          "#애프터눈티",
-          "#겨울딸기",
-          "#오사카맛집",
-          "#호텔추천",
-          "#일본디저트",
-          "#여행정보",
-          "#12월여행",
-          "#일본가볼만한곳",
-          "#오사카",
-          "#딸기디저트",
-          "#호캉스"
-        ],
-        "alt_texts": [
-          "오사카 스테이션 호텔 외관",
-          "애프터눈 티 메뉴 이미지",
-          "달력 이미지에 12월 26일 표시",
-          "호텔 내부 라운지 모습",
-          "예약 페이지 스크린샷"
-        ]
-      },
-      "marketer_analysis": "타겟: 오사카 여행 예정인 2040 한국인 여성 / 최적 게시 시간: 오후 6시 ~ 8시 / 기대 반응: 높은 관심과 예약 문의, 저장 / 이 콘텐츠의 강점: 시즌 한정 메뉴, 유명 호텔, 구체적인 날짜와 메뉴명 제공",
-      "image": {
-        "keyword": "Osaka Station Hotel afternoon tea, strawberry, winter limited, Japanese dessert, luxury hotel",
-        "unsplash_url": "https://unsplash.com/s/photos/Osaka-Station-Hotel-afternoon-tea,-strawberry,-winter-limited,-Japanese-dessert,-luxury-hotel",
-        "pexels_url": "https://www.pexels.com/search/Osaka%20Station%20Hotel%20afternoon%20tea,%20strawberry,%20winter%20limited,%20Japanese%20dessert,%20luxury%20hotel/"
       }
     }
   ]
