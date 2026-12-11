@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-11T12:01:37.760463",
+  "last_updated": "2026-12-11T14:52:50.638289",
   "plans": [
+    {
+      "id": "plan_1fcb45bb",
+      "created_at": "2026-12-11T14:52:48.638119",
+      "category": "hotplace",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "JR東日本「Suicaエリア」ついに統合、2027年3月13日始発から。首都圏・新潟・東北をまたぐタッチ＆ゴー可能に",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2164115.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 전역에서 더 편리하게! Suica 사용 범위 확대 예정!"
+      },
+      "content": {
+        "thumbnail_title": "Suica 🚀 2027년 3월 13일 전역 통합!",
+        "cards": [
+          {
+            "title": "Suica 통합",
+            "content": "JR 동일본은 2027년 3월 13일 첫차부터 Suica 이용 가능 지역을 하나로 통합합니다. 首都圏(수도권), 仙台(센다이), 新潟(니가타), 青森(아오모리), 盛岡(모리오카), 秋田(아키타) 6개 지역이 통합되어 더욱 편리한 여행이 가능해집니다.",
+            "alt_text": "Suica 로고와 함께 통합될 지역 정보가 표시된 이미지"
+          },
+          {
+            "title": "전국 호환?",
+            "content": "이번 통합으로 수도권뿐만 아니라 니가타, 도호쿠 지역까지 '터치 앤 고' 서비스가 확대됩니다. 즉, 여러 지역을 이동하며 Suica 하나로 대중교통 이용이 가능해져 일본 여행 시 교통 계획이 훨씬 간편해질 것으로 예상됩니다.",
+            "alt_text": "지도 위에 Suica가 표시되어 여러 지역을 연결하는 이미지"
+          },
+          {
+            "title": "2027년 3월 13일",
+            "content": "새로운 Suica 통합 서비스는 2027년 3월 13일 첫차부터 시작됩니다. 아직 시간이 남았지만, 앞으로 일본 여행 계획 시 교통 편의성이 크게 향상될 것이라는 점을 미리 알아두시면 좋습니다.",
+            "alt_text": "달력에 2027년 3월 13일 날짜가 표시된 이미지"
+          },
+          {
+            "title": "교통비 절약?",
+            "content": "통합으로 인해 지역 간 이동 시 별도의 승차권을 구매하거나 복잡한 환승 절차를 거칠 필요가 줄어들 수 있습니다. 이는 곧 시간 절약과 함께 예상치 못한 교통비 지출을 줄이는 데 도움이 될 수 있습니다.",
+            "alt_text": "동전과 함께 기차역 표지판이 보이는 이미지"
+          },
+          {
+            "title": "미리 알아두세요!",
+            "content": "Suica 통합은 2027년 3월 13일부터 적용되므로, 그 이전에 일본 여행하시는 분들은 현재 이용 가능한 지역 범위를 미리 확인하는 것이 좋습니다. 또한, JR 동일본 외 다른 철도 회사의 IC 카드 호환성은 별도로 확인해야 합니다.",
+            "alt_text": "Suica 카드와 함께 물음표가 표시된 이미지"
+          }
+        ],
+        "caption": "✨일본 여행 필수템 Suica, 2027년 3월 13일부터 전역 통합!✨\n\nJR 동일본이 2027년 3월 13일 첫차부터 Suica 이용 가능 지역을 6개에서 1개로 통합합니다. 수도권, 센다이, 니가타, 아오모리, 모리오카, 아키타까지! 🇯🇵\n\n앞으로 일본 여행 시, 여러 지역을 이동해도 Suica 하나로 편리하게 대중교통을 이용할 수 있게 됩니다. 🚄\n\n미래의 일본 여행을 더욱 스마트하게 만들어 줄 Suica 통합 소식을 미리 알고 준비하세요! 😉\n\n#일본여행 #플라잉재팬 #Suica #일본교통 #일본정보기술",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#Suica",
+          "#일본교통",
+          "#일본정보",
+          "#일본여행준비",
+          "#일본대중교통",
+          "#JR동일본",
+          "#여행꿀팁",
+          "#2027년",
+          "#편리한여행",
+          "#일본여행정보",
+          "#일본여행팁",
+          "#여행스타그램",
+          "#일본"
+        ],
+        "alt_texts": [
+          "Suica 로고와 함께 통합될 지역 정보가 표시된 이미지",
+          "지도 위에 Suica가 표시되어 여러 지역을 연결하는 이미지",
+          "달력에 2027년 3월 13일 날짜가 표시된 이미지",
+          "동전과 함께 기차역 표지판이 보이는 이미지",
+          "Suica 카드와 함께 물음표가 표시된 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행을 계획 중이거나 관심 있는 한국인 여행자 / 최적 게시 시간: 오후 7-9시 (퇴근 후 정보 탐색 시간) / 기대 반응: 정보의 유용성에 대한 긍정적 댓글, 공유 / 이 콘텐츠의 강점: 실질적인 교통 정보로 여행 계획에 직접적인 도움을 줄 수 있음, 미래 시점 정보로 주목도 높음",
+      "image": {
+        "keyword": "Japan Suica card integration, JR East, transportation, travel convenience, future travel",
+        "unsplash_url": "https://unsplash.com/s/photos/Japan-Suica-card-integration,-JR-East,-transportation,-travel-convenience,-future-travel",
+        "pexels_url": "https://www.pexels.com/search/Japan%20Suica%20card%20integration,%20JR%20East,%20transportation,%20travel%20convenience,%20future%20travel/"
+      }
+    },
+    {
+      "id": "plan_01b4e749",
+      "created_at": "2026-12-11T14:52:42.767214",
+      "category": "hotplace",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "ディズニー×エスター・キム、うるきゅんな瞳のミニー＆デイジーのポーチ、シュシュほか",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2164212.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "디즈니 콜라보 한정판 굿즈, 일본 여행 쇼핑 필수템!"
+      },
+      "content": {
+        "thumbnail_title": "✨디즈니X에스더킴 12/15 출시!",
+        "cards": [
+          {
+            "title": "신상 컬렉션",
+            "content": "디즈니스토어에서 'Illustrated by Esther Kim' 신규 컬렉션을 12월 15일에 발매합니다.",
+            "alt_text": "디즈니 스토어 신규 컬렉션 로고"
+          },
+          {
+            "title": "캐릭터",
+            "content": "이번 컬렉션은 디즈니 인기 캐릭터인 미니 마우스와 데이지 덕을 중심으로 합니다.",
+            "alt_text": "미니 마우스와 데이지 덕 일러스트"
+          },
+          {
+            "title": "주요 상품",
+            "content": "사랑스러운 눈망울을 가진 미니와 데이지의 파우치, 슈슈 등 다양한 굿즈를 만나볼 수 있습니다.",
+            "alt_text": "미니 마우스와 데이지 덕이 그려진 파우치와 슈슈 이미지"
+          },
+          {
+            "title": "구매 찬스",
+            "content": "일본 여행 중 디즈니스토어 방문 예정이라면, 12월 15일 이후 이 특별한 컬렉션을 놓치지 마세요!",
+            "alt_text": "일본 디즈니스토어 매장 외관"
+          },
+          {
+            "title": "쇼핑 팁",
+            "content": "한정판 상품은 조기 품절될 수 있으니, 원하는 상품이 있다면 출시일에 맞춰 방문하는 것을 추천합니다.",
+            "alt_text": "쇼핑백을 들고 있는 사람의 뒷모습"
+          }
+        ],
+        "caption": "💖디즈니X에스더킴 콜라보 굿즈 12/15 출시!💖\n\n디즈니스토어에서 'Illustrated by Esther Kim' 컬렉션이 12월 15일에 새롭게 선보입니다.\n\n✨미니 마우스와 데이지 덕의 사랑스러운 일러스트가 담긴 파우치, 슈슈 등 한정판 굿즈들을 만나보세요!\n\n일본 여행 계획 중이라면, 쇼핑 리스트에 꼭 추가해야 할 필수템이랍니다!\n\n#일본여행 #디즈니 #에스더킴 #한정판 #쇼핑 #디즈니스토어 #미니마우스 #데이지덕 #여행준비 #일본쇼핑 #굿즈 #캐릭터샵 #여행스타그램 #플라잉재팬 #인스타여행",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#디즈니",
+          "#에스더킴",
+          "#한정판",
+          "#쇼핑",
+          "#디즈니스토어",
+          "#미니마우스",
+          "#데이지덕",
+          "#여행준비",
+          "#일본쇼핑",
+          "#굿즈",
+          "#캐릭터샵",
+          "#여행스타그램",
+          "#인스타여행"
+        ],
+        "alt_texts": [
+          "디즈니 스토어 신규 컬렉션 로고",
+          "미니 마우스와 데이지 덕 일러스트",
+          "미니 마우스와 데이지 덕이 그려진 파우치와 슈슈 이미지",
+          "일본 디즈니스토어 매장 외관",
+          "쇼핑백을 들고 있는 사람의 뒷모습"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행을 계획 중인 2030 여성 / 최적 게시 시간: 평일 저녁 7시~9시 / 기대 반응: 높은 관심과 공유, 구매 문의 / 이 콘텐츠의 강점: 최신 출시 정보와 타겟층의 높은 선호도를 가진 캐릭터 콜라보",
+      "image": {
+        "keyword": "Disney x Esther Kim Minnie Daisy pouch scrunchie Japan store launch",
+        "unsplash_url": "https://unsplash.com/s/photos/Disney-x-Esther-Kim-Minnie-Daisy-pouch-scrunchie-Japan-store-launch",
+        "pexels_url": "https://www.pexels.com/search/Disney%20x%20Esther%20Kim%20Minnie%20Daisy%20pouch%20scrunchie%20Japan%20store%20launch/"
+      }
+    },
     {
       "id": "plan_216ceed1",
       "created_at": "2026-12-11T12:01:35.760305",
@@ -923,160 +1077,6 @@
         "keyword": "Sanrio stamp set discount, Hello Kitty, Cinnamonroll, Japan travel shopping, limited time offer",
         "unsplash_url": "https://unsplash.com/s/photos/Sanrio-stamp-set-discount,-Hello-Kitty,-Cinnamonroll,-Japan-travel-shopping,-limited-time-offer",
         "pexels_url": "https://www.pexels.com/search/Sanrio%20stamp%20set%20discount,%20Hello%20Kitty,%20Cinnamonroll,%20Japan%20travel%20shopping,%20limited%20time%20offer/"
-      }
-    },
-    {
-      "id": "plan_538e0cc9",
-      "created_at": "2026-12-08T08:11:49.409529",
-      "category": "event",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "「Suicaのペンギン」が東日本14駅を巡る特別グリーティング、1月16日から。「特別列車の旅」も抽選販売",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2162647.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "추억 속 'Suica의 펭귄'을 직접 만날 기회!"
-      },
-      "content": {
-        "thumbnail_title": "🐧 서랍 속 Suica 펭귄 안녕! 👋",
-        "cards": [
-          {
-            "title": "특별 만남",
-            "content": "JR 동일본의 마스코트 'Suica의 펭귄'이 2027년 3월 말 은퇴를 앞두고 특별 이벤트를 진행해요. 1월 16일부터 3월 22일까지 매주 주말, 동일본 14개 역에서 진행되는 특별 만남 행사에 참여해보세요!",
-            "alt_text": "Suica의 펭귄 캐릭터가 역 플랫폼에서 팬들과 인사하는 모습"
-          },
-          {
-            "title": "이벤트 기간",
-            "content": "특별 만남 이벤트는 2024년 1월 16일부터 2024년 3월 22일까지 진행됩니다. 주로 토요일과 일요일에 열리니, 여행 일정을 확인하고 방문 계획을 세워보세요.",
-            "alt_text": "달력에 표시된 1월 16일부터 3월 22일까지의 이벤트 기간"
-          },
-          {
-            "title": "특별 열차",
-            "content": "이번 이벤트에서는 '특별 열차의 여행'도 함께 만나볼 수 있습니다. 이 특별 열차 티켓은 추첨을 통해 판매될 예정이니, 관심 있는 분들은 응모 기회를 노려보세요!",
-            "alt_text": "Suica의 펭귄이 그려진 특별 열차 이미지"
-          },
-          {
-            "title": "추억 만들기",
-            "content": "오랜 시간 사랑받아 온 'Suica의 펭귄'과의 마지막 만남이 될 이번 특별 이벤트를 놓치지 마세요. 잊지 못할 일본 여행의 추억을 만들 수 있을 거예요.",
-            "alt_text": "Suica의 펭귄과 함께 사진 찍는 관광객들의 모습"
-          },
-          {
-            "title": "꿀팁",
-            "content": "이벤트 역 및 자세한 시간표는 JR 동일본 공식 발표를 확인하는 것이 가장 정확합니다. 방문 전, JR 동일본 웹사이트를 꼭 체크하여 헛걸음하는 일이 없도록 하세요!",
-            "alt_text": "스마트폰으로 JR 동일본 웹사이트를 확인하는 모습"
-          }
-        ],
-        "caption": "🐧 JR 동일본의 귀여운 마스코트, Suica의 펭귄을 만날 마지막 기회! 🐧\n\n2027년 3월 말 은퇴를 앞둔 Suica의 펭귄이 1월 16일부터 3월 22일까지 동일본 14개 역에서 특별 만남 행사를 진행합니다. 💖\n\n주말마다 열리는 이번 이벤트에서 특별 열차 티켓 추첨 판매도 진행된다니, 잊지 못할 추억을 만들어보세요! ✨\n\n#Suica의펭귄 #JR동일본 #일본여행 #특별이벤트 #일본축제 #동경여행 #일본마스코트 #여행꿀팁 #여행정보 #일본생활 #일본소식 #플라잉재팬 #여행스타그램 #일본문화 #지금일본",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#Suica의펭귄",
-          "#JR동일본",
-          "#일본이벤트",
-          "#일본축제",
-          "#동경여행",
-          "#일본마스코트",
-          "#여행꿀팁",
-          "#여행정보",
-          "#일본생활",
-          "#일본소식",
-          "#여행스타그램",
-          "#일본문화",
-          "#지금일본"
-        ],
-        "alt_texts": [
-          "Suica의 펭귄 캐릭터가 역 플랫폼에서 팬들과 인사하는 모습",
-          "달력에 표시된 1월 16일부터 3월 22일까지의 이벤트 기간",
-          "Suica의 펭귄이 그려진 특별 열차 이미지",
-          "Suica의 펭귄과 함께 사진 찍는 관광객들의 모습",
-          "스마트폰으로 JR 동일본 웹사이트를 확인하는 모습"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 감성 여행을 즐기는 20-30대 한국인 여행자 / 최적 게시 시간: 평일 오후 5-7시 / 기대 반응: 높은 관심과 참여율, 이벤트 관련 정보 공유 및 문의 증가 / 이 콘텐츠의 강점: 희소성 있는 캐릭터 이벤트 정보, 감성적인 접근, 구체적인 날짜 및 장소 정보 제공",
-      "image": {
-        "keyword": "Suica Penguin special greeting event JR East Japan",
-        "unsplash_url": "https://unsplash.com/s/photos/Suica-Penguin-special-greeting-event-JR-East-Japan",
-        "pexels_url": "https://www.pexels.com/search/Suica%20Penguin%20special%20greeting%20event%20JR%20East%20Japan/"
-      }
-    },
-    {
-      "id": "plan_388fe2f3",
-      "created_at": "2026-12-08T08:11:43.010973",
-      "category": "hotplace",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "JR東日本、夜行特急「ルナ・アズール」2027年4月16日運行開始。片道2万9000円～、全95個室で品川～青森間",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2162893.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "2027년부터 운행되는 신형 야간 열차! 특별한 일본 여행 경험을 미리 준비하세요!"
-      },
-      "content": {
-        "thumbnail_title": "✨2027년 신상 야간열차✨",
-        "cards": [
-          {
-            "title": "신형 야간열차",
-            "content": "JR동일본에서 2027년 4월 16일부터 '루나 아즈르'라는 이름의 신형 야간 특급 열차를 운행합니다. 도쿄 시나가와역에서 출발해 아오모리까지 운행 예정입니다.",
-            "alt_text": "신형 야간 특급 열차 '루나 아즈르' 운행 계획 발표"
-          },
-          {
-            "title": "운행 시작일",
-            "content": "2027년 4월 16일부터 첫 운행을 시작합니다. 아직 시간이 있지만, 미리 계획하면 특별한 경험을 할 수 있습니다.",
-            "alt_text": "2027년 4월 16일 날짜 표시"
-          },
-          {
-            "title": "운행 구간",
-            "content": "시나가와역(도쿄)에서 출발하여 아오모리역까지 운행합니다. 일본 동북 지역을 편안하게 이동할 수 있는 새로운 방법이 될 것입니다.",
-            "alt_text": "일본 동북 지역 지도와 시나가와, 아오모리역 표시"
-          },
-          {
-            "title": "가격 정보",
-            "content": "편도 요금은 29,000엔부터 시작합니다. 일반 특급 열차보다 높은 가격이지만, 특별한 경험을 제공할 것으로 기대됩니다.",
-            "alt_text": "29,000엔 가격표"
-          },
-          {
-            "title": "객실 정보",
-            "content": "총 95개의 전실이 개별 객실로 구성되어 있어 프라이빗하고 편안한 여행을 즐길 수 있습니다. 각 객실은 독립된 공간을 제공합니다.",
-            "alt_text": "개별 객실 내부 이미지"
-          }
-        ],
-        "caption": "JR동일본에서 2027년 4월 16일, 시나가와-아오모리 구간을 운행하는 신형 야간 특급 열차 '루나 아즈르'를 선보입니다! 🌃 총 95개의 전실 객실로 편안하고 프라이빗한 밤을 보내며 일본 동북 지방을 여행해보세요. 편도 29,000엔부터 시작하는 특별한 경험, 지금부터 준비 시작! ✈️ #일본여행 #야간열차 #루나아즈르 #JR동일본 #신칸센 #일본교통 #여행정보 #일본신상 #2027년여행 #동북지방 #일본숙소 #프라이빗여행 #일본스타그램 #플라잉재팬 #여행준비",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#일본교통",
-          "#야간열차",
-          "#루나아즈르",
-          "#JR동일본",
-          "#시나가와",
-          "#아오모리",
-          "#일본여행준비",
-          "#일본신상",
-          "#여행스타그램",
-          "#동북지방",
-          "#일본기차",
-          "#2027년",
-          "#특별한여행"
-        ],
-        "alt_texts": [
-          "신형 야간 특급 열차 '루나 아즈르' 운행 계획 발표",
-          "2027년 4월 16일 날짜 표시",
-          "일본 동북 지역 지도와 시나가와, 아오모리역 표시",
-          "29,000엔 가격표",
-          "개별 객실 내부 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 2027년 일본 여행을 계획 중인 얼리버드 여행객, 특별한 경험을 추구하는 여행객 / 최적 게시 시간: 평일 저녁 7~9시 / 기대 반응: 정보 공유 및 기대감 표현, 댓글 문의 / 이 콘텐츠의 강점: 미래의 여행 정보를 선점하여 독자에게 신선함과 기대감을 제공",
-      "image": {
-        "keyword": "new night train japan, JR East, Luna Azure, Shinagawa to Aomori, private compartments, 2027 travel",
-        "unsplash_url": "https://unsplash.com/s/photos/new-night-train-japan,-JR-East,-Luna-Azure,-Shinagawa-to-Aomori,-private-compartments,-2027-travel",
-        "pexels_url": "https://www.pexels.com/search/new%20night%20train%20japan,%20JR%20East,%20Luna%20Azure,%20Shinagawa%20to%20Aomori,%20private%20compartments,%202027%20travel/"
       }
     }
   ]
