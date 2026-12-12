@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-12T12:19:18.846265",
+  "last_updated": "2026-12-12T14:39:30.195193",
   "plans": [
+    {
+      "id": "plan_fbbf30c1",
+      "created_at": "2026-12-12T14:39:28.195028",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "HISと大韓航空、業務協力で覚書締結　日本19空港からソウル/仁川経由で世界103都市へ",
+        "url": "https://www.traicy.com/posts/20261212395965/",
+        "date": "Sat, 12 Dec 2026 09:15:21 +0000"
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "대한항공과 HIS의 협력으로 일본 19개 공항에서 출발해 서울/인천 경유, 전 세계 103개 도시로 가는 노선이 확대됩니다!"
+      },
+      "content": {
+        "thumbnail_title": "✈️일본 출발, 103개 도시 꿀노선 OPEN!",
+        "cards": [
+          {
+            "title": "HIS & 대한항공",
+            "content": "일본 19개 공항에서 출발하는 대한항공편이 확대됩니다. 서울/인천을 경유하여 전 세계 103개 도시로 연결됩니다.",
+            "alt_text": "HIS와 대한항공 로고가 함께 있는 이미지"
+          },
+          {
+            "title": "글로벌 노선 확대",
+            "content": "이번 협력으로 일본 출발 여행객들은 더욱 다양한 글로벌 목적지로 편리하게 이동할 수 있게 되었습니다.",
+            "alt_text": "전 세계 지도 위에 연결된 노선을 보여주는 이미지"
+          },
+          {
+            "title": "인천 경유 장점",
+            "content": "인천국제공항은 최신 시설과 편리한 환승 시스템을 갖추고 있어, 장시간 비행에도 편안한 여행을 지원합니다.",
+            "alt_text": "인천국제공항의 현대적인 내부 시설 이미지"
+          },
+          {
+            "title": "여행 계획 UP!",
+            "content": "일본 여행 후 다른 나라로 이동 계획이 있다면, 이번 대한항공의 글로벌 노선 확대를 눈여겨보세요!",
+            "alt_text": "여행 계획을 세우는 사람의 모습"
+          },
+          {
+            "title": "미리 확인하세요",
+            "content": "자세한 운항 정보 및 노선은 대한항공 또는 HIS 웹사이트를 통해 확인하시는 것이 좋습니다. (12월 17일 아시아나항공 통합 예정)",
+            "alt_text": "항공권 예약 웹사이트를 보는 손"
+          }
+        ],
+        "caption": "일본 여행 후 다른 나라로 떠날 계획이신가요?✈️\n대한항공과 HIS의 업무 협력으로 일본 19개 공항에서 출발해 서울/인천 경유, 전 세계 103개 도시로 가는 노선이 확대됩니다!\n더욱 편리해진 글로벌 이동! 지금 바로 확인해보세요!👇\n#플라잉재팬 #일본여행 #대한항공 #HIS #인천공항 #글로벌노선 #여행꿀팁",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#대한항공",
+          "#HIS",
+          "#인천공항",
+          "#글로벌노선",
+          "#항공권",
+          "#여행정보",
+          "#일본출발",
+          "#해외여행",
+          "#여행꿀팁",
+          "#일본항공",
+          "#환승",
+          "#여행계획",
+          "#스카이팀"
+        ],
+        "alt_texts": [
+          "HIS와 대한항공 로고가 함께 있는 이미지",
+          "전 세계 지도 위에 연결된 노선을 보여주는 이미지",
+          "인천국제공항의 현대적인 내부 시설 이미지",
+          "여행 계획을 세우는 사람의 모습",
+          "항공권 예약 웹사이트를 보는 손"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행 후 다른 국가로 이동 계획이 있는 한국인 여행자 / 최적 게시 시간: 오후 6시 ~ 9시 / 기대 반응: 정보 공유 및 문의 증가 / 이 콘텐츠의 강점: 실질적인 항공 노선 정보와 확대 계획을 구체적인 수치와 함께 제공",
+      "image": {
+        "keyword": "Korean tourist, Japan, Incheon Airport, global flight network, airline partnership",
+        "unsplash_url": "https://unsplash.com/s/photos/Korean-tourist,-Japan,-Incheon-Airport,-global-flight-network,-airline-partnership",
+        "pexels_url": "https://www.pexels.com/search/Korean%20tourist,%20Japan,%20Incheon%20Airport,%20global%20flight%20network,%20airline%20partnership/"
+      }
+    },
+    {
+      "id": "plan_90afad1d",
+      "created_at": "2026-12-12T14:39:22.798499",
+      "category": "hotplace",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "「東横INN浅草蔵前1」リニューアルで114へ増室。コネクティングルーム導入、具おにぎり朝食も",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2163626.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "도쿄 숙소 고민 끝! 도요코인 아사쿠사쿠라마에 1, 12월 3일부터 예약 오픈! 룸 업그레이드와 특별한 조식까지 놓치지 마세요!"
+      },
+      "content": {
+        "thumbnail_title": "✨도쿄 숙소 꿀팁!✨",
+        "cards": [
+          {
+            "title": "아사쿠사쿠라마에 1",
+            "content": "도요코인 아사쿠사쿠라마에 1호점이 2027년 3월 1일 리뉴얼 오픈합니다! 룸이 114개로 증축되어 더욱 쾌적한 숙박이 가능해졌어요.",
+            "alt_text": "도요코인 아사쿠사쿠라마에 1호점 외관"
+          },
+          {
+            "title": "예약 오픈!",
+            "content": "리뉴얼에 앞서 12월 3일부터 숙박 예약이 시작됩니다! 서둘러 원하는 날짜를 선점하세요.",
+            "alt_text": "예약 가능한 달력 이미지"
+          },
+          {
+            "title": "커넥팅룸 도입",
+            "content": "이번 리뉴얼의 핵심! 여러 명이 함께 묵기 좋은 커넥팅룸이 새롭게 도입됩니다. 가족, 친구와 함께 프라이빗한 시간을 보내세요.",
+            "alt_text": "커넥팅룸 내부 이미지"
+          },
+          {
+            "title": "특별한 조식",
+            "content": "든든한 아침을 책임질 특별한 조식도 준비됩니다. 특히 具(구)가 들어간 오니기리가 제공될 예정이에요. 기대해주세요!",
+            "alt_text": "맛있는 오니기리 이미지"
+          },
+          {
+            "title": "꿀팁",
+            "content": "아사쿠사 지역은 도쿄의 전통적인 매력을 느낄 수 있는 곳으로, 주변 관광지와 접근성이 좋습니다. 도요코인 아사쿠사쿠라마에 1호점에서 편안하고 즐거운 도쿄 여행을 계획해보세요!",
+            "alt_text": "아사쿠사 센소지 이미지"
+          }
+        ],
+        "caption": "🇯🇵 도쿄 여행 숙소 고민 끝! 🇯🇵\n\n도요코인 아사쿠사쿠라마에 1호점이 2027년 3월 1일, 114개의 객실과 커넥팅룸을 갖춘 모습으로 리뉴얼 오픈합니다! 🤩\n\n✨12월 3일부터 예약 시작! ✨\n\n특별한 조식 (具 오니기리!)도 놓치지 마세요!\n\n#도쿄숙소 #도요코인 #아사쿠사 #일본여행 #도쿄여행 #숙소추천 #플라잉재팬 #도쿄숙소추천 #일본호텔 #커넥팅룸 #도쿄호텔 #여행정보 #꿀팁 #일본숙소 #여행스타그램",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#도쿄여행",
+          "#도쿄숙소",
+          "#도요코인",
+          "#아사쿠사",
+          "#숙소추천",
+          "#도쿄숙소추천",
+          "#일본호텔",
+          "#커넥팅룸",
+          "#도쿄호텔",
+          "#여행정보",
+          "#꿀팁",
+          "#일본숙소",
+          "#여행스타그램"
+        ],
+        "alt_texts": [
+          "도요코인 아사쿠사쿠라마에 1호점 외관",
+          "예약 가능한 달력 이미지",
+          "커넥팅룸 내부 이미지",
+          "맛있는 오니기리 이미지",
+          "아사쿠사 센소지 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 도쿄 숙소 정보를 찾는 한국인 여행자 / 최적 게시 시간: 평일 오후 6시 ~ 8시 / 기대 반응: 예약 문의 증가, 정보 공유 활발 / 이 콘텐츠의 강점: 구체적인 예약 오픈일, 객실 증축 및 커넥팅룸 도입 등 실질적인 정보 제공",
+      "image": {
+        "keyword": "Toyoko Inn Asakusa Kuramae 1, Tokyo hotel, connecting room, Japanese breakfast onigiri",
+        "unsplash_url": "https://unsplash.com/s/photos/Toyoko-Inn-Asakusa-Kuramae-1,-Tokyo-hotel,-connecting-room,-Japanese-breakfast-onigiri",
+        "pexels_url": "https://www.pexels.com/search/Toyoko%20Inn%20Asakusa%20Kuramae%201,%20Tokyo%20hotel,%20connecting%20room,%20Japanese%20breakfast%20onigiri/"
+      }
+    },
     {
       "id": "plan_0f7afb19",
       "created_at": "2026-12-12T12:19:16.846035",
@@ -923,160 +1077,6 @@
         "keyword": "Super Hotel Kyoto Fukuchiyama Natural Hot Spring, Fukuchiyama Castle, Kyoto, Japan, new hotel opening 2027",
         "unsplash_url": "https://unsplash.com/s/photos/Super-Hotel-Kyoto-Fukuchiyama-Natural-Hot-Spring,-Fukuchiyama-Castle,-Kyoto,-Japan,-new-hotel-opening-2027",
         "pexels_url": "https://www.pexels.com/search/Super%20Hotel%20Kyoto%20Fukuchiyama%20Natural%20Hot%20Spring,%20Fukuchiyama%20Castle,%20Kyoto,%20Japan,%20new%20hotel%20opening%202027/"
-      }
-    },
-    {
-      "id": "plan_4fcf4322",
-      "created_at": "2026-12-09T07:41:14.434196",
-      "category": "hotplace",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "蟹をテーマにした7階建ての複合飲食施設「札幌かに横丁」が全体開業。かにラーメン、かにむすび、かに天ぷらなど",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2163132.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "삿포로에서 즐기는 다채로운 게 요리의 향연! 🦀"
-      },
-      "content": {
-        "thumbnail_title": "삿포로 신상 게 요리 천국 🦀",
-        "cards": [
-          {
-            "title": "삿포로 게 요리",
-            "content": "삿포로에 7층 규모의 게 요리 전문 복합 외식 시설 '삿포로 카니 요코초'가 12월 14일 그랜드 오픈했어요!",
-            "alt_text": "건물 외관 이미지"
-          },
-          {
-            "title": "다양한 메뉴",
-            "content": "게 라멘, 게 초밥, 게 튀김 등 다채로운 게 요리를 한 곳에서 맛볼 수 있습니다.",
-            "alt_text": "다양한 게 요리 사진"
-          },
-          {
-            "title": "위치 정보",
-            "content": "삿포로 시내 중심부 (중앙구 미나미 6조 니시 4-1-3)에 위치하며, 스스키노역에서 도보 4분 거리에 있어요.",
-            "alt_text": "지도상 위치 표시 이미지"
-          },
-          {
-            "title": "새로운 랜드마크",
-            "content": "삿포로 여행에서 놓칠 수 없는 미식 경험을 선사할 새로운 랜드마크가 될 거예요.",
-            "alt_text": "화려한 실내 모습 이미지"
-          },
-          {
-            "title": "꿀팁",
-            "content": "오픈 초기에는 웨이팅이 길 수 있으니, 오픈 시간에 맞춰 방문하거나 식사 시간을 조금 피하는 것을 추천해요!",
-            "alt_text": "사람들이 줄 서 있는 모습 이미지"
-          }
-        ],
-        "caption": "🦀 삿포로 미식 여행 필수 코스 오픈! 🦀\n\n'삿포로 카니 요코초'에서 게 라멘, 게 초밥, 게 튀김 등 7층 규모의 다채로운 게 요리를 즐겨보세요!\n\n📍 위치: 삿포로 시내 (스스키노역 도보 4분)\n🗓️ 오픈일: 12월 14일\n\n삿포로 여행 계획 중이라면 꼭 방문해보세요! ✈️\n\n#삿포로 #삿포로맛집 #삿포로여행 #일본맛집 #일본여행 #홋카이도 #겨울여행 #미식여행 #새로오픈 #꼭가봐야할곳 #여행스타그램 #플라잉재팬 #삿포로카니요코초 #게요리",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#삿포로",
-          "#삿포로맛집",
-          "#삿포로여행",
-          "#일본맛집",
-          "#홋카이도",
-          "#겨울여행",
-          "#미식여행",
-          "#새로운맛집",
-          "#여행정보",
-          "#일본소식",
-          "#삿포로카니요코초",
-          "#게요리",
-          "#여행꿀팁"
-        ],
-        "alt_texts": [
-          "건물 외관 이미지",
-          "다양한 게 요리 사진",
-          "지도상 위치 표시 이미지",
-          "화려한 실내 모습 이미지",
-          "사람들이 줄 서 있는 모습 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 삿포로 여행 예정인 한국인 여행자 / 최적 게시 시간: 평일 오후 6-8시 / 기대 반응: 삿포로 여행 계획에 직접적인 도움을 주는 정보로 높은 관심과 저장률 예상 / 이 콘텐츠의 강점: 신규 오픈 정보로 희소성이 높고, 구체적인 위치 및 메뉴 정보 제공",
-      "image": {
-        "keyword": "Sapporo Kani Yokocho, crab ramen, crab sushi, crab tempura, Sapporo food, Susukino Station",
-        "unsplash_url": "https://unsplash.com/s/photos/Sapporo-Kani-Yokocho,-crab-ramen,-crab-sushi,-crab-tempura,-Sapporo-food,-Susukino-Station",
-        "pexels_url": "https://www.pexels.com/search/Sapporo%20Kani%20Yokocho,%20crab%20ramen,%20crab%20sushi,%20crab%20tempura,%20Sapporo%20food,%20Susukino%20Station/"
-      }
-    },
-    {
-      "id": "plan_15de7001",
-      "created_at": "2026-12-09T07:41:06.858058",
-      "category": "transport",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "東海道新幹線 品川駅でホームドア更新へ。初の“扉の短い”タイプ",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2163253.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "신칸센 이용객이라면 꼭 알아야 할 도쿄, 시나가와역 홈도어 공사 정보!"
-      },
-      "content": {
-        "thumbnail_title": "🚄 시나가와역 홈도어 공사 안내",
-        "cards": [
-          {
-            "title": "공사 구간",
-            "content": "도카이도 신칸센 시나가와역 21번선에서 홈도어(가동식 안전울타리) 갱신 공사가 진행됩니다.",
-            "alt_text": "시나가와역 신칸센 승강장 이미지"
-          },
-          {
-            "title": "공사 기간",
-            "content": "2027년 1월부터 2027년 8월까지 약 8개월간 진행될 예정입니다.",
-            "alt_text": "달력에 표시된 2027년 1월부터 8월까지의 기간"
-          },
-          {
-            "title": "새로운 홈도어",
-            "content": "이번 공사를 통해 '문이 짧은' 타입의 새로운 홈도어가 설치될 예정입니다.",
-            "alt_text": "새로운 디자인의 홈도어 일러스트"
-          },
-          {
-            "title": "이용객 주의",
-            "content": "공사 기간 동안 해당 승강장을 이용하는 신칸센 탑승객은 안전에 각별히 유의해야 합니다.",
-            "alt_text": "안전 주의 표지판 이미지"
-          },
-          {
-            "title": "꿀팁",
-            "content": "시나가와역에서 신칸센을 이용할 계획이라면, 미리 공사 정보를 확인하고 여유롭게 역에 도착하는 것이 좋습니다.",
-            "alt_text": "여유로운 여행을 즐기는 여행자 이미지"
-          }
-        ],
-        "caption": "✈️ 일본 여행 필수 정보!\n\n도카이도 신칸센 시나가와역에서 홈도어 갱신 공사가 진행됩니다.\n\n✅ 공사 구간: 시나가와역 21번선\n✅ 공사 기간: 2027년 1월 ~ 8월\n✅ 특징: '문이 짧은' 타입 홈도어 설치\n\n신칸센 이용객이라면 꼭 알아두고, 안전하고 즐거운 여행 되세요!\n\n#일본여행 #시나가와역 #신칸센 #JR도카이 #교통정보 #일본교통 #여행꿀팁 #플라잉재팬",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#시나가와역",
-          "#신칸센",
-          "#JR도카이",
-          "#도쿄여행",
-          "#일본교통",
-          "#여행정보",
-          "#일본안내",
-          "#여행준비",
-          "#일본",
-          "#2027년",
-          "#안전여행",
-          "#필수정보",
-          "#일본자유여행"
-        ],
-        "alt_texts": [
-          "시나가와역 신칸센 승강장 이미지",
-          "달력에 표시된 2027년 1월부터 8월까지의 기간",
-          "새로운 디자인의 홈도어 일러스트",
-          "안전 주의 표지판 이미지",
-          "여유로운 여행을 즐기는 여행자 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 도쿄를 방문하는 신칸센 이용객 / 최적 게시 시간: 평일 오후 5시~7시 (퇴근 후 여행 정보 탐색 시간) / 기대 반응: 정보 습득 및 공유, 댓글 문의 / 이 콘텐츠의 강점: 구체적인 날짜, 장소, 변경 사항을 명확히 제시하여 실질적인 도움 제공",
-      "image": {
-        "keyword": "Shinagawa Station Shinkansen platform renovation",
-        "unsplash_url": "https://unsplash.com/s/photos/Shinagawa-Station-Shinkansen-platform-renovation",
-        "pexels_url": "https://www.pexels.com/search/Shinagawa%20Station%20Shinkansen%20platform%20renovation/"
       }
     }
   ]
