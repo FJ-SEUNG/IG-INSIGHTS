@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-11T14:52:50.638289",
+  "last_updated": "2026-12-12T12:19:18.846265",
   "plans": [
+    {
+      "id": "plan_0f7afb19",
+      "created_at": "2026-12-12T12:19:16.846035",
+      "category": "event",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "ABCマート、人気ブランド最大半額「年末在庫一掃セール」12月25日まで。スニーカーや防寒ブーツ、アウターもお得に",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2164048.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 여행 중 쇼핑 찬스! 인기 브랜드 최대 반값 득템 기회!"
+      },
+      "content": {
+        "thumbnail_title": "💥일본 ABC마트 최대 50% 세일!💥",
+        "cards": [
+          {
+            "title": "세일 기간",
+            "content": "인기 브랜드 제품을 최대 반값에 만날 수 있는 'ABC-MART 연말 재고 소진 세일'이 12월 25일까지 진행됩니다.",
+            "alt_text": "ABC마트 매장 전경"
+          },
+          {
+            "title": "할인 품목",
+            "content": "인기 스니커즈부터 따뜻한 방한 부츠, 스타일리시한 아우터까지 다양한 상품을 파격적인 가격에 만나볼 수 있습니다.",
+            "alt_text": "다양한 종류의 신발과 의류"
+          },
+          {
+            "title": "혜택",
+            "content": "연말을 맞아 재고를 소진하기 위한 역대급 할인 행사인 만큼, 평소 눈여겨봤던 아이템을 저렴하게 구매할 절호의 기회입니다.",
+            "alt_text": "할인율을 나타내는 전단지 이미지"
+          },
+          {
+            "title": "쇼핑 팁",
+            "content": "특히 일본 여행 중 쇼핑을 계획하고 있다면, 이 기회를 놓치지 마세요. 인기 상품은 조기 품절될 수 있으니 서두르는 것이 좋습니다.",
+            "alt_text": "쇼핑백을 들고 즐거워하는 사람"
+          },
+          {
+            "title": "참고하세요!",
+            "content": "세일 기간이 12월 25일까지로 정해져 있으니, 여행 일정 중 방문 계획을 세우시는 것을 추천합니다.",
+            "alt_text": "달력에 표시된 12월 25일"
+          }
+        ],
+        "caption": "일본 여행 중이라면 놓칠 수 없는 쇼핑 찬스! 🇯🇵\n\n인기 브랜드 스니커즈, 방한 부츠, 아우터까지 최대 50% 할인! 😱\n\n✨ABC-MART 연말 재고 소진 세일✨\n\n✅ 기간: ~12월 25일까지\n\n지금 바로 가까운 ABC-MART 매장으로 달려가세요! 🏃‍♀️💨\n\n#일본여행 #ABC마트 #일본쇼핑 #득템찬스 #연말세일 #플라잉재팬",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#일본쇼핑",
+          "#ABC마트",
+          "#일본세일",
+          "#연말세일",
+          "#스니커즈",
+          "#부츠",
+          "#아우터",
+          "#일본직구",
+          "#여행필수템",
+          "#쇼핑스타그램",
+          "#일본패션",
+          "#가성비쇼핑",
+          "#일본자유여행"
+        ],
+        "alt_texts": [
+          "ABC마트 매장 전경",
+          "다양한 종류의 신발과 의류",
+          "할인율을 나타내는 전단지 이미지",
+          "쇼핑백을 들고 즐거워하는 사람",
+          "달력에 표시된 12월 25일"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행 중 쇼핑을 즐기는 20-40대 한국인 / 최적 게시 시간: 오후 6시-8시 (퇴근 후, 저녁 시간) / 기대 반응: 높은 관심과 공유, 실제 방문 인증 후기 / 이 콘텐츠의 강점: 시기적절한 할인 정보, 구체적인 할인율 및 기간 명시, 한국인이 선호하는 브랜드와 상품군 언급",
+      "image": {
+        "keyword": "Japan ABC Mart sale, sneakers, boots, outerwear, discount, winter sale, shopping",
+        "unsplash_url": "https://unsplash.com/s/photos/Japan-ABC-Mart-sale,-sneakers,-boots,-outerwear,-discount,-winter-sale,-shopping",
+        "pexels_url": "https://www.pexels.com/search/Japan%20ABC%20Mart%20sale,%20sneakers,%20boots,%20outerwear,%20discount,%20winter%20sale,%20shopping/"
+      }
+    },
+    {
+      "id": "plan_82b21c61",
+      "created_at": "2026-12-12T12:19:11.551092",
+      "category": "event",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "三井アウトレット、最大80％オフの年末年始セール。最大10万円相当の旅行かグルメ当たる「紅白福袋」抽選も",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2164086.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "연말연시 일본 쇼핑 찬스! 최대 80% 할인과 10만엔 상당 경품까지!"
+      },
+      "content": {
+        "thumbnail_title": "🇯🇵 연말연시 쇼핑 찬스! 80% 할인!",
+        "cards": [
+          {
+            "title": "기간 확인! 🛍️",
+            "content": "일본 전역 14개 '미츠이 아울렛 파크'에서 연말연시 대규모 세일 'SUPER OUTLET SALE'이 열립니다. 2024년 12월 26일부터 2025년 1월 17일까지 진행됩니다.",
+            "alt_text": "아울렛 쇼핑을 즐기는 사람들"
+          },
+          {
+            "title": "최대 80% 할인! 💸",
+            "content": "이번 세일에서는 최대 80%까지 파격적인 할인이 적용됩니다. 평소 눈여겨봤던 브랜드 제품을 저렴하게 구매할 절호의 기회입니다.",
+            "alt_text": "할인율이 표시된 쇼핑백"
+          },
+          {
+            "title": "럭키 찬스! 🎉",
+            "content": "기간 중 '홍백 복주머니' 추첨 이벤트도 진행됩니다. 당첨 시 최대 10만엔 상당의 여행 상품권 또는 미식 상품권을 받을 수 있습니다.",
+            "alt_text": "행운의 복주머니 이미지"
+          },
+          {
+            "title": "어디서? 🤔",
+            "content": "전국 14개 '미츠이 아울렛 파크'에서 진행되니, 여행 일정에 맞춰 가까운 지점을 방문해보세요. (예: 도쿄, 오사카 등 주요 도시 근교)",
+            "alt_text": "일본 지도에 아울렛 파크 위치 표시"
+          },
+          {
+            "title": "꿀팁! 💡",
+            "content": "세일 기간에는 사람이 몰릴 수 있으니, 오픈 시간에 맞춰 방문하는 것을 추천합니다. 미리 방문하고 싶은 매장 목록을 만들어 가면 효율적인 쇼핑이 가능합니다.",
+            "alt_text": "쇼핑 리스트를 들고 있는 손"
+          }
+        ],
+        "caption": "일본 여행 중이라면 놓칠 수 없는 연말연시 쇼핑 찬스! 🇯🇵\n\n전국 14개 '미츠이 아울렛 파크'에서 최대 80% 할인되는 'SUPER OUTLET SALE'이 12월 26일부터 1월 17일까지 열립니다. 🛍️\n\n무려 최대 10만엔 상당의 여행/미식 상품권을 받을 수 있는 '홍백 복주머니' 추첨 이벤트도 놓치지 마세요! 🍀\n\n이번 기회에 알찬 쇼핑 즐기세요! ✨\n\n#일본아울렛 #미츠이아울렛 #일본쇼핑 #연말세일 #여행꿀팁",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#일본아울렛",
+          "#미츠이아울렛",
+          "#일본쇼핑",
+          "#연말세일",
+          "#새해맞이",
+          "#득템찬스",
+          "#쇼핑리스트",
+          "#일본여행정보",
+          "#여행스타그램",
+          "#아울렛쇼핑",
+          "#일본자유여행",
+          "#해외쇼핑",
+          "#쇼핑스타그램"
+        ],
+        "alt_texts": [
+          "아울렛 쇼핑을 즐기는 사람들",
+          "할인율이 표시된 쇼핑백",
+          "행운의 복주머니 이미지",
+          "일본 지도에 아울렛 파크 위치 표시",
+          "쇼핑 리스트를 들고 있는 손"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행을 계획 중이거나 현재 일본에 체류 중인 한국인 여행자 / 최적 게시 시간: 오후 6시 ~ 8시 (여행 계획 세우는 시간) / 기대 반응: 정보성 콘텐츠에 대한 높은 관심, 댓글을 통한 질문 및 공유 / 이 콘텐츠의 강점: 시기 적절한 대규모 할인 정보와 경품 이벤트까지 포함하여 실질적인 쇼핑 혜택 강조",
+      "image": {
+        "keyword": "Japan outlet sale, Mitsui Outlet Park, year-end shopping, discount, lucky draw, travel benefits, shopping event",
+        "unsplash_url": "https://unsplash.com/s/photos/Japan-outlet-sale,-Mitsui-Outlet-Park,-year-end-shopping,-discount,-lucky-draw,-travel-benefits,-shopping-event",
+        "pexels_url": "https://www.pexels.com/search/Japan%20outlet%20sale,%20Mitsui%20Outlet%20Park,%20year-end%20shopping,%20discount,%20lucky%20draw,%20travel%20benefits,%20shopping%20event/"
+      }
+    },
     {
       "id": "plan_1fcb45bb",
       "created_at": "2026-12-11T14:52:48.638119",
@@ -923,160 +1077,6 @@
         "keyword": "Shinagawa Station Shinkansen platform renovation",
         "unsplash_url": "https://unsplash.com/s/photos/Shinagawa-Station-Shinkansen-platform-renovation",
         "pexels_url": "https://www.pexels.com/search/Shinagawa%20Station%20Shinkansen%20platform%20renovation/"
-      }
-    },
-    {
-      "id": "plan_034a724f",
-      "created_at": "2026-12-08T10:47:32.038747",
-      "category": "tips",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "JR東日本「ご当地Suica」2027年3月開始。訪問先で画面切り替わり、観光や交通割引、防災まで1つに",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2162932.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 여행 필수템! 지역 맞춤 기능 '고토치 스이카' 2027년 3월 도입 예정!"
-      },
-      "content": {
-        "thumbnail_title": "지역별 맞춤 스이카 등장! 💳",
-        "cards": [
-          {
-            "title": "고토치 스이카",
-            "content": "2027년 3월 13일, 군마현을 시작으로 지역 특화 기능을 탑재한 '고토치 스이카'가 도입됩니다. 4월 1일부터는 미야기현, 나가노현에서도 서비스 시작 예정입니다.",
-            "alt_text": "일본 지도 위에 '고토치 스이카' 로고가 표시된 이미지"
-          },
-          {
-            "title": "맞춤 기능",
-            "content": "방문하는 지역에 따라 스이카 화면이 전환되며, 해당 지역의 관광 정보, 교통 할인, 심지어 재난 정보까지 한 장의 카드로 편리하게 이용할 수 있습니다.",
-            "alt_text": "스마트폰 화면에 다양한 지역 정보가 표시되는 모습"
-          },
-          {
-            "title": "지역 관광 UP!",
-            "content": "각 지역의 특색을 살린 기능으로 더욱 풍성하고 편리한 일본 여행을 즐길 수 있을 것으로 기대됩니다. 숨겨진 명소나 할인 정보도 놓치지 마세요!",
-            "alt_text": "일본의 아름다운 관광지 사진 콜라주"
-          },
-          {
-            "title": "교통 & 재난",
-            "content": "단순 교통 카드 기능을 넘어, 지역별 교통 패스 연동 및 긴급 재난 시 유용한 정보까지 제공하여 안전한 여행을 지원합니다.",
-            "alt_text": "기차와 재난 경고 아이콘이 함께 있는 이미지"
-          },
-          {
-            "title": "미리 준비하세요!",
-            "content": "2027년 도입 예정이니, 앞으로 일본 여행 계획 시 '고토치 스이카' 정보를 꼭 확인하시고 현명한 여행을 준비해보세요!",
-            "alt_text": "캐리어와 함께 여권을 들고 있는 손 이미지"
-          }
-        ],
-        "caption": "일본 여행 필수템 예고! 🇯🇵✨\n\n2027년 3월부터 '고토치 스이카'가 도입됩니다! 💳\n\n방문 지역에 맞춰 화면이 바뀌고, 관광 정보, 교통 할인, 재난 정보까지 한 번에! 🤩\n\n군마현을 시작으로 미야기현, 나가노현에서도 만날 수 있어요.\n\n앞으로 일본 여행이 더욱 편리하고 스마트해질 예정! ✈️\n\n#고토치스이카 #일본교통 #일본여행꿀팁 #플라잉재팬",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#고토치스이카",
-          "#일본교통",
-          "#일본여행준비",
-          "#일본생활",
-          "#일본정보",
-          "#해외여행",
-          "#여행스타그램",
-          "#일본",
-          "#스이카",
-          "#여행꿀팁",
-          "#2027년",
-          "#일본지도",
-          "#여행"
-        ],
-        "alt_texts": [
-          "일본 지도 위에 '고토치 스이카' 로고가 표시된 이미지",
-          "스마트폰 화면에 다양한 지역 정보가 표시되는 모습",
-          "일본의 아름다운 관광지 사진 콜라주",
-          "기차와 재난 경고 아이콘이 함께 있는 이미지",
-          "캐리어와 함께 여권을 들고 있는 손 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중이거나 관심 있는 한국인 여행자 / 최적 게시 시간: 여행 계획 시즌인 주말 오후 또는 저녁 / 기대 반응: 정보성 콘텐츠에 대한 높은 관심 및 저장, 공유 / 이 콘텐츠의 강점: 아직 생소하지만 미래의 필수템이 될 정보로 선제적 관심 유도, 구체적인 도입 시점 및 지역 명시",
-      "image": {
-        "keyword": "Gochi Suica, Japan local transport card, Japan travel information, Future travel technology, Japan tourism",
-        "unsplash_url": "https://unsplash.com/s/photos/Gochi-Suica,-Japan-local-transport-card,-Japan-travel-information,-Future-travel-technology,-Japan-tourism",
-        "pexels_url": "https://www.pexels.com/search/Gochi%20Suica,%20Japan%20local%20transport%20card,%20Japan%20travel%20information,%20Future%20travel%20technology,%20Japan%20tourism/"
-      }
-    },
-    {
-      "id": "plan_960eafdd",
-      "created_at": "2026-12-08T10:47:25.841176",
-      "category": "event",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "宝島社「サンリオ」スタンプ缶が半額に！　すやすや眠るハローキティやシナモンなど全11種＋インク2色付き",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2162992.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "인기 산리오 굿즈, 1645엔에 득템 찬스!"
-      },
-      "content": {
-        "thumbnail_title": "💖산리오 굿즈 50% 할인!💖",
-        "cards": [
-          {
-            "title": "초대박 할인!",
-            "content": "일본에서 인기 만점인 산리오 캐릭터 스탬프 세트가 50% 할인된 가격 1645엔에 판매 중이에요. 😴",
-            "alt_text": "할인 중인 산리오 스탬프 세트 이미지"
-          },
-          {
-            "title": "기간 한정!",
-            "content": "이번 할인 행사는 12월 11일 오전 11시까지만 진행되니 서두르세요! ⏰",
-            "alt_text": "할인 기간을 나타내는 시계 이미지"
-          },
-          {
-            "title": "구성품 확인!",
-            "content": "헬로키티, 시나몬롤 등 총 11종의 귀여운 스탬프와 2가지 색상의 잉크까지 포함되어 있어요. 🌈",
-            "alt_text": "다양한 산리오 캐릭터 스탬프 이미지"
-          },
-          {
-            "title": "구매처 안내",
-            "content": "타카라지마샤 공식 EC 사이트 '타카라지마 채널'에서 구매 가능합니다. 💻",
-            "alt_text": "온라인 쇼핑몰 로고 또는 화면 이미지"
-          },
-          {
-            "title": "꿀팁!",
-            "content": "일본 여행 중 기념품이나 선물용으로도 정말 좋을 것 같아요! 🎁",
-            "alt_text": "선물 포장된 산리오 굿즈 이미지"
-          }
-        ],
-        "caption": "일본 여행 중이신가요? 🇯🇵\n귀여운 산리오 스탬프 세트가 무려 50% 할인된 가격 1645엔에 판매 중이에요! 💖\n12월 11일까지만 진행되는 특별 할인이니, 놓치지 말고 득템하세요! 🛍️\n\n#일본여행 #산리오 #할인정보 #득템찬스",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#산리오",
-          "#헬로키티",
-          "#시나몬롤",
-          "#일본쇼핑",
-          "#여행꿀팁",
-          "#일본직구",
-          "#한정판",
-          "#할인정보",
-          "#일본여행준비",
-          "#여행스타그램",
-          "#쇼핑스타그램",
-          "#일본굿즈",
-          "#타카라지마샤"
-        ],
-        "alt_texts": [
-          "할인 중인 산리오 스탬프 세트 이미지",
-          "할인 기간을 나타내는 시계 이미지",
-          "다양한 산리오 캐릭터 스탬프 이미지",
-          "온라인 쇼핑몰 로고 또는 화면 이미지",
-          "선물 포장된 산리오 굿즈 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행 중이거나 계획 중인 20-30대 여성 / 최적 게시 시간: 평일 오후 6-8시, 주말 오후 1-3시 / 기대 반응: 할인 정보에 대한 관심 및 구매 문의 증가 / 이 콘텐츠의 강점: 인기 캐릭터 굿즈 할인이라는 명확한 혜택 제시",
-      "image": {
-        "keyword": "Sanrio stamp set discount, Hello Kitty, Cinnamonroll, Japan travel shopping, limited time offer",
-        "unsplash_url": "https://unsplash.com/s/photos/Sanrio-stamp-set-discount,-Hello-Kitty,-Cinnamonroll,-Japan-travel-shopping,-limited-time-offer",
-        "pexels_url": "https://www.pexels.com/search/Sanrio%20stamp%20set%20discount,%20Hello%20Kitty,%20Cinnamonroll,%20Japan%20travel%20shopping,%20limited%20time%20offer/"
       }
     }
   ]
