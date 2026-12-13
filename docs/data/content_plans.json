@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-12T14:39:30.195193",
+  "last_updated": "2026-12-13T09:59:52.191673",
   "plans": [
+    {
+      "id": "plan_69e2465f",
+      "created_at": "2026-12-13T09:59:50.191502",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "東北・山形新幹線福島駅上りアプローチ線の使用開始、所要時間短縮も",
+        "url": "https://www.traicy.com/posts/20261213396080/",
+        "date": "Sun, 13 Dec 2026 02:35:52 +0000"
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "2027년부터 후쿠시마역 신칸센 이용 편리해지고 시간도 단축돼요!"
+      },
+      "content": {
+        "thumbnail_title": "🚄후쿠시마역 신칸센 2027년 3월 13일부로 변경!",
+        "cards": [
+          {
+            "title": "이용 시작",
+            "content": "2027년 3월 13일부터 시행되는 다이어 개정으로, 도호쿠/야마가타 신칸센 후쿠시마역 상행선 어프로치 선 사용이 개시됩니다.",
+            "alt_text": "신칸센 열차가 철로 위를 달리는 모습"
+          },
+          {
+            "title": "승강장 변경",
+            "content": "현재 하행선 승강장에서 출발하는 상행 '야마비코', '쓰바사' 호가 상행선 승강장에서 출발하게 됩니다.",
+            "alt_text": "신칸센 승강장의 안내 표지판"
+          },
+          {
+            "title": "소요 시간 단축",
+            "content": "이번 변경으로 후쿠시마역에서의 열차 출발 및 도착이 효율화되어, 전반적인 이동 시간이 단축될 것으로 예상됩니다.",
+            "alt_text": "시간을 나타내는 시계 이미지"
+          },
+          {
+            "title": "이용객 혜택",
+            "content": "도호쿠 및 야마가타 지역으로 여행하는 한국인 여행객들에게 더욱 편리하고 빠른 이동 경험을 제공할 것입니다.",
+            "alt_text": "여행 가방을 들고 웃는 여행객"
+          },
+          {
+            "title": "여행 꿀팁",
+            "content": "2027년 3월 13일 이후 후쿠시마역을 이용하는 신칸센 티켓 예매 시, 변경된 승강장 정보를 꼭 확인하세요!",
+            "alt_text": "여행 계획을 세우는 모습"
+          }
+        ],
+        "caption": "✨2027년 3월 13일, 후쿠시마역 신칸센 이용이 더욱 편리해집니다!✨\n\n상행선 승강장 변경과 함께 이동 시간 단축까지! \n도호쿠, 야마가타 지역 여행 계획 중이라면 주목해주세요! 🤩\n\n#일본여행 #플라잉재팬 #신칸센 #후쿠시마역 #도호쿠여행 #야마가타여행 #일본교통 #여행정보",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#신칸센",
+          "#후쿠시마역",
+          "#도호쿠여행",
+          "#야마가타여행",
+          "#일본교통",
+          "#여행정보",
+          "#2027년",
+          "#열차",
+          "#일본철도",
+          "#여행꿀팁",
+          "#일본소식",
+          "#여행준비",
+          "#안전여행"
+        ],
+        "alt_texts": [
+          "신칸센 열차가 철로 위를 달리는 모습",
+          "신칸센 승강장의 안내 표지판",
+          "시간을 나타내는 시계 이미지",
+          "여행 가방을 들고 웃는 여행객",
+          "여행 계획을 세우는 모습"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 도호쿠, 야마가타 지역 방문 예정인 한국인 여행자 / 최적 게시 시간: 평일 오후 6시 - 8시 / 기대 반응: 정보 획득, 여행 계획에 도움 / 이 콘텐츠의 강점: 시기적으로 중요한 교통 정보, 구체적인 변경 내용 포함",
+      "image": {
+        "keyword": "Shinkansen, Fukushima Station, Train tracks, Japan travel, Bullet train, Railway, Transportation, Travel information, Announcement",
+        "unsplash_url": "https://unsplash.com/s/photos/Shinkansen,-Fukushima-Station,-Train-tracks,-Japan-travel,-Bullet-train,-Railway,-Transportation,-Travel-information,-Announcement",
+        "pexels_url": "https://www.pexels.com/search/Shinkansen,%20Fukushima%20Station,%20Train%20tracks,%20Japan%20travel,%20Bullet%20train,%20Railway,%20Transportation,%20Travel%20information,%20Announcement/"
+      }
+    },
+    {
+      "id": "plan_f5b1cec8",
+      "created_at": "2026-12-13T09:59:44.792191",
+      "category": "hotplace",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "スヌーピー×Afternoon Tea LIVING、“新しい好き”に挑戦するオラフ・アンディらきょうだいを描く新作グッズ",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2164058.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "스누피 팬이라면 놓칠 수 없는 2027년 신상 굿즈 출시 정보!"
+      },
+      "content": {
+        "thumbnail_title": "✨스누피 굿즈 2027년 1월 1일 출시!",
+        "cards": [
+          {
+            "title": "새로운 스누피 굿즈",
+            "content": "인기 브랜드 애프터눈 티 리빙과 스누피가 특별한 협업을 진행합니다. '새로운 좋아함'을 찾아 나서는 올라프와 앤디 등 형제자매들의 이야기를 담은 신규 굿즈가 출시됩니다.",
+            "alt_text": "스누피와 형제자매 캐릭터들이 등장하는 애프터눈 티 리빙 콜라보 굿즈 일러스트"
+          },
+          {
+            "title": "테마는 'NEW LIKE'",
+            "content": "이번 콜라보레이션의 테마는 'NEW LIKE・FIND YOUR FAVORITE'입니다. 나의 새로운 취향을 발견하는 즐거움을 선사할 예정입니다.",
+            "alt_text": "콜라보 테마 문구가 적힌 디자인"
+          },
+          {
+            "title": "출시일은 2027년",
+            "content": "많은 분들이 기다리실 신규 굿즈는 2027년 1월 1일에 정식 발매됩니다. 2027년 새해 첫날부터 만나볼 수 있어요!",
+            "alt_text": "캘린더에 2027년 1월 1일이 표시된 이미지"
+          },
+          {
+            "title": "구매처 안내",
+            "content": "전국의 애프터눈 티 리빙 매장과 공식 온라인 스토어에서 구매 가능합니다. 일본 여행 중이라면 방문해보세요!",
+            "alt_text": "애프터눈 티 리빙 매장 외관 또는 온라인 스토어 메인 화면"
+          },
+          {
+            "title": "미리 준비하세요!",
+            "content": "2027년 출시 예정이므로, 일본 여행 계획 시 참고하시면 좋습니다. 스누피 팬이라면 잊지 말고 꼭 챙겨야 할 정보입니다!",
+            "alt_text": "여행 계획을 세우는 사람의 모습"
+          }
+        ],
+        "caption": "🧡스누피 덕후들 주목! 2027년 1월 1일, 애프터눈 티 리빙과 스누피의 역대급 콜라보 굿즈가 출시됩니다!✨\n'새로운 좋아함'을 테마로 올라프, 앤디 등 귀여운 캐릭터들이 총출동한다고 해요. 일본 여행 계획 중이라면, 2027년 새해 첫날부터 만날 수 있는 특별한 굿즈를 놓치지 마세요!\n\n#스누피 #애프터눈티리빙 #일본쇼핑 #2027년신상",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#스누피",
+          "#애프터눈티리빙",
+          "#일본쇼핑",
+          "#일본굿즈",
+          "#2027년신상",
+          "#캐릭터굿즈",
+          "#일본여행정보",
+          "#여행준비",
+          "#일본쇼핑리스트",
+          "#일본한정",
+          "#도쿄여행",
+          "#오사카여행",
+          "#여행스타그램"
+        ],
+        "alt_texts": [
+          "스누피와 형제자매 캐릭터들이 등장하는 애프터눈 티 리빙 콜라보 굿즈 일러스트",
+          "콜라보 테마 문구가 적힌 디자인",
+          "캘린더에 2027년 1월 1일이 표시된 이미지",
+          "애프터눈 티 리빙 매장 외관 또는 온라인 스토어 메인 화면",
+          "여행 계획을 세우는 사람의 모습"
+        ]
+      },
+      "marketer_analysis": "타겟: 스누피 캐릭터 및 애프터눈 티 리빙 브랜드 팬인 한국인 여행자 / 최적 게시 시간: 평일 오전 10시 또는 오후 7시 / 기대 반응: 높은 관심과 공유, 2027년 여행 계획 시 참고 의사 표현 / 이 콘텐츠의 강점: 구체적인 출시일과 구매처 정보를 제공하여 실질적인 여행 계획에 도움을 줌",
+      "image": {
+        "keyword": "snoopy, afternoon tea living, collaboration goods, new release, 2027, japan shopping",
+        "unsplash_url": "https://unsplash.com/s/photos/snoopy,-afternoon-tea-living,-collaboration-goods,-new-release,-2027,-japan-shopping",
+        "pexels_url": "https://www.pexels.com/search/snoopy,%20afternoon%20tea%20living,%20collaboration%20goods,%20new%20release,%202027,%20japan%20shopping/"
+      }
+    },
     {
       "id": "plan_fbbf30c1",
       "created_at": "2026-12-12T14:39:28.195028",
@@ -923,160 +1077,6 @@
         "keyword": "snoopy japan map merchandise",
         "unsplash_url": "https://unsplash.com/s/photos/snoopy-japan-map-merchandise",
         "pexels_url": "https://www.pexels.com/search/snoopy%20japan%20map%20merchandise/"
-      }
-    },
-    {
-      "id": "plan_8395dcf9",
-      "created_at": "2026-12-09T11:02:19.118818",
-      "category": "transport",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "キャセイパシフィック航空、「プレミアムエコノミー プラス」を販売　日本〜香港間はビジネスクラスに",
-        "url": "https://www.traicy.com/posts/20261209395697/",
-        "date": "Wed, 09 Dec 2026 06:45:03 +0000"
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본-홍콩 구간 비즈니스 업그레이드 혜택 놓치지 마세요!"
-      },
-      "content": {
-        "thumbnail_title": "✈️캐세이패시픽, 꿀팁! ✈️",
-        "cards": [
-          {
-            "title": "프리미엄 이코노미+",
-            "content": "캐세이패시픽 항공이 12월 1일부터 '프리미엄 이코노미 플러스'를 판매 시작했습니다. 기존 프리미엄 이코노미 운임에 추가 요금을 지불하면 이용 가능합니다.",
-            "alt_text": "캐세이패시픽 항공 로고"
-          },
-          {
-            "title": "일본-홍콩 구간",
-            "content": "특히 일본에서 홍콩으로 가는 구간은 비즈니스 클래스로 업그레이드 혜택을 받을 수 있습니다. 장거리 비행 시 편안함을 더할 수 있는 좋은 기회입니다.",
-            "alt_text": "일본 지도와 홍콩 지도"
-          },
-          {
-            "title": "홍콩 이후 구간",
-            "content": "홍콩에서 최종 목적지까지는 프리미엄 이코노미 클래스가 제공됩니다. 비즈니스 클래스급 편안함과 프리미엄 이코노미의 실용성을 동시에 누릴 수 있습니다.",
-            "alt_text": "비즈니스 클래스 좌석 사진"
-          },
-          {
-            "title": "이용 방법",
-            "content": "프리미엄 이코노미 에센셜 운임에 추가 요금을 지불하는 방식으로 이용 가능합니다. 정확한 추가 요금은 예약 시 확인이 필요합니다.",
-            "alt_text": "항공권 예약 페이지 이미지"
-          },
-          {
-            "title": "이용 팁",
-            "content": "일본 여행 후 홍콩을 경유하여 제3국으로 이동하는 계획이 있다면, 이번 '프리미엄 이코노미 플러스'를 적극 활용해보세요. 편안한 여행의 시작을 도와줄 것입니다.",
-            "alt_text": "여행 가방과 여권 사진"
-          }
-        ],
-        "caption": "🇯🇵✈️ 캐세이패시픽 항공, '프리미엄 이코노미 플러스' 출시! \n일본-홍콩 구간은 비즈니스 클래스로 업그레이드! 🤩\n편안한 여행을 위한 최고의 선택이 될 거예요.\n\n#일본여행 #캐세이패시픽 #프리미엄이코노미 #비즈니스클래스 #항공권꿀팁",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#캐세이패시픽",
-          "#프리미엄이코노미",
-          "#비즈니스클래스",
-          "#항공권",
-          "#일본항공권",
-          "#홍콩",
-          "#일본경유",
-          "#여행스타그램",
-          "#일본",
-          "#여행꿀팁",
-          "#항공사",
-          "#여행준비",
-          "#해외여행"
-        ],
-        "alt_texts": [
-          "캐세이패시픽 항공 로고",
-          "일본 지도와 홍콩 지도",
-          "비즈니스 클래스 좌석 사진",
-          "항공권 예약 페이지 이미지",
-          "여행 가방과 여권 사진"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행 후 홍콩 또는 제3국으로 이동하는 한국인 여행자 / 최적 게시 시간: 평일 오후 5시 ~ 7시 / 기대 반응: 정보성 콘텐츠에 대한 긍정적 반응 및 예약 문의 증가 / 이 콘텐츠의 강점: 실질적인 업그레이드 혜택 정보 제공으로 즉각적인 관심 유발",
-      "image": {
-        "keyword": "Cathay Pacific Premium Economy Plus upgrade Japan to Hong Kong business class",
-        "unsplash_url": "https://unsplash.com/s/photos/Cathay-Pacific-Premium-Economy-Plus-upgrade-Japan-to-Hong-Kong-business-class",
-        "pexels_url": "https://www.pexels.com/search/Cathay%20Pacific%20Premium%20Economy%20Plus%20upgrade%20Japan%20to%20Hong%20Kong%20business%20class/"
-      }
-    },
-    {
-      "id": "plan_756c8042",
-      "created_at": "2026-12-09T11:02:09.899574",
-      "category": "tips",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "スーパーホテル京都福知山天然温泉、2027年1月20日開業。福知山城が至近、北近畿エリアの観光拠点として",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2163222.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "2027년 오픈! 후쿠치야마 성 바로 앞, 킨키 북부 여행의 새 거점이 될 신상 호텔 정보!"
-      },
-      "content": {
-        "thumbnail_title": "✨2027년 1월 20일 오픈!✨",
-        "cards": [
-          {
-            "title": "슈퍼호텔 신규 오픈!",
-            "content": "슈퍼호텔이 2027년 1월 20일, '슈퍼호텔 교토후쿠치야마천연온천'을 오픈합니다. 교토부 후쿠치야마시에 위치하며, 후쿠치야마성까지 도보로 이동 가능한 최고의 입지를 자랑합니다.",
-            "alt_text": "일본 교토 후쿠치야마에 새로 오픈 예정인 슈퍼호텔 외관 예상 이미지"
-          },
-          {
-            "title": "킨키 북부 여행 최적",
-            "content": "이 호텔은 킨키 북부 지역 관광의 거점으로 활용될 예정입니다. 아름다운 자연과 역사 유적을 품은 킨키 북부 여행을 계획 중이라면 주목해주세요.",
-            "alt_text": "아름다운 자연 풍경과 함께 보이는 교토 후쿠치야마 지역의 관광지 이미지"
-          },
-          {
-            "title": "천연온천 즐기기",
-            "content": "호텔 이름에서 알 수 있듯, 천연온천을 갖추고 있어 여행의 피로를 풀기에 좋습니다. 온천을 즐기며 편안한 휴식을 취할 수 있습니다.",
-            "alt_text": "따뜻한 온천탕에서 휴식을 취하는 사람의 이미지"
-          },
-          {
-            "title": "후쿠치야마성 인접",
-            "content": "숙소에서 도보로 이동 가능한 거리에 후쿠치야마성이 있어, 역사와 문화를 함께 즐길 수 있는 장점이 있습니다. 멋진 성곽을 배경으로 인생샷을 남겨보세요.",
-            "alt_text": "웅장한 후쿠치야마성 전경 이미지"
-          },
-          {
-            "title": "여행 계획 시 참고",
-            "content": "2027년 오픈 예정이니, 당장 여행 계획에는 반영하기 어렵지만 킨키 북부 지역 여행을 염두에 두고 있다면 미리 알아두면 좋은 정보입니다. 최신 정보는 계속 업데이트될 예정입니다.",
-            "alt_text": "여행 계획을 세우는 사람의 손과 지도, 노트북이 보이는 이미지"
-          }
-        ],
-        "caption": "✨2027년 1월 20일, 교토 후쿠치야마에 새로운 숙소가 오픈합니다!✨\n\n후쿠치야마성 바로 앞에 위치한 '슈퍼호텔 교토후쿠치야마천연온천'은 킨키 북부 지역 여행의 완벽한 거점이 될 거예요. 🏯 천연온천과 함께 편안한 휴식은 덤! ♨️\n\n미리 알아두고 2027년 킨키 북부 여행 계획 세워보세요! ✈️\n\n#일본신상호텔 #교토여행 #후쿠치야마 #킨키북부",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#교토여행",
-          "#후쿠치야마",
-          "#킨키북부",
-          "#일본호텔",
-          "#신상호텔",
-          "#2027년오픈",
-          "#슈퍼호텔",
-          "#천연온천",
-          "#후쿠치야마성",
-          "#일본숙소",
-          "#여행정보",
-          "#일본가볼만한곳",
-          "#해외여행"
-        ],
-        "alt_texts": [
-          "일본 교토 후쿠치야마에 새로 오픈 예정인 슈퍼호텔 외관 예상 이미지",
-          "아름다운 자연 풍경과 함께 보이는 교토 후쿠치야마 지역의 관광지 이미지",
-          "따뜻한 온천탕에서 휴식을 취하는 사람의 이미지",
-          "웅장한 후쿠치야마성 전경 이미지",
-          "여행 계획을 세우는 사람의 손과 지도, 노트북이 보이는 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 2027년 이후 킨키 북부 지역 여행을 계획하는 한국인 여행자 / 최적 게시 시간: 여행 계획 시즌인 3~6월, 9~12월 / 기대 반응: 정보 탐색 및 저장, 댓글 문의 / 이 콘텐츠의 강점: 구체적인 오픈 날짜와 위치 정보, 랜드마크와의 인접성 강조",
-      "image": {
-        "keyword": "Super Hotel Kyoto Fukuchiyama Natural Hot Spring, Fukuchiyama Castle, Kyoto, Japan, new hotel opening 2027",
-        "unsplash_url": "https://unsplash.com/s/photos/Super-Hotel-Kyoto-Fukuchiyama-Natural-Hot-Spring,-Fukuchiyama-Castle,-Kyoto,-Japan,-new-hotel-opening-2027",
-        "pexels_url": "https://www.pexels.com/search/Super%20Hotel%20Kyoto%20Fukuchiyama%20Natural%20Hot%20Spring,%20Fukuchiyama%20Castle,%20Kyoto,%20Japan,%20new%20hotel%20opening%202027/"
       }
     }
   ]
