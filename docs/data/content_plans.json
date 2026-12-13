@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-13T09:59:52.191673",
+  "last_updated": "2026-12-13T13:12:45.607482",
   "plans": [
+    {
+      "id": "plan_ec84a399",
+      "created_at": "2026-12-13T13:12:43.607286",
+      "category": "hotplace",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "銀座コージーコーナー、クリスマスケーキ18品が店頭発売。サンタやトナカイのプチデコに定番苺サンドショートも",
+        "url": "https://gourmet.watch.impress.co.jp/docs/news/2162938.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "달콤한 크리스마스, 일본에서 미리 준비하세요! 🎄🍰"
+      },
+      "content": {
+        "thumbnail_title": "긴자 코지코너 🎅 크리스마스 케이크 🍰",
+        "cards": [
+          {
+            "title": "크리스마스 케이크 18종",
+            "content": "긴자 코지코너에서 2026년 크리스마스 케이크 18종을 출시합니다. 전국 생크림 케이크 취급점에서 12월 19일부터 판매 시작하며, 일부 품목은 이미 판매 중입니다.",
+            "alt_text": "다양한 크리스마스 케이크들이 진열된 모습"
+          },
+          {
+            "title": "산타 & 토끼 디자인",
+            "content": "이번 크리스마스 케이크 라인업에는 귀여운 산타클로스와 토끼 모양의 미니 데코레이션 케이크들이 포함되어 있습니다. 아이들은 물론 어른들의 눈길도 사로잡을 디자인입니다.",
+            "alt_text": "산타클로스와 토끼 모양의 귀여운 미니 케이크"
+          },
+          {
+            "title": "스테디셀러 딸기 쇼트",
+            "content": "꾸준히 사랑받는 스테디셀러 메뉴인 딸기 샌드 쇼트 케이크도 이번 크리스마스 시즌에도 만나볼 수 있습니다. 신선한 생크림과 달콤한 딸기의 조화가 일품입니다.",
+            "alt_text": "클래식한 디자인의 딸기 샌드 쇼트 케이크"
+          },
+          {
+            "title": "전국 매장 판매",
+            "content": "일본 전국 생크림 케이크 취급점에서 구매 가능합니다. 여행 중이라면 방문 예정 도시의 매장 정보를 미리 확인해보세요. 12월 19일 출시 예정입니다.",
+            "alt_text": "일본 지도 위에 여러 도시의 매장 위치를 표시한 이미지"
+          },
+          {
+            "title": "미리 예약하세요!",
+            "content": "인기 있는 케이크는 조기 품절될 수 있으니, 원하는 케이크가 있다면 출시일 이후 바로 방문하거나 사전 예약 가능 여부를 확인하는 것이 좋습니다. 12월 19일 출시!",
+            "alt_text": "예약 주문을 받고 있는 베이커리 직원의 모습"
+          }
+        ],
+        "caption": "일본 여행 중이라면 놓칠 수 없는 달콤한 소식! 🎄 긴자 코지코너에서 2026년 크리스마스 케이크 18종을 12월 19일부터 전국 매장에서 판매합니다. 🎅 산타 & 토끼 디자인부터 스테디셀러 딸기 쇼트까지! 🍰 사랑하는 사람들과 함께 특별한 크리스마스를 준비해보세요. ✨\n\n#일본여행 #긴자코지코너 #크리스마스케이크 #일본디저트 #여행꿀팁 #플라잉재팬",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#긴자코지코너",
+          "#크리스마스케이크",
+          "#일본디저트",
+          "#일본크리스마스",
+          "#여행정보",
+          "#일본쇼핑",
+          "#일본맛집",
+          "#도쿄여행",
+          "#오사카여행",
+          "#겨울여행",
+          "#연말여행",
+          "#디저트스타그램",
+          "#여행스타그램"
+        ],
+        "alt_texts": [
+          "다양한 크리스마스 케이크들이 진열된 모습",
+          "산타클로스와 토끼 모양의 귀여운 미니 케이크",
+          "클래식한 디자인의 딸기 샌드 쇼트 케이크",
+          "일본 지도 위에 여러 도시의 매장 위치를 표시한 이미지",
+          "예약 주문을 받고 있는 베이커리 직원의 모습"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행을 계획 중인 20-40대 한국인 / 최적 게시 시간: 오후 5-7시 / 기대 반응: 케이크 비주얼에 대한 감탄, 구매 의사 표현, 여행 계획 문의 / 이 콘텐츠의 강점: 시즌성 있는 정보, 귀여운 비주얼, 실질적인 구매 정보 제공",
+      "image": {
+        "keyword": "Christmas cake, Ginza Cozy Corner, Japanese bakery, festive treats, holiday season",
+        "unsplash_url": "https://unsplash.com/s/photos/Christmas-cake,-Ginza-Cozy-Corner,-Japanese-bakery,-festive-treats,-holiday-season",
+        "pexels_url": "https://www.pexels.com/search/Christmas%20cake,%20Ginza%20Cozy%20Corner,%20Japanese%20bakery,%20festive%20treats,%20holiday%20season/"
+      }
+    },
+    {
+      "id": "plan_f82d3a48",
+      "created_at": "2026-12-13T13:11:44.990060",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "特急「成田エクスプレス」、成田空港発全列車を新宿駅行きに　2027年3月13日ダイヤ改正",
+        "url": "https://www.traicy.com/posts/20261213396083/",
+        "date": "Sun, 13 Dec 2026 07:40:26 +0000"
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "나리타 공항에서 신주쿠까지 직통! 나리타 익스프레스 변경 정보 놓치지 마세요!"
+      },
+      "content": {
+        "thumbnail_title": "🚄나리타 익스프레스, 신주쿠 직통!",
+        "cards": [
+          {
+            "title": "운행 변경",
+            "content": "2027년 3월 13일부터 나리타 익스프레스 모든 열차가 신주쿠역까지 직통 운행합니다.",
+            "alt_text": "나리타 익스프레스 열차 이미지"
+          },
+          {
+            "title": "증편 열차",
+            "content": "새롭게 '나리타 익스프레스 42호'가 도쿄~신주쿠 구간에 증편됩니다. 12량 편성으로 운행됩니다.",
+            "alt_text": "나리타 익스프레스 42호 열차 노선도"
+          },
+          {
+            "title": "도쿄역 분리",
+            "content": "도쿄역에서 열차가 분리되어, 일부는 오오후나 방면으로, 일부는 신주쿠 방면으로 운행될 예정입니다.",
+            "alt_text": "도쿄역에서 열차 분리되는 모습 상상 이미지"
+          },
+          {
+            "title": "이용 편의 증대",
+            "content": "나리타 공항에서 신주쿠까지 환승 없이 한 번에 이동 가능하여 여행객의 편의가 크게 증대될 것으로 기대됩니다.",
+            "alt_text": "나리타 공항에서 신주쿠까지 가는 경로 이미지"
+          },
+          {
+            "title": "미리 확인!",
+            "content": "2027년 3월 13일 이후 일본 여행 계획 시, 변경된 나리타 익스프레스 운행 정보를 꼭 확인하세요!",
+            "alt_text": "달력에 2027년 3월 13일 표시 이미지"
+          }
+        ],
+        "caption": "✨나리타 공항에서 신주쿠까지 더욱 편리해진다!✨\n\n2027년 3월 13일부터 나리타 익스프레스가 전 열차 신주쿠역까지 직통 운행으로 변경됩니다!\n\n여행의 시작과 끝, 나리타 공항 이동이 더욱 쉬워질 예정이니, 변경된 운행 정보를 미리 확인하고 알찬 일본 여행 계획 세우세요! ✈️",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#나리타공항",
+          "#나리타익스프레스",
+          "#신주쿠",
+          "#일본교통",
+          "#교통정보",
+          "#일본여행정보",
+          "#여행꿀팁",
+          "#일본",
+          "#도쿄",
+          "#2027년",
+          "#열차",
+          "#직통",
+          "#여행준비"
+        ],
+        "alt_texts": [
+          "나리타 익스프레스 열차 이미지",
+          "나리타 익스프레스 42호 열차 노선도",
+          "도쿄역에서 열차 분리되는 모습 상상 이미지",
+          "나리타 공항에서 신주쿠까지 가는 경로 이미지",
+          "달력에 2027년 3월 13일 표시 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행 예정인 한국인 / 최적 게시 시간: 오후 8시~10시 (여행 계획 세우는 시간) / 기대 반응: 정보 습득 및 공유, 여행 계획 수정 / 이 콘텐츠의 강점: 구체적인 날짜와 변경 내용 명시로 실질적인 도움 제공",
+      "image": {
+        "keyword": "Narita Express, Shinjuku, Tokyo, Japan train, Airport transfer",
+        "unsplash_url": "https://unsplash.com/s/photos/Narita-Express,-Shinjuku,-Tokyo,-Japan-train,-Airport-transfer",
+        "pexels_url": "https://www.pexels.com/search/Narita%20Express,%20Shinjuku,%20Tokyo,%20Japan%20train,%20Airport%20transfer/"
+      }
+    },
     {
       "id": "plan_69e2465f",
       "created_at": "2026-12-13T09:59:50.191502",
@@ -923,160 +1077,6 @@
         "keyword": "Kusatsu Onsen Hotel Sakurai, Rakuten Travel Super Sale, Japan winter travel deals, Onsen hotel discount, Japanese hot spring accommodation",
         "unsplash_url": "https://unsplash.com/s/photos/Kusatsu-Onsen-Hotel-Sakurai,-Rakuten-Travel-Super-Sale,-Japan-winter-travel-deals,-Onsen-hotel-discount,-Japanese-hot-spring-accommodation",
         "pexels_url": "https://www.pexels.com/search/Kusatsu%20Onsen%20Hotel%20Sakurai,%20Rakuten%20Travel%20Super%20Sale,%20Japan%20winter%20travel%20deals,%20Onsen%20hotel%20discount,%20Japanese%20hot%20spring%20accommodation/"
-      }
-    },
-    {
-      "id": "plan_fd3b96a0",
-      "created_at": "2026-12-10T11:17:12.619523",
-      "category": "hotplace",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "ディズニーのエレクトリカルパレードがリニューアル。新たに「リメンバー・ミー」「インサイド・ヘッド」仲間入り、懐かしのテントウムシたち再登場",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2163757.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "디즈니랜드 에レクトリ컬 퍼레이드가 2027년 새롭게 돌아온다! 💖"
-      },
-      "content": {
-        "thumbnail_title": "✨도쿄 디즈니랜드 퍼레이드 리뉴얼✨",
-        "cards": [
-          {
-            "title": "퍼레이드 리뉴얼",
-            "content": "도쿄 디즈니랜드의 '도쿄 디즈니랜드 에レクトリ컬 퍼레이드・드림라이츠'가 2027년 2월 15일부터 새롭게 단장하여 공연됩니다. 2001년 시작 이후 5번째 리뉴얼이에요!",
-            "alt_text": "도쿄 디즈니랜드 에レクトリ컬 퍼레이드 드림라이츠 공연 이미지"
-          },
-          {
-            "title": "새로운 친구들",
-            "content": "이번 리뉴얼에는 영화 '리멤버 미'와 '인사이드 아웃'의 캐릭터들이 새롭게 합류합니다. 반가운 얼굴인 옛날 텐트 모양 조명 친구들도 다시 만날 수 있어요!",
-            "alt_text": "영화 인사이드 아웃 캐릭터 이미지"
-          },
-          {
-            "title": "공연 시간",
-            "content": "퍼레이드는 약 45분 동안 진행되며, 도쿄 디즈니랜드 파크 전체를 무대로 펼쳐집니다.",
-            "alt_text": "디즈니랜드 파크 지도 이미지"
-          },
-          {
-            "title": "기대 포인트",
-            "content": "익숙한 멜로디와 화려한 조명, 그리고 새로운 캐릭터들의 만남으로 더욱 풍성해질 퍼레이드를 기대해보세요! 잊지 못할 추억을 만들 수 있을 거예요.",
-            "alt_text": "화려한 디즈니랜드 퍼레이드 야경 이미지"
-          },
-          {
-            "title": "여행 꿀팁",
-            "content": "2027년 2월 15일 이후 일본 여행 계획이 있다면, 새롭게 리뉴얼된 퍼레이드를 관람하는 것을 추천해요! 미리 티켓 예매는 필수겠죠?",
-            "alt_text": "도쿄 디즈니랜드 티켓 이미지"
-          }
-        ],
-        "caption": "💖도쿄 디즈니랜드 에レクトリ컬 퍼레이드, 2027년 2월 15일 새롭게 만나요!💖\n\n✨'리멤버 미', '인사이드 아웃' 캐릭터와 옛날 텐트 조명 친구들이 합류✨\n⏰약 45분간 파크 전역에서 펼쳐지는 환상적인 시간!\n\n2027년 일본 여행 계획 중이라면, 놓치지 마세요! 🤩\n#도쿄디즈니랜드 #에レクトリ컬퍼레이드 #디즈니랜드 #일본여행",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#도쿄디즈니랜드",
-          "#디즈니랜드",
-          "#에レクトリ컬퍼레이드",
-          "#디즈니퍼레이드",
-          "#도쿄여행",
-          "#일본자유여행",
-          "#여행정보",
-          "#해외여행",
-          "#도쿄",
-          "#여행꿀팁",
-          "#디즈니",
-          "#2027년여행",
-          "#퍼레이드"
-        ],
-        "alt_texts": [
-          "도쿄 디즈니랜드 에レクトリ컬 퍼레이드 드림라이츠 공연 이미지",
-          "영화 인사이드 아웃 캐릭터 이미지",
-          "디즈니랜드 파크 지도 이미지",
-          "화려한 디즈니랜드 퍼레이드 야경 이미지",
-          "도쿄 디즈니랜드 티켓 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 디즈니 콘텐츠에 관심 있는 한국인 여행객 / 최적 게시 시간: 저녁 8-10시 / 기대 반응: 높은 관심과 기대감 표출, 2027년 여행 계획에 대한 언급 / 이 콘텐츠의 강점: 시기적으로 앞서가는 정보 제공, 새로운 콘텐츠에 대한 기대감 고조",
-      "image": {
-        "keyword": "Tokyo Disneyland Electrical Parade, New Characters, Remember Me, Inside Out, Disneyland Park",
-        "unsplash_url": "https://unsplash.com/s/photos/Tokyo-Disneyland-Electrical-Parade,-New-Characters,-Remember-Me,-Inside-Out,-Disneyland-Park",
-        "pexels_url": "https://www.pexels.com/search/Tokyo%20Disneyland%20Electrical%20Parade,%20New%20Characters,%20Remember%20Me,%20Inside%20Out,%20Disneyland%20Park/"
-      }
-    },
-    {
-      "id": "plan_bcf8c823",
-      "created_at": "2026-12-10T11:17:07.312341",
-      "category": "tips",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "ゼンリン×スヌーピー、47都道府県ピンバッジ/Tシャツ/トートバッグ発売。日本地図がテーマの「Map Design GALLERY×PEANUTS」第2弾",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2163713.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 여행 중 독특한 기념품을 찾는 여행객에게 매력적인 스누피 콜라보 굿즈 출시 소식!"
-      },
-      "content": {
-        "thumbnail_title": "💖스누피X일본지도 굿즈 나왔다!",
-        "cards": [
-          {
-            "title": "콜라보 2탄",
-            "content": "지도 디자인 문구/잡화 브랜드 'Map Design GALLERY'와 'PEANUTS'의 콜라보레이션 2탄이 출시됩니다. 일본 전국 47개 도도부현을 테마로 한 핀뱃지, 티셔츠, 토트백 등 다양한 굿즈를 만나보세요.",
-            "alt_text": "스누피와 일본 지도가 디자인된 굿즈 이미지"
-          },
-          {
-            "title": "판매 시작일",
-            "content": "공식 온라인 스토어에서는 12월 17일부터, 각 취급점에서는 12월 20일부터 구매 가능합니다. 일본 여행 계획 중이라면 날짜를 체크해두세요!",
-            "alt_text": "달력 이미지에 12월 17일, 20일 표시"
-          },
-          {
-            "title": "지역별 핀뱃지",
-            "content": "특히 47개 도도부현의 특징을 담은 핀뱃지는 일본 각 지역을 여행하며 기념품으로 모으기 좋습니다. 나만의 일본 여행 루트를 핀뱃지로 만들어보세요.",
-            "alt_text": "일본 지도 위에 다양한 핀뱃지가 놓여있는 이미지"
-          },
-          {
-            "title": "다양한 굿즈",
-            "content": "핀뱃지 외에도 스누피와 일본 지도가 디자인된 티셔츠, 토트백 등 실용적인 아이템들도 함께 출시됩니다. 여행 패션이나 기념품으로 활용하기 좋아요.",
-            "alt_text": "스누피와 일본 지도가 그려진 티셔츠와 토트백 이미지"
-          },
-          {
-            "title": "구매 팁",
-            "content": "여행 일정에 맞춰 온라인 스토어 또는 방문 예정 지역의 취급점을 미리 확인하는 것이 좋습니다. 특히 인기 상품은 조기 품절될 수 있으니 서두르세요!",
-            "alt_text": "쇼핑백 이미지와 함께 '품절주의' 텍스트"
-          }
-        ],
-        "caption": "✈️ 스누피 팬이라면 주목! 💖\n일본 지도와 스누피가 만난 특별한 콜라보 굿즈 2탄이 드디어 출시됩니다! 🇯🇵\n\n📍 12월 17일 온라인 스토어 선출시, 12월 20일부터 매장 판매 시작!\n📍 47개 도도부현 테마 핀뱃지, 티셔츠, 토트백 등 득템 찬스!\n📍 나만의 일본 여행 기념품으로 딱!  souvenir shop에서 득템하세요!\n\n#일본여행 #스누피 #스누피굿즈 #일본한정 #기념품 #여행선물 #플라잉재팬",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#스누피",
-          "#스누피굿즈",
-          "#일본한정",
-          "#일본기념품",
-          "#여행선물",
-          "#도쿄여행",
-          "#오사카여행",
-          "#후쿠오카여행",
-          "#삿포로여행",
-          "#여행스타그램",
-          "#일본쇼핑",
-          "#득템",
-          "#PEANUTS"
-        ],
-        "alt_texts": [
-          "스누피와 일본 지도가 디자인된 굿즈 이미지",
-          "달력 이미지에 12월 17일, 20일 표시",
-          "일본 지도 위에 다양한 핀뱃지가 놓여있는 이미지",
-          "스누피와 일본 지도가 그려진 티셔츠와 토트백 이미지",
-          "쇼핑백 이미지와 함께 '품절주의' 텍스트"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중인 20-30대 여성 / 최적 게시 시간: 평일 저녁 7-9시, 주말 오후 1-3시 / 기대 반응: 높은 관심과 구매 문의, 스토리에 공유 빈도 증가 / 이 콘텐츠의 강점: 귀여운 캐릭터와 일본 여행 테마의 결합으로 높은 시각적 매력과 소장 욕구 자극",
-      "image": {
-        "keyword": "snoopy japan map merchandise",
-        "unsplash_url": "https://unsplash.com/s/photos/snoopy-japan-map-merchandise",
-        "pexels_url": "https://www.pexels.com/search/snoopy%20japan%20map%20merchandise/"
       }
     }
   ]
