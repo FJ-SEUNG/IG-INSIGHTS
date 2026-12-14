@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-14T10:44:26.574388",
+  "last_updated": "2026-12-14T13:51:18.374680",
   "plans": [
+    {
+      "id": "plan_3df587fe",
+      "created_at": "2026-12-14T13:51:16.374521",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "JAL、航空券＋宿のパックでクリスマスセール。10％オフ＋併用できるJMB会員向けクーポン",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2164505.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "연말 일본 여행 경비를 절약할 수 있는 JAL 크리스마스 특가!"
+      },
+      "content": {
+        "thumbnail_title": "✈️JAL 10% OFF 🎄",
+        "cards": [
+          {
+            "title": "JAL 크리스마스 세일",
+            "content": "JAL이 항공권+숙소 묶음 상품에 대해 10% 할인하는 크리스마스 세일을 진행해요. 12월 14일 오전 10시부터 12월 25일 밤 11시 57분까지 진행됩니다.",
+            "alt_text": "JAL 항공권과 숙소 묶음 상품 할인 정보"
+          },
+          {
+            "title": "JMB 회원 추가 할인",
+            "content": "JAL 마일리지 프로그램(JMB) 회원이라면 추가로 사용할 수 있는 할인 쿠폰도 제공됩니다. 연말 일본 여행 계획 중이라면 놓치지 마세요!",
+            "alt_text": "JMB 회원 전용 추가 할인 쿠폰 안내"
+          },
+          {
+            "title": "대상 상품 확인",
+            "content": "이번 프로모션은 일본 국내선 항공권과 숙소를 함께 예약하는 다이나믹 패키지 상품에 적용됩니다. 원하는 지역의 상품을 미리 확인해보세요.",
+            "alt_text": "프로모션 적용 대상 상품 안내"
+          },
+          {
+            "title": "할인 기간",
+            "content": "세일 기간은 12월 14일(목) 10:00 ~ 12월 25일(월) 23:57까지입니다. 짧은 기간 동안 진행되니 서둘러야 해요!",
+            "alt_text": "크리스마스 세일 기간 상세 안내"
+          },
+          {
+            "title": "꿀팁",
+            "content": "프로모션 기간을 활용하여 도쿄, 오사카, 후쿠오카 등 인기 여행지의 항공권과 숙소를 합리적인 가격으로 예약해보세요. JAL 홈페이지에서 상세 정보를 확인할 수 있습니다.",
+            "alt_text": "연말 일본 여행 계획 팁"
+          }
+        ],
+        "caption": "🎄JAL 크리스마스 특가로 연말 일본 여행 경비 아끼자!✈️\n\n12월 14일부터 25일까지, JAL 국내선 항공권+숙소 묶음 상품을 10% 할인된 가격으로 만나보세요! 🎁\n\nJMB 회원이라면 추가 할인 쿠폰까지! 🤩\n\n지금 바로 JAL 홈페이지에서 득템 찬스를 잡으세요! 🇯🇵\n\n#일본여행 #JAL #크리스마스세일 #항공권할인 #일본숙소 #연말여행 #해외여행 #여행팁 #플라잉재팬 #일본항공권 #JMB #할인정보 #여행스타그램 #일본 #여행",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#JAL",
+          "#크리스마스세일",
+          "#항공권할인",
+          "#일본숙소",
+          "#연말여행",
+          "#해외여행",
+          "#여행팁",
+          "#일본항공권",
+          "#JMB",
+          "#할인정보",
+          "#여행스타그램",
+          "#일본",
+          "#여행"
+        ],
+        "alt_texts": [
+          "JAL 항공권과 숙소 묶음 상품 할인 정보",
+          "JMB 회원 전용 추가 할인 쿠폰 안내",
+          "프로모션 적용 대상 상품 안내",
+          "크리스마스 세일 기간 상세 안내",
+          "연말 일본 여행 계획 팁"
+        ]
+      },
+      "marketer_analysis": "타겟: 연말 일본 여행을 계획 중인 20-30대 한국인 여행자 / 최적 게시 시간: 평일 오후 6시~8시 / 기대 반응: 할인 정보에 대한 높은 관심과 예약 문의 증가 / 이 콘텐츠의 강점: 시기적절한 할인 정보와 구체적인 할인율, 기간 명시",
+      "image": {
+        "keyword": "Japan Christmas sale airplane hotel discount",
+        "unsplash_url": "https://unsplash.com/s/photos/Japan-Christmas-sale-airplane-hotel-discount",
+        "pexels_url": "https://www.pexels.com/search/Japan%20Christmas%20sale%20airplane%20hotel%20discount/"
+      }
+    },
+    {
+      "id": "plan_e8dea148",
+      "created_at": "2026-12-14T13:51:10.980494",
+      "category": "event",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "ANA、国内線ボーイング 777-300型機が全機退役へ。1月13日にラストフライト＆出発ゲートでイベント",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2164541.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "ANA 국내선 보잉 777-300, 2027년 1월 13일 마지막 비행!"
+      },
+      "content": {
+        "thumbnail_title": "✈️ANA 777-300 ✈️ 2027년 은퇴!",
+        "cards": [
+          {
+            "title": "ANA 777-300",
+            "content": "ANA 국내선에서 운항하던 보잉 777-300 기종이 2027년 1월 13일부로 전면 퇴역합니다.",
+            "alt_text": "ANA 항공기 보잉 777-300의 모습"
+          },
+          {
+            "title": "마지막 비행",
+            "content": "2027년 1월 13일, 마지막 비행을 기념하는 특별 이벤트도 출발 게이트에서 진행될 예정입니다.",
+            "alt_text": "공항 출발 게이트에서 진행되는 이벤트 모습"
+          },
+          {
+            "title": "탑승 기회",
+            "content": "이 기종에 탑승할 수 있는 마지막 기회이니, 여행 계획에 참고하시기 바랍니다.",
+            "alt_text": "비행기 탑승하는 승객들의 모습"
+          },
+          {
+            "title": "향후 계획",
+            "content": "ANA는 향후 기재 운영 계획을 조정하며 서비스 개선에 힘쓸 것으로 보입니다.",
+            "alt_text": "ANA 항공사의 로고와 서비스 이미지"
+          },
+          {
+            "title": "팁 & 주의",
+            "content": "혹시 777-300 기종 탑승을 원하시면, 2027년 1월 13일 이전에 예약하셔야 합니다. 노선 변동 가능성도 있으니 미리 확인하세요!",
+            "alt_text": "여행 계획을 세우는 사람의 모습"
+          }
+        ],
+        "caption": "✈️ ANA 국내선 보잉 777-300, 2027년 1월 13일 마지막 비행! ✈️\n\nANA에서 오랫동안 활약했던 보잉 777-300 기종이 2027년 1월 13일부로 국내선에서 완전히 퇴역합니다.😢\n\n마지막 비행을 기념하는 특별 이벤트도 예정되어 있다고 하니, 이 기종에 탑승하고 싶으시다면 서둘러 여행 계획을 세워보세요! 🗓️\n\n#ANA #보잉777 #일본항공 #항공정보 #여행꿀팁",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#ANA",
+          "#보잉777",
+          "#일본항공",
+          "#항공정보",
+          "#여행꿀팁",
+          "#ANA항공",
+          "#일본국내선",
+          "#항공기",
+          "#퇴역",
+          "#마지막비행",
+          "#여행스타그램",
+          "#일본",
+          "#필수정보"
+        ],
+        "alt_texts": [
+          "ANA 항공기 보잉 777-300의 모습",
+          "공항 출발 게이트에서 진행되는 이벤트 모습",
+          "비행기 탑승하는 승객들의 모습",
+          "ANA 항공사의 로고와 서비스 이미지",
+          "여행 계획을 세우는 사람의 모습"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행 예정인 한국인 / 최적 게시 시간: 오후 6시 ~ 9시 / 기대 반응: 정보 공유 및 관심 / 이 콘텐츠의 강점: 구체적인 날짜와 기종 정보 제공, 마지막 탑승 기회라는 점 강조",
+      "image": {
+        "keyword": "ANA Boeing 777-300, airport event, last flight, Japan travel, airplane",
+        "unsplash_url": "https://unsplash.com/s/photos/ANA-Boeing-777-300,-airport-event,-last-flight,-Japan-travel,-airplane",
+        "pexels_url": "https://www.pexels.com/search/ANA%20Boeing%20777-300,%20airport%20event,%20last%20flight,%20Japan%20travel,%20airplane/"
+      }
+    },
     {
       "id": "plan_ef26279a",
       "created_at": "2026-12-14T10:44:24.574223",
@@ -923,160 +1077,6 @@
         "keyword": "Disney x Esther Kim Minnie Daisy pouch scrunchie Japan store launch",
         "unsplash_url": "https://unsplash.com/s/photos/Disney-x-Esther-Kim-Minnie-Daisy-pouch-scrunchie-Japan-store-launch",
         "pexels_url": "https://www.pexels.com/search/Disney%20x%20Esther%20Kim%20Minnie%20Daisy%20pouch%20scrunchie%20Japan%20store%20launch/"
-      }
-    },
-    {
-      "id": "plan_216ceed1",
-      "created_at": "2026-12-11T12:01:35.760305",
-      "category": "tips",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "資さんうどん、JR名古屋駅1番線ホームに限定出店。名物「肉ごぼ天うどん」をシール付き販売、土日は各1000食まで",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2164229.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "JR 나고야역에서 즐기는 규슈 명물 우동! 한정 기간 놓치지 마세요!"
-      },
-      "content": {
-        "thumbnail_title": "JR나고야역 🍜 한정 우동!",
-        "cards": [
-          {
-            "title": "기간 한정 팝업",
-            "content": "규슈의 소울푸드 '스케상 우동'이 JR 나고야역 1번 선 홈에 12월 20일까지 팝업 스토어를 운영합니다.",
-            "alt_text": "JR 나고야역 1번 선 홈에 위치한 스케상 우동 팝업 스토어 간판"
-          },
-          {
-            "title": "명물 '니쿠 고보텐'",
-            "content": "스케상 우동의 대표 메뉴인 '니쿠 고보텐 우동'을 특별 판매하며, 구매 시 스티커도 증정합니다.",
-            "alt_text": "푸짐한 토핑이 올라간 스케상 우동의 니쿠 고보텐 우동"
-          },
-          {
-            "title": "주말 한정 1000그릇",
-            "content": "주말에는 하루에 최대 1000그릇까지 한정 판매되니 서둘러 방문하시는 것이 좋습니다.",
-            "alt_text": "주말 한정 판매 안내 문구가 적힌 팻말"
-          },
-          {
-            "title": "나고야역에서 즐겨요",
-            "content": "기차를 기다리면서, 또는 나고야역을 이용하는 동안 간편하게 규슈의 맛을 즐길 수 있는 기회입니다.",
-            "alt_text": "기차 플랫폼에 마련된 스케상 우동 팝업 스토어 내부 모습"
-          },
-          {
-            "title": "방문 꿀팁",
-            "content": "주말에는 조기 품절될 수 있으니, 방문 계획이 있다면 평일 오전에 방문하거나 조금 일찍 도착하는 것을 추천합니다.",
-            "alt_text": "스케상 우동 팝업 스토어 앞에서 메뉴를 고르는 사람들"
-          }
-        ],
-        "caption": "🍜JR 나고야역에서 만나는 규슈의 맛!🍜\n\n12월 20일까지 JR 나고야역 1번 선 홈에서 '스케상 우동' 팝업 스토어가 열립니다.\n\n규슈의 소울푸드로 유명한 '니쿠 고보텐 우동'을 맛볼 수 있으며, 구매 시 스티커도 증정한다고 해요!\n\n특히 주말에는 하루 1000그릇 한정 판매이니, 나고야 여행 중이라면 꼭 방문해보세요! 🚄\n\n#일본여행 #나고야여행 #스케상우동 #팝업스토어 #규슈소울푸드 #나고야맛집 #일본우동 #한정메뉴 #JR나고야역 #여행정보 #먹방여행 #일본가볼만한곳 #플라잉재팬 #여행꿀팁 #일본음식",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#나고야여행",
-          "#스케상우동",
-          "#팝업스토어",
-          "#규슈소울푸드",
-          "#나고야맛집",
-          "#일본우동",
-          "#한정메뉴",
-          "#JR나고야역",
-          "#여행정보",
-          "#먹방여행",
-          "#일본가볼만한곳",
-          "#여행꿀팁",
-          "#일본음식"
-        ],
-        "alt_texts": [
-          "JR 나고야역 1번 선 홈에 위치한 스케상 우동 팝업 스토어 간판",
-          "푸짐한 토핑이 올라간 스케상 우동의 니쿠 고보텐 우동",
-          "주말 한정 판매 안내 문구가 적힌 팻말",
-          "기차 플랫폼에 마련된 스케상 우동 팝업 스토어 내부 모습",
-          "스케상 우동 팝업 스토어 앞에서 메뉴를 고르는 사람들"
-        ]
-      },
-      "marketer_analysis": "타겟: 나고야를 방문하는 한국인 여행객 / 최적 게시 시간: 오후 6시 ~ 8시 / 기대 반응: 맛집 정보에 대한 높은 관심, 방문 인증샷 기대 / 이 콘텐츠의 강점: JR 나고야역이라는 접근성 좋은 위치, 한정 기간이라는 희소성, 규슈 명물이라는 특별함",
-      "image": {
-        "keyword": "Suke-san Udon, JR Nagoya Station, pop-up store, nikugobo ten udon, limited time offer",
-        "unsplash_url": "https://unsplash.com/s/photos/Suke-san-Udon,-JR-Nagoya-Station,-pop-up-store,-nikugobo-ten-udon,-limited-time-offer",
-        "pexels_url": "https://www.pexels.com/search/Suke-san%20Udon,%20JR%20Nagoya%20Station,%20pop-up%20store,%20nikugobo%20ten%20udon,%20limited%20time%20offer/"
-      }
-    },
-    {
-      "id": "plan_37d0ec11",
-      "created_at": "2026-12-11T12:01:30.163867",
-      "category": "tips",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "コード決済「teppay（テッペイ）」20％ポイント還元が早期終了。12月13日まで",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2164237.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 여행 중 놓치면 아쉬운 20% 포인트 환급 찬스가 조기 종료된다는 소식!"
-      },
-      "content": {
-        "thumbnail_title": "🚨teppay 20% 포인트 환급 조기 종료!",
-        "cards": [
-          {
-            "title": "환급 종료 임박!",
-            "content": "JR동일본에서 진행 중이던 '모두 함께 teppay! 20% 포인트 환급' 캠페인이 12월 13일에 조기 종료됩니다.",
-            "alt_text": "teppay 포인트 환급 캠페인 종료 안내 배너"
-          },
-          {
-            "title": "놓치면 손해!",
-            "content": "아직 teppay 포인트 환급 혜택을 받지 못하셨다면, 12월 13일까지 서둘러 이용하세요. 20%의 포인트 환급 혜택을 놓칠 수 있습니다.",
-            "alt_text": "20% 포인트 환급 혜택 아이콘"
-          },
-          {
-            "title": "teppay란?",
-            "content": "teppay는 JR동일본에서 제공하는 결제 서비스로, 다양한 곳에서 편리하게 사용할 수 있습니다. 이번 캠페인으로 더욱 많은 혜택을 누릴 수 있었습니다.",
-            "alt_text": "teppay 로고"
-          },
-          {
-            "title": "일본 여행 필수!",
-            "content": "일본 여행 중 teppay를 이용할 계획이셨다면, 이번 기회를 놓치지 마세요. 20% 포인트 환급은 큰 혜택입니다.",
-            "alt_text": "일본 여행 중 teppay 결제하는 모습"
-          },
-          {
-            "title": "마지막 기회!",
-            "content": "조기 종료 예정이니, teppay를 이용할 계획이 있다면 12월 13일 이전에 결제를 완료하셔야 20% 포인트 환급 혜택을 받을 수 있습니다. 서둘러 이용하세요!",
-            "alt_text": "달력에 12월 13일 표시"
-          }
-        ],
-        "caption": "🚨일본 여행자 주목! JR동일본 teppay 20% 포인트 환급 캠페인이 12월 13일로 조기 종료됩니다. 😭\n\n아직 혜택을 못 받으셨다면, 12월 13일까지 서둘러 teppay 이용하시고 20% 포인트 환급 찬스를 꼭 잡으세요!\n\n놓치면 정말 아쉬울 마지막 기회입니다! ✈️\n\n#일본여행 #teppay #포인트환급 #JR동일본 #일본여행정보 #여행꿀팁 #놓치면안돼",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#teppay",
-          "#JR동일본",
-          "#일본여행정보",
-          "#여행꿀팁",
-          "#포인트환급",
-          "#일본쇼핑",
-          "#일본생활",
-          "#여행필수템",
-          "#일본결제",
-          "#해외여행",
-          "#여행스타그램",
-          "#일본",
-          "#도쿄여행"
-        ],
-        "alt_texts": [
-          "teppay 포인트 환급 캠페인 종료 안내 배너",
-          "20% 포인트 환급 혜택 아이콘",
-          "teppay 로고",
-          "일본 여행 중 teppay 결제하는 모습",
-          "달력에 12월 13일 표시"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중이거나 현재 일본에 체류 중인 한국인 여행자 / 최적 게시 시간: 평일 오후 6시 ~ 8시 (퇴근 후 정보 탐색 시간) / 기대 반응: 정보의 시의성과 혜택의 매력으로 인해 높은 주목도와 공유율 예상 / 이 콘텐츠의 강점: 시의성 높은 정보, 놓치면 아쉬운 혜택 강조, 명확한 마감일 제시",
-      "image": {
-        "keyword": "teppay, japan travel, point還元, 20% discount, JR East, travel tip, limited time offer",
-        "unsplash_url": "https://unsplash.com/s/photos/teppay,-japan-travel,-point還元,-20%-discount,-JR-East,-travel-tip,-limited-time-offer",
-        "pexels_url": "https://www.pexels.com/search/teppay,%20japan%20travel,%20point還元,%2020%%20discount,%20JR%20East,%20travel%20tip,%20limited%20time%20offer/"
       }
     }
   ]
