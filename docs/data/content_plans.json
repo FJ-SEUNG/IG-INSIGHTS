@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-13T13:12:45.607482",
+  "last_updated": "2026-12-14T10:44:26.574388",
   "plans": [
+    {
+      "id": "plan_ef26279a",
+      "created_at": "2026-12-14T10:44:24.574223",
+      "category": "tips",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "みせるモバイル定期券、3月13日開始。ICOCAアプリで発行、エリア内はタッチ・エリア外は“見せて”通過",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2164528.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 철도 이용 시 편의성이 더욱 높아질 새로운 모바일 정기권 출시 소식!"
+      },
+      "content": {
+        "thumbnail_title": "JR 모바일 정기권 3/13 출시! 📱",
+        "cards": [
+          {
+            "title": "모바일 정기권",
+            "content": "2027년 3월 13일부터 JR 서일본, JR 도카이, JR 시코쿠 3개사에서 '보여주는 모바일 정기권'이 시작됩니다. ICOCA 앱으로 발행 가능하며, 이용 구간에 따라 스마트폰을 제시하거나 터치하는 방식으로 통과할 수 있습니다.",
+            "alt_text": "일본 JR 열차 내부 모습"
+          },
+          {
+            "title": "이용 방법",
+            "content": "기존 실물 정기권 대신 스마트폰 앱을 통해 편리하게 이용할 수 있습니다. 특히, 구간 내에서는 터치, 구간 외에서는 앱 화면을 보여주는 방식으로 통과가 가능해 더욱 간편해집니다.",
+            "alt_text": "스마트폰으로 ICOCA 앱을 사용하는 모습"
+          },
+          {
+            "title": "발행 및 시작일",
+            "content": "ICOCA 앱에서 발행되며, 2027년 3월 13일부터 이용 가능합니다. 일본 철도 이용객들에게 큰 변화를 가져올 것으로 기대됩니다.",
+            "alt_text": "ICOCA 앱 로고"
+          },
+          {
+            "title": "미래 철도 이용",
+            "content": "스마트폰 기반의 모바일 정기권 도입은 일본 철도 이용의 편리성을 한 단계 높일 것입니다. 앞으로 더욱 다양한 서비스가 기대됩니다.",
+            "alt_text": "일본 기차역 플랫폼"
+          },
+          {
+            "title": "이용 팁",
+            "content": "출시 초기에는 혼란이 있을 수 있으니, 미리 앱 사용법과 구간별 통과 방법을 숙지해두는 것이 좋습니다. 여행 전 JR 공식 홈페이지에서 최신 정보를 확인하세요!",
+            "alt_text": "열차 안에서 스마트폰을 보는 여행객"
+          }
+        ],
+        "caption": "일본 여행 필수템! 🚄 JR 모바일 정기권이 2027년 3월 13일부터 시작됩니다! ICOCA 앱으로 편리하게 발급받고, 스마트폰만 제시하면 OK! 🤩 일본 열차 이용이 더욱 스마트해질 거예요. #일본여행 #JR #모바일정기권 #ICOCA",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#일본기차",
+          "#JR서일본",
+          "#JR도카이",
+          "#JR시코쿠",
+          "#ICOCA",
+          "#모바일정기권",
+          "#일본철도",
+          "#여행꿀팁",
+          "#일본교통",
+          "#해외여행",
+          "#여행정보",
+          "#2027년",
+          "#스마트여행"
+        ],
+        "alt_texts": [
+          "일본 JR 열차 내부 모습",
+          "스마트폰으로 ICOCA 앱을 사용하는 모습",
+          "ICOCA 앱 로고",
+          "일본 기차역 플랫폼",
+          "열차 안에서 스마트폰을 보는 여행객"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 철도 이용 예정인 한국인 여행자 / 최적 게시 시간: 오후 7시 ~ 9시 (퇴근 후 정보 탐색 시간) / 기대 반응: 정보 공유 및 문의 증가 / 이 콘텐츠의 강점: 일본 철도 이용의 편의성을 높이는 구체적인 정보 제공",
+      "image": {
+        "keyword": "Japan train, mobile ticket, ICOCA app, JR West, JR Central, JR Shikoku",
+        "unsplash_url": "https://unsplash.com/s/photos/Japan-train,-mobile-ticket,-ICOCA-app,-JR-West,-JR-Central,-JR-Shikoku",
+        "pexels_url": "https://www.pexels.com/search/Japan%20train,%20mobile%20ticket,%20ICOCA%20app,%20JR%20West,%20JR%20Central,%20JR%20Shikoku/"
+      }
+    },
+    {
+      "id": "plan_162f697c",
+      "created_at": "2026-12-14T10:44:19.233440",
+      "category": "tips",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "ANAの燃油サーチャージ、1～2月発券分を値上げでハワイ片道4万円台に。3月発券分は単月で算定",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2164673.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 여행 경비 절약 꿀팁!"
+      },
+      "content": {
+        "thumbnail_title": "✈️ANA 유류할증료 인상!",
+        "cards": [
+          {
+            "title": "유류할증료 인상",
+            "content": "ANA 항공, 2027년 1월 1일부터 2월 28일까지 발권되는 항공권에 대해 유류할증료를 인상합니다. 하와이 왕복 기준 최대 4만원 이상 오를 예정입니다.",
+            "alt_text": "ANA 항공 로고와 함께 유류할증료 인상 관련 그래픽"
+          },
+          {
+            "title": "인상 시기",
+            "content": "이번 유류할증료 인상은 2027년 1월 1일부터 2월 28일까지 발권하는 항공권에 적용됩니다. 3월 발권분부터는 월별로 산정됩니다.",
+            "alt_text": "달력 이미지와 함께 1월, 2월, 3월 날짜 표시"
+          },
+          {
+            "title": "영향 받는 노선",
+            "content": "일본 출발/도착 노선 포함, ANA가 운항하는 모든 노선에 영향을 미칠 수 있습니다. 특히 장거리 노선에서 인상폭이 클 수 있습니다.",
+            "alt_text": "세계 지도 위에 일본과 주변 국가 표시"
+          },
+          {
+            "title": "사전 발권 유리",
+            "content": "인상 전에 미리 발권하면 항공권 비용을 절약할 수 있습니다. 일본 여행 계획이 있다면 서둘러 예약하는 것이 좋습니다.",
+            "alt_text": "비행기 티켓 이미지와 함께 'SAVE MONEY' 문구"
+          },
+          {
+            "title": "확인 필수!",
+            "content": "정확한 유류할증료 금액은 ANA 공식 홈페이지나 예약 시점에서 반드시 확인하세요. 여행 시점에 따라 변동될 수 있습니다.",
+            "alt_text": "돋보기 아이콘과 함께 'CHECK NOW' 버튼"
+          }
+        ],
+        "caption": "✈️ ANA 항공 유류할증료 인상 예정! ✈️\n\n일본 여행 계획 중이신가요? ANA 항공의 유류할증료가 2027년 1월 1일부터 인상됩니다. 😭\n\n✅ 인상 기간: 2027년 1월 1일 ~ 2월 28일 발권분\n✅ 영향: 일본 포함 전 노선, 장거리 노선 인상폭 클 수 있음\n\n미리 발권하면 비용 절약 가능! 지금 바로 ANA 홈페이지에서 확인하고 알뜰하게 일본 여행 준비하세요! 😉\n\n#일본여행 #ANA항공 #유류할증료 #항공권 #여행정보 #일본 #여행준비 #항공권예약 #꿀팁 #가성비여행 #여행스타그램 #플라잉재팬 #해외여행 #여행꿀팁 #여행계획",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#ANA항공",
+          "#유류할증료",
+          "#항공권",
+          "#일본",
+          "#여행준비",
+          "#항공권예약",
+          "#여행꿀팁",
+          "#가성비여행",
+          "#여행스타그램",
+          "#해외여행",
+          "#여행계획",
+          "#항공정보",
+          "#일본항공"
+        ],
+        "alt_texts": [
+          "ANA 항공 로고와 함께 유류할증료 인상 관련 그래픽",
+          "달력 이미지와 함께 1월, 2월, 3월 날짜 표시",
+          "세계 지도 위에 일본과 주변 국가 표시",
+          "비행기 티켓 이미지와 함께 'SAVE MONEY' 문구",
+          "돋보기 아이콘과 함께 'CHECK NOW' 버튼"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행을 계획 중인 한국인 여행자 / 최적 게시 시간: 평일 저녁 7-9시, 주말 오후 2-4시 / 기대 반응: 항공권 비용 절약에 대한 관심, 사전 예약 촉구 / 이 콘텐츠의 강점: 일본 여행 시 직접적으로 체감할 수 있는 비용 관련 정보, 구체적인 수치 및 날짜 제시",
+      "image": {
+        "keyword": "ANA airline fuel surcharge increase Japan travel",
+        "unsplash_url": "https://unsplash.com/s/photos/ANA-airline-fuel-surcharge-increase-Japan-travel",
+        "pexels_url": "https://www.pexels.com/search/ANA%20airline%20fuel%20surcharge%20increase%20Japan%20travel/"
+      }
+    },
     {
       "id": "plan_ec84a399",
       "created_at": "2026-12-13T13:12:43.607286",
@@ -923,160 +1077,6 @@
         "keyword": "teppay, japan travel, point還元, 20% discount, JR East, travel tip, limited time offer",
         "unsplash_url": "https://unsplash.com/s/photos/teppay,-japan-travel,-point還元,-20%-discount,-JR-East,-travel-tip,-limited-time-offer",
         "pexels_url": "https://www.pexels.com/search/teppay,%20japan%20travel,%20point還元,%2020%%20discount,%20JR%20East,%20travel%20tip,%20limited%20time%20offer/"
-      }
-    },
-    {
-      "id": "plan_7213a754",
-      "created_at": "2026-12-10T14:15:54.493497",
-      "category": "transport",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "東京モノレール、12月30日から年末年始ダイヤ。「初日の出フライト」に間に合う3時～4時台の早朝列車を臨時運行",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2163365.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "연말연시 도쿄 여행, 첫차 타고 해돋이 보러 가자!"
-      },
-      "content": {
-        "thumbnail_title": "🌅 도쿄 첫차 타고 해돋이!✈️",
-        "cards": [
-          {
-            "title": "연말연시 특별 운행",
-            "content": "도쿄 모노레일이 12월 30일부터 연말연시 특별 운행을 실시합니다. 특히 하네다공항 접근성을 높이기 위해 임시 열차를 운행할 예정입니다.",
-            "alt_text": "도쿄 모노레일 열차가 역에 서 있는 모습"
-          },
-          {
-            "title": "새벽 3-4시 열차",
-            "content": "새해 첫날 해돋이를 보기 위해 공항으로 이동하는 여행객들을 위해 새벽 3시에서 4시 사이에도 임시 열차가 운행됩니다. 늦은 시간까지 운행하는 열차 정보를 확인하세요.",
-            "alt_text": "새벽 시간대에 운행되는 도쿄 모노레일 열차 내부 모습"
-          },
-          {
-            "title": "하네다공항 접근성 UP",
-            "content": "연말연시 기간 동안 하네다공항을 이용하는 여행객들의 편의를 위해 도쿄 모노레일이 특별 운행 시간을 편성했습니다. 이동 시간을 절약하세요.",
-            "alt_text": "하네다공항에서 출발하는 도쿄 모노레일"
-          },
-          {
-            "title": "새해 첫날 해돋이",
-            "content": "새해 첫날, 특별 운행하는 도쿄 모노레일을 이용해 해돋이를 보러 가는 특별한 경험을 계획해보세요. 잊지 못할 새해를 맞이할 수 있을 거예요.",
-            "alt_text": "해돋이와 함께 보이는 도쿄 스카이라인"
-          },
-          {
-            "title": "운행 시간 확인 필수!",
-            "content": "임시 운행 시간은 변동될 수 있으니, 출발 전 반드시 도쿄 모노레일 공식 정보를 다시 한번 확인하시기 바랍니다. 계획에 차질 없도록 미리 준비하세요.",
-            "alt_text": "도쿄 모노레일 시간표를 확인하는 여행객"
-          }
-        ],
-        "caption": "✨새해 첫날, 도쿄에서 멋진 해돋이를 맞이하고 싶다면?✨\n\n도쿄 모노레일이 연말연시 기간, 특히 12월 30일부터 새벽 3-4시까지 임시 열차를 운행합니다!✈️\n\n하네다공항 접근성을 높여 새해 첫날 해돋이 명소로 이동하는 여행객들의 편의를 더했습니다.\n\n잊지 못할 새해를 맞이할 특별한 기회, 놓치지 마세요! 🌅\n\n✅ 출발 전 반드시 최종 운행 시간 확인 필수!\n\n#일본여행 #도쿄여행 #도쿄모노레일 #연말연시 #해돋이 #새해여행 #일본교통 #하네다공항 #도쿄 #플라잉재팬 #여행정보 #일본가볼만한곳 #연말여행 #해돋이명소 #일본스타그램",
-        "hashtags": [
-          "#일본여행",
-          "#도쿄여행",
-          "#도쿄모노레일",
-          "#연말연시",
-          "#해돋이",
-          "#새해여행",
-          "#일본교통",
-          "#하네다공항",
-          "#도쿄",
-          "#플라잉재팬",
-          "#여행정보",
-          "#일본가볼만한곳",
-          "#연말여행",
-          "#해돋이명소",
-          "#일본스타그램"
-        ],
-        "alt_texts": [
-          "도쿄 모노레일 열차가 역에 서 있는 모습",
-          "새벽 시간대에 운행되는 도쿄 모노레일 열차 내부 모습",
-          "하네다공항에서 출발하는 도쿄 모노레일",
-          "해돋이와 함께 보이는 도쿄 스카이라인",
-          "도쿄 모노레일 시간표를 확인하는 여행객"
-        ]
-      },
-      "marketer_analysis": "타겟: 연말연시 도쿄 방문 예정인 한국인 여행자 / 최적 게시 시간: 오후 10시 ~ 12시 (여행 계획 세우는 시간) / 기대 반응: 정보 공유 및 저장, 댓글 문의 / 이 콘텐츠의 강점: 연말연시 특별 운행 정보로 시의성이 높고, 구체적인 시간 정보를 제공하여 실질적인 도움을 줌.",
-      "image": {
-        "keyword": "Tokyo Monorail, New Year sunrise flight",
-        "unsplash_url": "https://unsplash.com/s/photos/Tokyo-Monorail,-New-Year-sunrise-flight",
-        "pexels_url": "https://www.pexels.com/search/Tokyo%20Monorail,%20New%20Year%20sunrise%20flight/"
-      }
-    },
-    {
-      "id": "plan_60ccc57c",
-      "created_at": "2026-12-10T14:15:48.757497",
-      "category": "event",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "草津温泉 ホテル櫻井、1泊2食バイキングがセール対象に。源泉100％草津最大級の大浴場、湯畑まで徒歩9分",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2163386.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 온천 숙소 특가 찬스! 최대 35% 할인 꿀팁 놓치지 마세요!"
-      },
-      "content": {
-        "thumbnail_title": "♨️草津温泉 櫻井 최대 35% OFF!",
-        "cards": [
-          {
-            "title": "역대급 할인!",
-            "content": "일본 최대 규모의 온라인 여행 플랫폼 '라쿠텐 트래블'에서 12월 28일까지 '슈퍼 세일' 진행 중! 겨울부터 내년 봄까지 예약 가능한 숙소 특가 상품을 만나보세요.",
-            "alt_text": "라쿠텐 트래블 슈퍼 세일 배너"
-          },
-          {
-            "title": "최대 35% 할인",
-            "content": "행사 대상 숙소에 적용 가능한 쿠폰을 활용하면 최대 35% 할인 혜택을 받을 수 있습니다. 알뜰하게 일본 온천 여행을 계획할 절호의 기회입니다.",
-            "alt_text": "할인율 표시 이미지"
-          },
-          {
-            "title": "草津温泉 櫻井",
-            "content": "이번 세일 대상 숙소 중 하나인 '호텔 櫻井'는 1박 2식 뷔페가 포함된 상품을 특별 할인가에 제공합니다. 100% 원천 온천과 최대 규모의 대욕장을 자랑합니다.",
-            "alt_text": "호텔 櫻井 외관 이미지"
-          },
-          {
-            "title": "위치 & 시설",
-            "content": "유바타(湯畑)까지 도보 9분 거리에 위치한 호텔 櫻井는 접근성 또한 뛰어납니다. 넓고 쾌적한 대욕장에서 일본 최고의 온천을 즐길 수 있습니다.",
-            "alt_text": "호텔 櫻井 대욕장 이미지"
-          },
-          {
-            "title": "꿀팁!",
-            "content": "세일 기간 동안 원하는 날짜의 숙소를 미리 선점하는 것이 중요합니다. 서둘러 라쿠텐 트래블에서 '슈퍼 세일'을 확인하고 료칸 특가를 잡아보세요!",
-            "alt_text": "캘린더와 할인 태그 이미지"
-          }
-        ],
-        "caption": "♨️ 일본 온천 여행 계획 중이신가요? ♨️\n\n지금 바로 라쿠텐 트래블 '슈퍼 세일'에서 최대 35% 할인받고 알뜰하게 예약하세요!\n\n특히, 草津温泉의 '호텔 櫻井'는 1박 2식 뷔페 포함 상품을 특별 할인가에 제공합니다. 100% 원천 온천과 넓은 대욕장을 자랑하는 이곳에서 힐링하세요!\n\n**세일 기간: ~12월 28일까지**\n\n#일본여행 #온천여행 #라쿠텐트래블 #일본숙소 #호텔櫻井 #草津温泉 #일본할인 #여행꿀팁 #겨울여행 #료칸추천 #일본온천 #여행스타그램 #플라잉재팬 #일본여행준비 #슈퍼세일",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#온천여행",
-          "#라쿠텐트래블",
-          "#일본숙소",
-          "#호텔櫻井",
-          "#草津温泉",
-          "#일본할인",
-          "#여행꿀팁",
-          "#겨울여행",
-          "#료칸추천",
-          "#일본온천",
-          "#여행스타그램",
-          "#일본여행준비",
-          "#슈퍼세일"
-        ],
-        "alt_texts": [
-          "라쿠텐 트래블 슈퍼 세일 배너",
-          "할인율 표시 이미지",
-          "호텔 櫻井 외관 이미지",
-          "호텔 櫻井 대욕장 이미지",
-          "캘린더와 할인 태그 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 겨울 온천 여행을 계획하는 2040 한국인 여행자 / 최적 게시 시간: 평일 저녁 7시~9시 / 기대 반응: 할인 정보에 대한 높은 관심과 예약 문의 증가 / 이 콘텐츠의 강점: 구체적인 할인율, 숙소 정보, 기간 명시로 즉각적인 행동 유발",
-      "image": {
-        "keyword": "Kusatsu Onsen Hotel Sakurai, Rakuten Travel Super Sale, Japan winter travel deals, Onsen hotel discount, Japanese hot spring accommodation",
-        "unsplash_url": "https://unsplash.com/s/photos/Kusatsu-Onsen-Hotel-Sakurai,-Rakuten-Travel-Super-Sale,-Japan-winter-travel-deals,-Onsen-hotel-discount,-Japanese-hot-spring-accommodation",
-        "pexels_url": "https://www.pexels.com/search/Kusatsu%20Onsen%20Hotel%20Sakurai,%20Rakuten%20Travel%20Super%20Sale,%20Japan%20winter%20travel%20deals,%20Onsen%20hotel%20discount,%20Japanese%20hot%20spring%20accommodation/"
       }
     }
   ]
