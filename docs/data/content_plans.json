@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-14T13:51:18.374680",
+  "last_updated": "2026-12-15T16:48:51.276307",
   "plans": [
+    {
+      "id": "plan_0fa79275",
+      "created_at": "2026-12-15T16:48:49.276121",
+      "category": "event",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "ディズニーストーリービヨンド第4弾が詳細発表！　2027年もキアッケレで粉砂糖まみれ＆味変を楽しめます",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2165024.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "도쿄 디즈니씨 2027년에도 계속되는 특별 이벤트 정보!"
+      },
+      "content": {
+        "thumbnail_title": "✨2027년 도쿄디즈니씨✨",
+        "cards": [
+          {
+            "title": "이벤트 기간",
+            "content": "도쿄 디즈니씨의 '디즈니 스토리 비욘드' 제4탄이 2027년 1월 13일부터 3월 31일까지 개최됩니다.",
+            "alt_text": "2027년 1월 13일부터 3월 31일까지 진행되는 디즈니 스토리 비욘드 이벤트"
+          },
+          {
+            "title": "특별한 경험",
+            "content": "2027년에도 키아체레에서 달콤한 파우더를 맛보고 다채로운 맛의 변화를 즐길 수 있습니다.",
+            "alt_text": "키아체레에서 특별한 맛을 즐기는 모습"
+          },
+          {
+            "title": "놓치지 마세요",
+            "content": "이벤트 기간 동안 특별한 메뉴와 프로그램을 통해 잊지 못할 추억을 만들 수 있습니다.",
+            "alt_text": "디즈니 캐릭터와 함께하는 즐거운 시간"
+          },
+          {
+            "title": "여행 계획",
+            "content": "2027년 상반기 도쿄 여행 계획 중이라면, 이 특별한 이벤트를 꼭 고려해 보세요!",
+            "alt_text": "도쿄 디즈니씨 지도와 함께 여행 계획 세우기"
+          },
+          {
+            "title": "꿀팁",
+            "content": "인기 이벤트이니만큼, 티켓 예매 및 상세 정보는 공식 홈페이지를 미리 확인하는 것이 좋습니다.",
+            "alt_text": "스마트폰으로 디즈니씨 공식 홈페이지 확인하는 모습"
+          }
+        ],
+        "caption": "✈️ 2027년 도쿄 디즈니씨 여행 예정이라면 주목! ✈️\n\n'디즈니 스토리 비욘드' 제4탄이 2027년 1월 13일부터 3월 31일까지 개최됩니다! 🎉\n키아체레에서 특별한 맛과 함께 잊지 못할 추억을 만들어 보세요. 💖\n\n2027년 상반기 도쿄 여행 계획에 꼭 넣어보세요! ✨\n\n#도쿄디즈니씨 #디즈니이벤트 #일본여행",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#도쿄여행",
+          "#디즈니씨",
+          "#도쿄디즈니씨",
+          "#디즈니스토리비욘드",
+          "#2027년여행",
+          "#일본가볼만한곳",
+          "#도쿄",
+          "#여행정보",
+          "#해외여행",
+          "#테마파크",
+          "#일본축제",
+          "#디즈니",
+          "#여행팁"
+        ],
+        "alt_texts": [
+          "2027년 1월 13일부터 3월 31일까지 진행되는 디즈니 스토리 비욘드 이벤트",
+          "키아체레에서 특별한 맛을 즐기는 모습",
+          "디즈니 캐릭터와 함께하는 즐거운 시간",
+          "도쿄 디즈니씨 지도와 함께 여행 계획 세우기",
+          "스마트폰으로 디즈니씨 공식 홈페이지 확인하는 모습"
+        ]
+      },
+      "marketer_analysis": "타겟: 2027년 상반기 도쿄 여행 예정인 20-40대 한국인 / 최적 게시 시간: 오후 6시-8시 / 기대 반응: 이벤트 정보에 대한 높은 관심 및 여행 계획 반영 / 이 콘텐츠의 강점: 구체적인 날짜와 이벤트 내용 제시로 실질적인 여행 계획 수립에 도움",
+      "image": {
+        "keyword": "Tokyo DisneySea, Disney Story Beyond, 2027 event, Japanese tourists",
+        "unsplash_url": "https://unsplash.com/s/photos/Tokyo-DisneySea,-Disney-Story-Beyond,-2027-event,-Japanese-tourists",
+        "pexels_url": "https://www.pexels.com/search/Tokyo%20DisneySea,%20Disney%20Story%20Beyond,%202027%20event,%20Japanese%20tourists/"
+      }
+    },
+    {
+      "id": "plan_1717847d",
+      "created_at": "2026-12-15T16:48:43.931048",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "羽田空港、「千歳空港→札幌」のJRきっぷ券売機を設置。1タミ・2タミの保安検査通過後",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2165085.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 도착 후 바로 삿포로행 JR 티켓 구매 가능!"
+      },
+      "content": {
+        "thumbnail_title": "✈️하네다공항 꿀팁! 삿포로행 JR 발권 가능! 🚄",
+        "cards": [
+          {
+            "title": "JR 발권기 설치",
+            "content": "2023년 12월 16일부터 하네다공항 제1, 2터미널 보안검색대 통과 후 내부에 JR 홋카이도 자동 발권기가 설치되었습니다.",
+            "alt_text": "하네다공항 내부에서 JR 홋카이도 자동 발권기를 이용하는 모습"
+          },
+          {
+            "title": "삿포로행 티켓 구매",
+            "content": "이 발권기를 통해 삿포로행 JR 티켓 구매가 가능해져, 도착 후 바로 홋카이도 여행을 시작할 수 있습니다.",
+            "alt_text": "JR 발권기 화면에 삿포로행 노선이 표시된 모습"
+          },
+          {
+            "title": "이용 편의 증대",
+            "content": "이제 하네다공항에서 삿포로까지의 이동을 더욱 편리하게 계획할 수 있게 되었습니다.",
+            "alt_text": "공항에서 JR 티켓을 구매하고 이동하는 여행객 모습"
+          },
+          {
+            "title": "여행 동선 단축",
+            "content": "도착 후 환승이나 별도 티켓 구매 없이 바로 삿포로로 이동할 수 있어 시간 절약에 도움이 됩니다.",
+            "alt_text": "하네다공항에서 삿포로까지 직행하는 JR 노선도"
+          },
+          {
+            "title": "이용 팁!",
+            "content": "삿포로 외 다른 홋카이도 지역으로 가는 티켓도 구매 가능한지 미리 확인해보세요!",
+            "alt_text": "JR 발권기 사용법 안내 이미지"
+          }
+        ],
+        "caption": "✈️ 하네다공항 이용객 주목! ✈️\n\n일본 도착 후 바로 삿포로로 떠나고 싶다면? 홋카이도 여행이 더욱 편리해졌어요!\n\n✅ 12월 16일부터 하네다공항 제1, 2터미널 보안검색대 통과 후\n✅ JR 홋카이도 자동 발권기에서 삿포로행 티켓 구매 가능!\n\n이제 도착 후 바로 홋카이도로 GO GO! 🚄💨\n\n#일본여행 #하네다공항 #삿포로 #홋카이도 #JR홋카이도 #일본교통 #공항꿀팁 #일본여행정보 #플라잉재팬",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#하네다공항",
+          "#삿포로",
+          "#홋카이도",
+          "#JR홋카이도",
+          "#일본교통",
+          "#공항꿀팁",
+          "#일본여행정보",
+          "#여행스타그램",
+          "#일본자유여행",
+          "#일본",
+          "#여행",
+          "#꿀팁",
+          "#기차여행"
+        ],
+        "alt_texts": [
+          "하네다공항 내부에서 JR 홋카이도 자동 발권기를 이용하는 모습",
+          "JR 발권기 화면에 삿포로행 노선이 표시된 모습",
+          "공항에서 JR 티켓을 구매하고 이동하는 여행객 모습",
+          "하네다공항에서 삿포로까지 직행하는 JR 노선도",
+          "JR 발권기 사용법 안내 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 하네다공항을 통해 일본에 도착하여 삿포로 또는 홋카이도 지역으로 바로 이동하려는 한국인 여행자 / 최적 게시 시간: 평일 오후 3~5시 / 기대 반응: '이런 기능이 생겼다니!', '바로 써먹어야지!'와 같은 정보 습득 및 활용 의지 / 이 콘텐츠의 강점: 도착 즉시 삿포로행 티켓을 구매할 수 있다는 실질적인 편의성 강조",
+      "image": {
+        "keyword": "Haneda Airport JR ticket machine Hokkaido",
+        "unsplash_url": "https://unsplash.com/s/photos/Haneda-Airport-JR-ticket-machine-Hokkaido",
+        "pexels_url": "https://www.pexels.com/search/Haneda%20Airport%20JR%20ticket%20machine%20Hokkaido/"
+      }
+    },
     {
       "id": "plan_3df587fe",
       "created_at": "2026-12-14T13:51:16.374521",
@@ -923,160 +1077,6 @@
         "keyword": "Japan outlet sale, Mitsui Outlet Park, year-end shopping, discount, lucky draw, travel benefits, shopping event",
         "unsplash_url": "https://unsplash.com/s/photos/Japan-outlet-sale,-Mitsui-Outlet-Park,-year-end-shopping,-discount,-lucky-draw,-travel-benefits,-shopping-event",
         "pexels_url": "https://www.pexels.com/search/Japan%20outlet%20sale,%20Mitsui%20Outlet%20Park,%20year-end%20shopping,%20discount,%20lucky%20draw,%20travel%20benefits,%20shopping%20event/"
-      }
-    },
-    {
-      "id": "plan_1fcb45bb",
-      "created_at": "2026-12-11T14:52:48.638119",
-      "category": "hotplace",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "JR東日本「Suicaエリア」ついに統合、2027年3月13日始発から。首都圏・新潟・東北をまたぐタッチ＆ゴー可能に",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2164115.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 전역에서 더 편리하게! Suica 사용 범위 확대 예정!"
-      },
-      "content": {
-        "thumbnail_title": "Suica 🚀 2027년 3월 13일 전역 통합!",
-        "cards": [
-          {
-            "title": "Suica 통합",
-            "content": "JR 동일본은 2027년 3월 13일 첫차부터 Suica 이용 가능 지역을 하나로 통합합니다. 首都圏(수도권), 仙台(센다이), 新潟(니가타), 青森(아오모리), 盛岡(모리오카), 秋田(아키타) 6개 지역이 통합되어 더욱 편리한 여행이 가능해집니다.",
-            "alt_text": "Suica 로고와 함께 통합될 지역 정보가 표시된 이미지"
-          },
-          {
-            "title": "전국 호환?",
-            "content": "이번 통합으로 수도권뿐만 아니라 니가타, 도호쿠 지역까지 '터치 앤 고' 서비스가 확대됩니다. 즉, 여러 지역을 이동하며 Suica 하나로 대중교통 이용이 가능해져 일본 여행 시 교통 계획이 훨씬 간편해질 것으로 예상됩니다.",
-            "alt_text": "지도 위에 Suica가 표시되어 여러 지역을 연결하는 이미지"
-          },
-          {
-            "title": "2027년 3월 13일",
-            "content": "새로운 Suica 통합 서비스는 2027년 3월 13일 첫차부터 시작됩니다. 아직 시간이 남았지만, 앞으로 일본 여행 계획 시 교통 편의성이 크게 향상될 것이라는 점을 미리 알아두시면 좋습니다.",
-            "alt_text": "달력에 2027년 3월 13일 날짜가 표시된 이미지"
-          },
-          {
-            "title": "교통비 절약?",
-            "content": "통합으로 인해 지역 간 이동 시 별도의 승차권을 구매하거나 복잡한 환승 절차를 거칠 필요가 줄어들 수 있습니다. 이는 곧 시간 절약과 함께 예상치 못한 교통비 지출을 줄이는 데 도움이 될 수 있습니다.",
-            "alt_text": "동전과 함께 기차역 표지판이 보이는 이미지"
-          },
-          {
-            "title": "미리 알아두세요!",
-            "content": "Suica 통합은 2027년 3월 13일부터 적용되므로, 그 이전에 일본 여행하시는 분들은 현재 이용 가능한 지역 범위를 미리 확인하는 것이 좋습니다. 또한, JR 동일본 외 다른 철도 회사의 IC 카드 호환성은 별도로 확인해야 합니다.",
-            "alt_text": "Suica 카드와 함께 물음표가 표시된 이미지"
-          }
-        ],
-        "caption": "✨일본 여행 필수템 Suica, 2027년 3월 13일부터 전역 통합!✨\n\nJR 동일본이 2027년 3월 13일 첫차부터 Suica 이용 가능 지역을 6개에서 1개로 통합합니다. 수도권, 센다이, 니가타, 아오모리, 모리오카, 아키타까지! 🇯🇵\n\n앞으로 일본 여행 시, 여러 지역을 이동해도 Suica 하나로 편리하게 대중교통을 이용할 수 있게 됩니다. 🚄\n\n미래의 일본 여행을 더욱 스마트하게 만들어 줄 Suica 통합 소식을 미리 알고 준비하세요! 😉\n\n#일본여행 #플라잉재팬 #Suica #일본교통 #일본정보기술",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#Suica",
-          "#일본교통",
-          "#일본정보",
-          "#일본여행준비",
-          "#일본대중교통",
-          "#JR동일본",
-          "#여행꿀팁",
-          "#2027년",
-          "#편리한여행",
-          "#일본여행정보",
-          "#일본여행팁",
-          "#여행스타그램",
-          "#일본"
-        ],
-        "alt_texts": [
-          "Suica 로고와 함께 통합될 지역 정보가 표시된 이미지",
-          "지도 위에 Suica가 표시되어 여러 지역을 연결하는 이미지",
-          "달력에 2027년 3월 13일 날짜가 표시된 이미지",
-          "동전과 함께 기차역 표지판이 보이는 이미지",
-          "Suica 카드와 함께 물음표가 표시된 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중이거나 관심 있는 한국인 여행자 / 최적 게시 시간: 오후 7-9시 (퇴근 후 정보 탐색 시간) / 기대 반응: 정보의 유용성에 대한 긍정적 댓글, 공유 / 이 콘텐츠의 강점: 실질적인 교통 정보로 여행 계획에 직접적인 도움을 줄 수 있음, 미래 시점 정보로 주목도 높음",
-      "image": {
-        "keyword": "Japan Suica card integration, JR East, transportation, travel convenience, future travel",
-        "unsplash_url": "https://unsplash.com/s/photos/Japan-Suica-card-integration,-JR-East,-transportation,-travel-convenience,-future-travel",
-        "pexels_url": "https://www.pexels.com/search/Japan%20Suica%20card%20integration,%20JR%20East,%20transportation,%20travel%20convenience,%20future%20travel/"
-      }
-    },
-    {
-      "id": "plan_01b4e749",
-      "created_at": "2026-12-11T14:52:42.767214",
-      "category": "hotplace",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "ディズニー×エスター・キム、うるきゅんな瞳のミニー＆デイジーのポーチ、シュシュほか",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2164212.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "디즈니 콜라보 한정판 굿즈, 일본 여행 쇼핑 필수템!"
-      },
-      "content": {
-        "thumbnail_title": "✨디즈니X에스더킴 12/15 출시!",
-        "cards": [
-          {
-            "title": "신상 컬렉션",
-            "content": "디즈니스토어에서 'Illustrated by Esther Kim' 신규 컬렉션을 12월 15일에 발매합니다.",
-            "alt_text": "디즈니 스토어 신규 컬렉션 로고"
-          },
-          {
-            "title": "캐릭터",
-            "content": "이번 컬렉션은 디즈니 인기 캐릭터인 미니 마우스와 데이지 덕을 중심으로 합니다.",
-            "alt_text": "미니 마우스와 데이지 덕 일러스트"
-          },
-          {
-            "title": "주요 상품",
-            "content": "사랑스러운 눈망울을 가진 미니와 데이지의 파우치, 슈슈 등 다양한 굿즈를 만나볼 수 있습니다.",
-            "alt_text": "미니 마우스와 데이지 덕이 그려진 파우치와 슈슈 이미지"
-          },
-          {
-            "title": "구매 찬스",
-            "content": "일본 여행 중 디즈니스토어 방문 예정이라면, 12월 15일 이후 이 특별한 컬렉션을 놓치지 마세요!",
-            "alt_text": "일본 디즈니스토어 매장 외관"
-          },
-          {
-            "title": "쇼핑 팁",
-            "content": "한정판 상품은 조기 품절될 수 있으니, 원하는 상품이 있다면 출시일에 맞춰 방문하는 것을 추천합니다.",
-            "alt_text": "쇼핑백을 들고 있는 사람의 뒷모습"
-          }
-        ],
-        "caption": "💖디즈니X에스더킴 콜라보 굿즈 12/15 출시!💖\n\n디즈니스토어에서 'Illustrated by Esther Kim' 컬렉션이 12월 15일에 새롭게 선보입니다.\n\n✨미니 마우스와 데이지 덕의 사랑스러운 일러스트가 담긴 파우치, 슈슈 등 한정판 굿즈들을 만나보세요!\n\n일본 여행 계획 중이라면, 쇼핑 리스트에 꼭 추가해야 할 필수템이랍니다!\n\n#일본여행 #디즈니 #에스더킴 #한정판 #쇼핑 #디즈니스토어 #미니마우스 #데이지덕 #여행준비 #일본쇼핑 #굿즈 #캐릭터샵 #여행스타그램 #플라잉재팬 #인스타여행",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#디즈니",
-          "#에스더킴",
-          "#한정판",
-          "#쇼핑",
-          "#디즈니스토어",
-          "#미니마우스",
-          "#데이지덕",
-          "#여행준비",
-          "#일본쇼핑",
-          "#굿즈",
-          "#캐릭터샵",
-          "#여행스타그램",
-          "#인스타여행"
-        ],
-        "alt_texts": [
-          "디즈니 스토어 신규 컬렉션 로고",
-          "미니 마우스와 데이지 덕 일러스트",
-          "미니 마우스와 데이지 덕이 그려진 파우치와 슈슈 이미지",
-          "일본 디즈니스토어 매장 외관",
-          "쇼핑백을 들고 있는 사람의 뒷모습"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중인 2030 여성 / 최적 게시 시간: 평일 저녁 7시~9시 / 기대 반응: 높은 관심과 공유, 구매 문의 / 이 콘텐츠의 강점: 최신 출시 정보와 타겟층의 높은 선호도를 가진 캐릭터 콜라보",
-      "image": {
-        "keyword": "Disney x Esther Kim Minnie Daisy pouch scrunchie Japan store launch",
-        "unsplash_url": "https://unsplash.com/s/photos/Disney-x-Esther-Kim-Minnie-Daisy-pouch-scrunchie-Japan-store-launch",
-        "pexels_url": "https://www.pexels.com/search/Disney%20x%20Esther%20Kim%20Minnie%20Daisy%20pouch%20scrunchie%20Japan%20store%20launch/"
       }
     }
   ]
