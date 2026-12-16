@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-16T10:12:29.666435",
+  "last_updated": "2026-12-16T11:40:31.370731",
   "plans": [
+    {
+      "id": "plan_750392a4",
+      "created_at": "2026-12-16T11:40:29.370534",
+      "category": "hotplace",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "てんや、真鯛/レンコ鯛/天然大海老/活〆一本穴子を盛り合わせた「新春めで鯛天丼」を限定発売！",
+        "url": "https://gourmet.watch.impress.co.jp/docs/news/2165321.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 새해 한정! 🐟鯛와 🍤새우 튀김 덮밥으로 복 받으세요!"
+      },
+      "content": {
+        "thumbnail_title": "🍤🐟새해 복 듬뿍! 텐야 한정 튀김 덮밥!",
+        "cards": [
+          {
+            "title": "신상 튀김 덮밥",
+            "content": "일본 덮밥 전문점 '텐야'에서 2027년 1월 3일부터 중순까지 신년 한정 '신춘 메데타이 텐동'을 판매해요. 나가사키현산 참돔과 야마구치현산 렌코鯛, 신선한 대하, 活〆 아나고까지 푸짐하게 즐길 수 있어요.",
+            "alt_text": "2027년 1월 3일부터 판매되는 신춘 메데타이 텐동 이미지"
+          },
+          {
+            "title": "신선한 재료",
+            "content": "특히 신선한 2종류의 도미와 싱싱한 해산물로 만들어져 새해 특별한 미식을 선사할 예정이에요. 活〆 아나고는 부드러운 식감을 자랑합니다.",
+            "alt_text": "신선한 참돔과 렌코鯛, 대하, 아나고 이미지"
+          },
+          {
+            "title": "포장 가능",
+            "content": "매장에서 즐기는 덮밥 외에도, 집에서 편하게 즐길 수 있는 '신춘 메데타이 텐쥬 벤토' 포장 상품도 준비되어 있어요.",
+            "alt_text": "신춘 메데타이 텐쥬 벤토 포장 이미지"
+          },
+          {
+            "title": "기간 한정",
+            "content": "이 특별한 메뉴는 2027년 1월 중순까지만 맛볼 수 있으니, 일본 여행 계획 중이라면 절대 놓치지 마세요!",
+            "alt_text": "기간 한정 판매임을 강조하는 안내 문구 이미지"
+          },
+          {
+            "title": "놓치지 마세요!",
+            "content": "새해를 맞아 일본에서 특별한 미식을 경험하고 싶다면, 텐야의 신년 한정 덮밥을 꼭 맛보세요. 2027년 1월 3일부터 판매 시작!",
+            "alt_text": "방문객에게 텐야 신년 덮밥을 추천하는 이미지"
+          }
+        ],
+        "caption": "새해 복 많이 받으세요! 🍤🐟 일본 덮밥 전문점 '텐야'에서 2027년 1월 3일부터 한정 판매하는 '신춘 메데타이 텐동'을 소개합니다! 싱싱한 도미 2종, 대하, 活〆 아나고까지 푸짐하게 담아낸 스페셜 메뉴예요. 🍣 포장용 벤토도 준비되어 있으니, 일본 여행 중 특별한 새해 식사를 원한다면 꼭 방문해보세요! (2027년 1월 중순까지만 판매!) #일본맛집 #텐야 #신년한정 #튀김덮밥",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#일본맛집",
+          "#텐야",
+          "#신년한정",
+          "#튀김덮밥",
+          "#일본음식",
+          "#도미튀김",
+          "#새우튀김",
+          "#아나고튀김",
+          "#2027년",
+          "#일본여행정보",
+          "#먹스타그램",
+          "#여행스타그램",
+          "#꼭먹어봐"
+        ],
+        "alt_texts": [
+          "2027년 1월 3일부터 판매되는 신춘 메데타이 텐동 이미지",
+          "신선한 참돔과 렌코鯛, 대하, 아나고 이미지",
+          "신춘 메데타이 텐쥬 벤토 포장 이미지",
+          "기간 한정 판매임을 강조하는 안내 문구 이미지",
+          "방문객에게 텐야 신년 덮밥을 추천하는 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 20대~40대 일본 여행 예정 한국인 / 최적 게시 시간: 평일 저녁 7시~9시 / 기대 반응: 정보 공유 및 맛집 탐방 의지 상승 / 이 콘텐츠의 강점: 구체적인 날짜, 메뉴 구성, 포장 가능 정보까지 제공하여 실질적인 여행 계획에 도움.",
+      "image": {
+        "keyword": "Tenya new year tendon, Japanese tempura bowl, sea bream tempura, shrimp tempura, conger eel tempura, limited edition Japan food",
+        "unsplash_url": "https://unsplash.com/s/photos/Tenya-new-year-tendon,-Japanese-tempura-bowl,-sea-bream-tempura,-shrimp-tempura,-conger-eel-tempura,-limited-edition-Japan-food",
+        "pexels_url": "https://www.pexels.com/search/Tenya%20new%20year%20tendon,%20Japanese%20tempura%20bowl,%20sea%20bream%20tempura,%20shrimp%20tempura,%20conger%20eel%20tempura,%20limited%20edition%20Japan%20food/"
+      }
+    },
+    {
+      "id": "plan_44e1a5d5",
+      "created_at": "2026-12-16T11:40:16.417005",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "チェジュ航空、函館〜ソウル/仁川線でセール　片道総額20,000円から",
+        "url": "https://www.traicy.com/posts/20261216396759/",
+        "date": "Wed, 16 Dec 2026 10:15:16 +0000"
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "겨울 일본 여행, 제주항공 특가로 알뜰하게 준비하세요!"
+      },
+      "content": {
+        "thumbnail_title": "✈️제주항공 12월 특가 떴다!",
+        "cards": [
+          {
+            "title": "특가 노선",
+            "content": "제주항공이 12월부터 매일 운항하는 函館(하코다테) ↔ 서울/인천 노선 특가 운임을 오픈했어요. 12월 16일부터 22일까지 딱 일주일간 진행됩니다.",
+            "alt_text": "제주항공 로고와 함께 '函館↔인천 특가' 문구가 있는 이미지"
+          },
+          {
+            "title": "최저가 혜택",
+            "content": "이번 특가 프로모션은STANDARD 운임 기준으로, 위탁 수하물 15kg이 포함된 편도 총액이 20,000엔부터 시작합니다.",
+            "alt_text": "항공권 가격표 이미지 with '20,000엔부터'"
+          },
+          {
+            "title": "여행 시기",
+            "content": "12월부터 매일 운항하는 노선이라 겨울 시즌 일본 북해도 여행을 계획 중이시라면 더욱 반가운 소식이네요.",
+            "alt_text": "눈 덮인 函館 풍경 이미지"
+          },
+          {
+            "title": "예약 팁",
+            "content": "매일 운항하는 노선이지만, 특가 좌석은 한정되어 있으니 서둘러 예약하는 것이 좋습니다.",
+            "alt_text": "달력 이미지 with '12월 16일~22일' 강조"
+          },
+          {
+            "title": "꿀팁",
+            "content": "函館(하코다테)는 겨울철 아름다운 설경과 신선한 해산물로 유명한 도시입니다. 이번 특가로 알뜰하게 북해도 겨울 여행을 즐겨보세요!",
+            "alt_text": "函館의 야경 또는 맛집 이미지"
+          }
+        ],
+        "caption": "✈️겨울 일본 여행 준비 중이신가요? 函館(하코다테) ↔ 서울/인천 노선, 제주항공 파격 특가 오픈! ❄️\n\n12월 16일부터 22일까지 단 7일간! 위탁 수하물 15kg 포함 편도 총액 20,000엔부터라는 놀라운 가격으로 만나보세요.\n\n매일 운항하는 노선이니, 겨울 북해도 여행 계획 있다면 지금 바로 확인 필수! 🦀\n\n#일본여행 #플라잉재팬 #제주항공 #函館 #하코다테 #북해도여행 #겨울여행 #항공권특가 #일본항공권 #여행정보 #가성비여행 #여행스타그램 #일본자유여행 #특가항공권 #여행꿀팁",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#제주항공",
+          "#函館",
+          "#하코다테",
+          "#북해도여행",
+          "#겨울여행",
+          "#항공권특가",
+          "#일본항공권",
+          "#여행정보",
+          "#가성비여행",
+          "#여행스타그램",
+          "#일본자유여행",
+          "#특가항공권",
+          "#여행꿀팁"
+        ],
+        "alt_texts": [
+          "제주항공 로고와 함께 '函館↔인천 특가' 문구가 있는 이미지",
+          "항공권 가격표 이미지 with '20,000엔부터'",
+          "눈 덮인 函館 풍경 이미지",
+          "달력 이미지 with '12월 16일~22일' 강조",
+          "函館의 야경 또는 맛집 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 겨울 일본 여행을 계획하는 20-40대 한국인 / 최적 게시 시간: 평일 오후 5-7시 / 기대 반응: 특가 정보에 대한 높은 관심과 예약 문의 / 이 콘텐츠의 강점: 구체적인 가격과 기간 명시, 겨울 시즌 맞춤 정보 제공",
+      "image": {
+        "keyword": "Jeju Air, Hakodate, Incheon, discount flight, winter travel Japan",
+        "unsplash_url": "https://unsplash.com/s/photos/Jeju-Air,-Hakodate,-Incheon,-discount-flight,-winter-travel-Japan",
+        "pexels_url": "https://www.pexels.com/search/Jeju%20Air,%20Hakodate,%20Incheon,%20discount%20flight,%20winter%20travel%20Japan/"
+      }
+    },
     {
       "id": "plan_b1a7810c",
       "created_at": "2026-12-16T10:12:27.666264",
@@ -923,160 +1077,6 @@
         "keyword": "Narita Express, Shinjuku, Tokyo, Japan train, Airport transfer",
         "unsplash_url": "https://unsplash.com/s/photos/Narita-Express,-Shinjuku,-Tokyo,-Japan-train,-Airport-transfer",
         "pexels_url": "https://www.pexels.com/search/Narita%20Express,%20Shinjuku,%20Tokyo,%20Japan%20train,%20Airport%20transfer/"
-      }
-    },
-    {
-      "id": "plan_69e2465f",
-      "created_at": "2026-12-13T09:59:50.191502",
-      "category": "transport",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "東北・山形新幹線福島駅上りアプローチ線の使用開始、所要時間短縮も",
-        "url": "https://www.traicy.com/posts/20261213396080/",
-        "date": "Sun, 13 Dec 2026 02:35:52 +0000"
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "2027년부터 후쿠시마역 신칸센 이용 편리해지고 시간도 단축돼요!"
-      },
-      "content": {
-        "thumbnail_title": "🚄후쿠시마역 신칸센 2027년 3월 13일부로 변경!",
-        "cards": [
-          {
-            "title": "이용 시작",
-            "content": "2027년 3월 13일부터 시행되는 다이어 개정으로, 도호쿠/야마가타 신칸센 후쿠시마역 상행선 어프로치 선 사용이 개시됩니다.",
-            "alt_text": "신칸센 열차가 철로 위를 달리는 모습"
-          },
-          {
-            "title": "승강장 변경",
-            "content": "현재 하행선 승강장에서 출발하는 상행 '야마비코', '쓰바사' 호가 상행선 승강장에서 출발하게 됩니다.",
-            "alt_text": "신칸센 승강장의 안내 표지판"
-          },
-          {
-            "title": "소요 시간 단축",
-            "content": "이번 변경으로 후쿠시마역에서의 열차 출발 및 도착이 효율화되어, 전반적인 이동 시간이 단축될 것으로 예상됩니다.",
-            "alt_text": "시간을 나타내는 시계 이미지"
-          },
-          {
-            "title": "이용객 혜택",
-            "content": "도호쿠 및 야마가타 지역으로 여행하는 한국인 여행객들에게 더욱 편리하고 빠른 이동 경험을 제공할 것입니다.",
-            "alt_text": "여행 가방을 들고 웃는 여행객"
-          },
-          {
-            "title": "여행 꿀팁",
-            "content": "2027년 3월 13일 이후 후쿠시마역을 이용하는 신칸센 티켓 예매 시, 변경된 승강장 정보를 꼭 확인하세요!",
-            "alt_text": "여행 계획을 세우는 모습"
-          }
-        ],
-        "caption": "✨2027년 3월 13일, 후쿠시마역 신칸센 이용이 더욱 편리해집니다!✨\n\n상행선 승강장 변경과 함께 이동 시간 단축까지! \n도호쿠, 야마가타 지역 여행 계획 중이라면 주목해주세요! 🤩\n\n#일본여행 #플라잉재팬 #신칸센 #후쿠시마역 #도호쿠여행 #야마가타여행 #일본교통 #여행정보",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#신칸센",
-          "#후쿠시마역",
-          "#도호쿠여행",
-          "#야마가타여행",
-          "#일본교통",
-          "#여행정보",
-          "#2027년",
-          "#열차",
-          "#일본철도",
-          "#여행꿀팁",
-          "#일본소식",
-          "#여행준비",
-          "#안전여행"
-        ],
-        "alt_texts": [
-          "신칸센 열차가 철로 위를 달리는 모습",
-          "신칸센 승강장의 안내 표지판",
-          "시간을 나타내는 시계 이미지",
-          "여행 가방을 들고 웃는 여행객",
-          "여행 계획을 세우는 모습"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 도호쿠, 야마가타 지역 방문 예정인 한국인 여행자 / 최적 게시 시간: 평일 오후 6시 - 8시 / 기대 반응: 정보 획득, 여행 계획에 도움 / 이 콘텐츠의 강점: 시기적으로 중요한 교통 정보, 구체적인 변경 내용 포함",
-      "image": {
-        "keyword": "Shinkansen, Fukushima Station, Train tracks, Japan travel, Bullet train, Railway, Transportation, Travel information, Announcement",
-        "unsplash_url": "https://unsplash.com/s/photos/Shinkansen,-Fukushima-Station,-Train-tracks,-Japan-travel,-Bullet-train,-Railway,-Transportation,-Travel-information,-Announcement",
-        "pexels_url": "https://www.pexels.com/search/Shinkansen,%20Fukushima%20Station,%20Train%20tracks,%20Japan%20travel,%20Bullet%20train,%20Railway,%20Transportation,%20Travel%20information,%20Announcement/"
-      }
-    },
-    {
-      "id": "plan_f5b1cec8",
-      "created_at": "2026-12-13T09:59:44.792191",
-      "category": "hotplace",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "スヌーピー×Afternoon Tea LIVING、“新しい好き”に挑戦するオラフ・アンディらきょうだいを描く新作グッズ",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2164058.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "스누피 팬이라면 놓칠 수 없는 2027년 신상 굿즈 출시 정보!"
-      },
-      "content": {
-        "thumbnail_title": "✨스누피 굿즈 2027년 1월 1일 출시!",
-        "cards": [
-          {
-            "title": "새로운 스누피 굿즈",
-            "content": "인기 브랜드 애프터눈 티 리빙과 스누피가 특별한 협업을 진행합니다. '새로운 좋아함'을 찾아 나서는 올라프와 앤디 등 형제자매들의 이야기를 담은 신규 굿즈가 출시됩니다.",
-            "alt_text": "스누피와 형제자매 캐릭터들이 등장하는 애프터눈 티 리빙 콜라보 굿즈 일러스트"
-          },
-          {
-            "title": "테마는 'NEW LIKE'",
-            "content": "이번 콜라보레이션의 테마는 'NEW LIKE・FIND YOUR FAVORITE'입니다. 나의 새로운 취향을 발견하는 즐거움을 선사할 예정입니다.",
-            "alt_text": "콜라보 테마 문구가 적힌 디자인"
-          },
-          {
-            "title": "출시일은 2027년",
-            "content": "많은 분들이 기다리실 신규 굿즈는 2027년 1월 1일에 정식 발매됩니다. 2027년 새해 첫날부터 만나볼 수 있어요!",
-            "alt_text": "캘린더에 2027년 1월 1일이 표시된 이미지"
-          },
-          {
-            "title": "구매처 안내",
-            "content": "전국의 애프터눈 티 리빙 매장과 공식 온라인 스토어에서 구매 가능합니다. 일본 여행 중이라면 방문해보세요!",
-            "alt_text": "애프터눈 티 리빙 매장 외관 또는 온라인 스토어 메인 화면"
-          },
-          {
-            "title": "미리 준비하세요!",
-            "content": "2027년 출시 예정이므로, 일본 여행 계획 시 참고하시면 좋습니다. 스누피 팬이라면 잊지 말고 꼭 챙겨야 할 정보입니다!",
-            "alt_text": "여행 계획을 세우는 사람의 모습"
-          }
-        ],
-        "caption": "🧡스누피 덕후들 주목! 2027년 1월 1일, 애프터눈 티 리빙과 스누피의 역대급 콜라보 굿즈가 출시됩니다!✨\n'새로운 좋아함'을 테마로 올라프, 앤디 등 귀여운 캐릭터들이 총출동한다고 해요. 일본 여행 계획 중이라면, 2027년 새해 첫날부터 만날 수 있는 특별한 굿즈를 놓치지 마세요!\n\n#스누피 #애프터눈티리빙 #일본쇼핑 #2027년신상",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#스누피",
-          "#애프터눈티리빙",
-          "#일본쇼핑",
-          "#일본굿즈",
-          "#2027년신상",
-          "#캐릭터굿즈",
-          "#일본여행정보",
-          "#여행준비",
-          "#일본쇼핑리스트",
-          "#일본한정",
-          "#도쿄여행",
-          "#오사카여행",
-          "#여행스타그램"
-        ],
-        "alt_texts": [
-          "스누피와 형제자매 캐릭터들이 등장하는 애프터눈 티 리빙 콜라보 굿즈 일러스트",
-          "콜라보 테마 문구가 적힌 디자인",
-          "캘린더에 2027년 1월 1일이 표시된 이미지",
-          "애프터눈 티 리빙 매장 외관 또는 온라인 스토어 메인 화면",
-          "여행 계획을 세우는 사람의 모습"
-        ]
-      },
-      "marketer_analysis": "타겟: 스누피 캐릭터 및 애프터눈 티 리빙 브랜드 팬인 한국인 여행자 / 최적 게시 시간: 평일 오전 10시 또는 오후 7시 / 기대 반응: 높은 관심과 공유, 2027년 여행 계획 시 참고 의사 표현 / 이 콘텐츠의 강점: 구체적인 출시일과 구매처 정보를 제공하여 실질적인 여행 계획에 도움을 줌",
-      "image": {
-        "keyword": "snoopy, afternoon tea living, collaboration goods, new release, 2027, japan shopping",
-        "unsplash_url": "https://unsplash.com/s/photos/snoopy,-afternoon-tea-living,-collaboration-goods,-new-release,-2027,-japan-shopping",
-        "pexels_url": "https://www.pexels.com/search/snoopy,%20afternoon%20tea%20living,%20collaboration%20goods,%20new%20release,%202027,%20japan%20shopping/"
       }
     }
   ]
