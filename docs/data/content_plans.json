@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-15T19:24:50.662302",
+  "last_updated": "2026-12-16T10:12:29.666435",
   "plans": [
+    {
+      "id": "plan_b1a7810c",
+      "created_at": "2026-12-16T10:12:27.666264",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "LINEミニアプリで「Yahoo!路線情報」提供開始。遅延・運休情報を地図上で確認、追加アプリ不要",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2165322.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 여행 중 갑작스러운 교통 지연/운휴 정보를 실시간으로, 그것도 추가 앱 없이 바로 확인할 수 있는 꿀팁!"
+      },
+      "content": {
+        "thumbnail_title": "일본 열차 지연/운휴 🚄 실시간 확인법!",
+        "cards": [
+          {
+            "title": "LINE으로 확인",
+            "content": "이제 LINE 메신저 안에서 'Yahoo! 노선 정보' 미니 앱을 통해 일본 전국의 열차 지연 및 운휴 정보를 바로 확인할 수 있어요. 추가 앱 다운로드 없이 간편하게 이용 가능합니다.",
+            "alt_text": "LINE 앱 화면에서 'Yahoo! 노선 정보' 미니 앱을 실행하는 모습"
+          },
+          {
+            "title": "지도에서 한눈에",
+            "content": "지연이나 운휴 발생 시, 지도 위에 표시되어 어느 구간에서 문제가 발생했는지 직관적으로 파악할 수 있습니다. 복잡한 노선도에서 길 찾기 어려울 때 유용해요.",
+            "alt_text": "Yahoo! 노선 정보 앱의 지도 화면에 열차 지연/운휴 정보가 표시된 모습"
+          },
+          {
+            "title": "전국 철도망",
+            "content": "JR, 사철 등 일본 전국의 거의 모든 철도망 정보를 다루고 있어, 어느 지역을 여행하든 유용하게 사용할 수 있습니다. 예상치 못한 상황에 당황하지 마세요!",
+            "alt_text": "일본 전국 철도 노선망이 표시된 지도 이미지"
+          },
+          {
+            "title": "홈/앱/검색 탭",
+            "content": "LINE 앱의 홈 탭, 앱 탭 또는 검색창에서 'Yahoo! 노선 정보'를 검색하여 바로 접속할 수 있습니다. 익숙한 LINE 인터페이스로 쉽게 이용하세요.",
+            "alt_text": "LINE 앱 홈 화면에서 검색창에 'Yahoo! 노선 정보'를 입력하는 모습"
+          },
+          {
+            "title": "꿀팁 & 주의사항",
+            "content": "여행 전 미리 LINE 앱 업데이트와 'Yahoo! 노선 정보' 미니 앱을 탐색해두는 것을 추천해요. 또한, 지연/운휴 정보는 실시간으로 변동될 수 있으니 주기적으로 확인하는 것이 좋습니다.",
+            "alt_text": "여행자가 스마트폰으로 LINE 앱을 보며 안심하는 모습"
+          }
+        ],
+        "caption": "일본 여행 중 갑자기 열차가 지연되거나 운휴된다면? 😱\n\n이제 걱정 끝! LINE 메신저에서 'Yahoo! 노선 정보' 미니 앱으로 추가 앱 설치 없이 전국 열차 지연/운휴 정보를 실시간으로 확인할 수 있어요. 🗺️ 지도에서 한눈에 파악하고 당황하지 말고 스마트하게 대처하세요! 🚄\n\n#일본여행필수템 #일본교통정보 #LINE미니앱 #Yahoo노선정보 #여행꿀팁",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#일본교통",
+          "#일본열차",
+          "#지연정보",
+          "#운휴정보",
+          "#LINE",
+          "#Yahoo",
+          "#여행정보",
+          "#일본자유여행",
+          "#일본스타그램",
+          "#여행필수",
+          "#일본여행준비",
+          "#스마트여행",
+          "#해외여행"
+        ],
+        "alt_texts": [
+          "LINE 앱 화면에서 'Yahoo! 노선 정보' 미니 앱을 실행하는 모습",
+          "Yahoo! 노선 정보 앱의 지도 화면에 열차 지연/운휴 정보가 표시된 모습",
+          "일본 전국 철도 노선망이 표시된 지도 이미지",
+          "LINE 앱 홈 화면에서 검색창에 'Yahoo! 노선 정보'를 입력하는 모습",
+          "여행자가 스마트폰으로 LINE 앱을 보며 안심하는 모습"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본을 처음 방문하거나 대중교통 이용이 잦은 한국인 여행자 / 최적 게시 시간: 오후 6시~8시 (여행 계획 세우는 시간) / 기대 반응: 정보 저장, 공유, 댓글 문의 / 이 콘텐츠의 강점: 실생활에 바로 적용 가능한 매우 구체적이고 유용한 정보",
+      "image": {
+        "keyword": "japan train delay map line app",
+        "unsplash_url": "https://unsplash.com/s/photos/japan-train-delay-map-line-app",
+        "pexels_url": "https://www.pexels.com/search/japan%20train%20delay%20map%20line%20app/"
+      }
+    },
+    {
+      "id": "plan_44c544d5",
+      "created_at": "2026-12-16T10:12:22.238478",
+      "category": "event",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "「ダッフィー＆フレンズのハートバウンド・リボン」新作グッズ全部見せます！　バッグチャームなど全20種類",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2165394.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "디즈니씨 한정! 다 وفي＆프렌즈 신상 굿즈 20종 출시 임박! 💖"
+      },
+      "content": {
+        "thumbnail_title": "디즈니씨 💖신상 굿즈 20종!",
+        "cards": [
+          {
+            "title": "이벤트 기간",
+            "content": "도쿄 디즈니씨에서 '더피&프렌즈의 하트바운드 리본' 이벤트가 2027년 1월 14일부터 3월 31일까지 열립니다. 🎀",
+            "alt_text": "도쿄 디즈니씨 이벤트 캘린더 이미지"
+          },
+          {
+            "title": "신상 굿즈 20종",
+            "content": "이번 이벤트에서는 총 20가지 종류의 새로운 더피&프렌즈 굿즈가 출시됩니다. 🧸",
+            "alt_text": "더피&프렌즈 캐릭터들이 굿즈를 들고 있는 이미지"
+          },
+          {
+            "title": "주요 상품",
+            "content": "귀여운 가방 참을 포함한 다양한 신상품들을 만나볼 수 있어요. 👜",
+            "alt_text": "다양한 더피&프렌즈 가방 참 디자인 이미지"
+          },
+          {
+            "title": "놓치지 마세요!",
+            "content": "한정 기간 동안만 판매되니, 방문 계획이 있다면 서둘러야 해요! 🏃‍♀️",
+            "alt_text": "달려가는 더피&프렌즈 캐릭터 일러스트"
+          },
+          {
+            "title": "방문 팁",
+            "content": "인기 상품은 조기 품절될 수 있으니, 오픈 시간에 맞춰 방문하거나 온라인 구매 가능 여부를 미리 확인하세요. 💻",
+            "alt_text": "디즈니씨 공식 웹사이트 캡처 화면"
+          }
+        ],
+        "caption": "✨도쿄 디즈니씨에서 특별한 이벤트가 열립니다!✨\n\n'더피&프렌즈의 하트바운드 리본' 테마로 2027년 1월 14일부터 3월 31일까지 진행되며, 무려 20가지의 신상 굿즈가 출시될 예정이에요! 💖\n\n사랑스러운 더피와 친구들의 굿즈를 놓치고 싶지 않다면, 지금 바로 여행 계획에 추가해보세요! ✈️\n\n#디즈니씨 #더피앤프렌즈 #일본여행 #도쿄여행 #한정판굿즈",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#도쿄여행",
+          "#디즈니씨",
+          "#더피앤프렌즈",
+          "#신상굿즈",
+          "#도쿄디즈니씨",
+          "#일본쇼핑",
+          "#여행정보",
+          "#2027년",
+          "#한정판",
+          "#디즈니굿즈",
+          "#여행꿀팁",
+          "#일본어트래블",
+          "#해외여행"
+        ],
+        "alt_texts": [
+          "도쿄 디즈니씨 이벤트 캘린더 이미지",
+          "더피&프렌즈 캐릭터들이 굿즈를 들고 있는 이미지",
+          "다양한 더피&프렌즈 가방 참 디자인 이미지",
+          "달려가는 더피&프렌즈 캐릭터 일러스트",
+          "디즈니씨 공식 웹사이트 캡처 화면"
+        ]
+      },
+      "marketer_analysis": "타겟: 도쿄 디즈니씨 방문 예정인 20-30대 여성 여행객 / 최적 게시 시간: 평일 오후 6-8시 / 기대 반응: 높은 관심과 공유, 이벤트 기간 및 굿즈 정보에 대한 문의 증가 / 이 콘텐츠의 강점: 디즈니 캐릭터를 활용한 높은 화제성, 구체적인 기간 및 상품 수 명시",
+      "image": {
+        "keyword": "Tokyo DisneySea Duffy and Friends Heartbound Ribbon new merchandise",
+        "unsplash_url": "https://unsplash.com/s/photos/Tokyo-DisneySea-Duffy-and-Friends-Heartbound-Ribbon-new-merchandise",
+        "pexels_url": "https://www.pexels.com/search/Tokyo%20DisneySea%20Duffy%20and%20Friends%20Heartbound%20Ribbon%20new%20merchandise/"
+      }
+    },
     {
       "id": "plan_cde5bc5e",
       "created_at": "2026-12-15T19:24:48.662138",
@@ -923,160 +1077,6 @@
         "keyword": "snoopy, afternoon tea living, collaboration goods, new release, 2027, japan shopping",
         "unsplash_url": "https://unsplash.com/s/photos/snoopy,-afternoon-tea-living,-collaboration-goods,-new-release,-2027,-japan-shopping",
         "pexels_url": "https://www.pexels.com/search/snoopy,%20afternoon%20tea%20living,%20collaboration%20goods,%20new%20release,%202027,%20japan%20shopping/"
-      }
-    },
-    {
-      "id": "plan_fbbf30c1",
-      "created_at": "2026-12-12T14:39:28.195028",
-      "category": "transport",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "HISと大韓航空、業務協力で覚書締結　日本19空港からソウル/仁川経由で世界103都市へ",
-        "url": "https://www.traicy.com/posts/20261212395965/",
-        "date": "Sat, 12 Dec 2026 09:15:21 +0000"
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "대한항공과 HIS의 협력으로 일본 19개 공항에서 출발해 서울/인천 경유, 전 세계 103개 도시로 가는 노선이 확대됩니다!"
-      },
-      "content": {
-        "thumbnail_title": "✈️일본 출발, 103개 도시 꿀노선 OPEN!",
-        "cards": [
-          {
-            "title": "HIS & 대한항공",
-            "content": "일본 19개 공항에서 출발하는 대한항공편이 확대됩니다. 서울/인천을 경유하여 전 세계 103개 도시로 연결됩니다.",
-            "alt_text": "HIS와 대한항공 로고가 함께 있는 이미지"
-          },
-          {
-            "title": "글로벌 노선 확대",
-            "content": "이번 협력으로 일본 출발 여행객들은 더욱 다양한 글로벌 목적지로 편리하게 이동할 수 있게 되었습니다.",
-            "alt_text": "전 세계 지도 위에 연결된 노선을 보여주는 이미지"
-          },
-          {
-            "title": "인천 경유 장점",
-            "content": "인천국제공항은 최신 시설과 편리한 환승 시스템을 갖추고 있어, 장시간 비행에도 편안한 여행을 지원합니다.",
-            "alt_text": "인천국제공항의 현대적인 내부 시설 이미지"
-          },
-          {
-            "title": "여행 계획 UP!",
-            "content": "일본 여행 후 다른 나라로 이동 계획이 있다면, 이번 대한항공의 글로벌 노선 확대를 눈여겨보세요!",
-            "alt_text": "여행 계획을 세우는 사람의 모습"
-          },
-          {
-            "title": "미리 확인하세요",
-            "content": "자세한 운항 정보 및 노선은 대한항공 또는 HIS 웹사이트를 통해 확인하시는 것이 좋습니다. (12월 17일 아시아나항공 통합 예정)",
-            "alt_text": "항공권 예약 웹사이트를 보는 손"
-          }
-        ],
-        "caption": "일본 여행 후 다른 나라로 떠날 계획이신가요?✈️\n대한항공과 HIS의 업무 협력으로 일본 19개 공항에서 출발해 서울/인천 경유, 전 세계 103개 도시로 가는 노선이 확대됩니다!\n더욱 편리해진 글로벌 이동! 지금 바로 확인해보세요!👇\n#플라잉재팬 #일본여행 #대한항공 #HIS #인천공항 #글로벌노선 #여행꿀팁",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#대한항공",
-          "#HIS",
-          "#인천공항",
-          "#글로벌노선",
-          "#항공권",
-          "#여행정보",
-          "#일본출발",
-          "#해외여행",
-          "#여행꿀팁",
-          "#일본항공",
-          "#환승",
-          "#여행계획",
-          "#스카이팀"
-        ],
-        "alt_texts": [
-          "HIS와 대한항공 로고가 함께 있는 이미지",
-          "전 세계 지도 위에 연결된 노선을 보여주는 이미지",
-          "인천국제공항의 현대적인 내부 시설 이미지",
-          "여행 계획을 세우는 사람의 모습",
-          "항공권 예약 웹사이트를 보는 손"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행 후 다른 국가로 이동 계획이 있는 한국인 여행자 / 최적 게시 시간: 오후 6시 ~ 9시 / 기대 반응: 정보 공유 및 문의 증가 / 이 콘텐츠의 강점: 실질적인 항공 노선 정보와 확대 계획을 구체적인 수치와 함께 제공",
-      "image": {
-        "keyword": "Korean tourist, Japan, Incheon Airport, global flight network, airline partnership",
-        "unsplash_url": "https://unsplash.com/s/photos/Korean-tourist,-Japan,-Incheon-Airport,-global-flight-network,-airline-partnership",
-        "pexels_url": "https://www.pexels.com/search/Korean%20tourist,%20Japan,%20Incheon%20Airport,%20global%20flight%20network,%20airline%20partnership/"
-      }
-    },
-    {
-      "id": "plan_90afad1d",
-      "created_at": "2026-12-12T14:39:22.798499",
-      "category": "hotplace",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "「東横INN浅草蔵前1」リニューアルで114へ増室。コネクティングルーム導入、具おにぎり朝食も",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2163626.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "도쿄 숙소 고민 끝! 도요코인 아사쿠사쿠라마에 1, 12월 3일부터 예약 오픈! 룸 업그레이드와 특별한 조식까지 놓치지 마세요!"
-      },
-      "content": {
-        "thumbnail_title": "✨도쿄 숙소 꿀팁!✨",
-        "cards": [
-          {
-            "title": "아사쿠사쿠라마에 1",
-            "content": "도요코인 아사쿠사쿠라마에 1호점이 2027년 3월 1일 리뉴얼 오픈합니다! 룸이 114개로 증축되어 더욱 쾌적한 숙박이 가능해졌어요.",
-            "alt_text": "도요코인 아사쿠사쿠라마에 1호점 외관"
-          },
-          {
-            "title": "예약 오픈!",
-            "content": "리뉴얼에 앞서 12월 3일부터 숙박 예약이 시작됩니다! 서둘러 원하는 날짜를 선점하세요.",
-            "alt_text": "예약 가능한 달력 이미지"
-          },
-          {
-            "title": "커넥팅룸 도입",
-            "content": "이번 리뉴얼의 핵심! 여러 명이 함께 묵기 좋은 커넥팅룸이 새롭게 도입됩니다. 가족, 친구와 함께 프라이빗한 시간을 보내세요.",
-            "alt_text": "커넥팅룸 내부 이미지"
-          },
-          {
-            "title": "특별한 조식",
-            "content": "든든한 아침을 책임질 특별한 조식도 준비됩니다. 특히 具(구)가 들어간 오니기리가 제공될 예정이에요. 기대해주세요!",
-            "alt_text": "맛있는 오니기리 이미지"
-          },
-          {
-            "title": "꿀팁",
-            "content": "아사쿠사 지역은 도쿄의 전통적인 매력을 느낄 수 있는 곳으로, 주변 관광지와 접근성이 좋습니다. 도요코인 아사쿠사쿠라마에 1호점에서 편안하고 즐거운 도쿄 여행을 계획해보세요!",
-            "alt_text": "아사쿠사 센소지 이미지"
-          }
-        ],
-        "caption": "🇯🇵 도쿄 여행 숙소 고민 끝! 🇯🇵\n\n도요코인 아사쿠사쿠라마에 1호점이 2027년 3월 1일, 114개의 객실과 커넥팅룸을 갖춘 모습으로 리뉴얼 오픈합니다! 🤩\n\n✨12월 3일부터 예약 시작! ✨\n\n특별한 조식 (具 오니기리!)도 놓치지 마세요!\n\n#도쿄숙소 #도요코인 #아사쿠사 #일본여행 #도쿄여행 #숙소추천 #플라잉재팬 #도쿄숙소추천 #일본호텔 #커넥팅룸 #도쿄호텔 #여행정보 #꿀팁 #일본숙소 #여행스타그램",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#도쿄여행",
-          "#도쿄숙소",
-          "#도요코인",
-          "#아사쿠사",
-          "#숙소추천",
-          "#도쿄숙소추천",
-          "#일본호텔",
-          "#커넥팅룸",
-          "#도쿄호텔",
-          "#여행정보",
-          "#꿀팁",
-          "#일본숙소",
-          "#여행스타그램"
-        ],
-        "alt_texts": [
-          "도요코인 아사쿠사쿠라마에 1호점 외관",
-          "예약 가능한 달력 이미지",
-          "커넥팅룸 내부 이미지",
-          "맛있는 오니기리 이미지",
-          "아사쿠사 센소지 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 도쿄 숙소 정보를 찾는 한국인 여행자 / 최적 게시 시간: 평일 오후 6시 ~ 8시 / 기대 반응: 예약 문의 증가, 정보 공유 활발 / 이 콘텐츠의 강점: 구체적인 예약 오픈일, 객실 증축 및 커넥팅룸 도입 등 실질적인 정보 제공",
-      "image": {
-        "keyword": "Toyoko Inn Asakusa Kuramae 1, Tokyo hotel, connecting room, Japanese breakfast onigiri",
-        "unsplash_url": "https://unsplash.com/s/photos/Toyoko-Inn-Asakusa-Kuramae-1,-Tokyo-hotel,-connecting-room,-Japanese-breakfast-onigiri",
-        "pexels_url": "https://www.pexels.com/search/Toyoko%20Inn%20Asakusa%20Kuramae%201,%20Tokyo%20hotel,%20connecting%20room,%20Japanese%20breakfast%20onigiri/"
       }
     }
   ]
