@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-17T03:15:06.378409",
+  "last_updated": "2026-12-17T05:39:09.182562",
   "plans": [
+    {
+      "id": "plan_ed25cad7",
+      "created_at": "2026-12-17T05:39:07.182391",
+      "category": "breaking",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "小田急、新宿西口の地下通路を19日始発から切り換え。丸ノ内線・大江戸線利用者に影響",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2165308.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "도쿄 신주쿠역 이용 시 꼭 알아야 할 교통 정보!"
+      },
+      "content": {
+        "thumbnail_title": "🚨신주쿠역 지하 통로 변경!",
+        "cards": [
+          {
+            "title": "통로 변경",
+            "content": "11월 19일 첫차부터 신주쿠역 서쪽 출구 지하 통로 일부가 폐쇄되고 변경됩니다.",
+            "alt_text": "신주쿠역 서쪽 출구 지하 통로 변경 안내 이미지"
+          },
+          {
+            "title": "이용 노선",
+            "content": "마루노우치선, 오에도선을 이용하는 여행자분들은 변경된 통로를 이용해야 합니다.",
+            "alt_text": "마루노우치선, 오에도선 노선도 이미지"
+          },
+          {
+            "title": "공사 안내",
+            "content": "이는 신주쿠역 서쪽 출구 공사 진행에 따른 조치입니다.",
+            "alt_text": "신주쿠역 공사 현장 이미지"
+          },
+          {
+            "title": "주의사항",
+            "content": "변경 첫날에는 혼란이 예상되니, 평소보다 여유 있게 역에 도착하시는 것을 추천합니다.",
+            "alt_text": "신주쿠역 안내 표지판 이미지"
+          },
+          {
+            "title": "꿀팁",
+            "content": "출발 전, 이용하시는 노선의 최신 운행 정보 및 통로 변경 사항을 꼭 확인하세요!",
+            "alt_text": "스마트폰으로 열차 시간표 확인하는 모습 이미지"
+          }
+        ],
+        "caption": "✈️ 도쿄 신주쿠역 이용 예정인 분들 주목! 🚨\n\n11월 19일 첫차부터 신주쿠역 서쪽 출구 지하 통로가 변경됩니다.\n마루노우치선, 오에도선 이용 시 꼭 확인하시고, 변경된 통로를 이용해주세요!\n\n공사로 인한 변경이니, 당일에는 평소보다 여유 있게 출발하시는 것을 추천합니다. 😉\n\n#일본여행 #도쿄여행 #신주쿠역 #교통정보 #플라잉재팬 #일본교통 #신주쿠 #지하철 #여행꿀팁 #안내 #필수정보 #여행준비 #도쿄 #일본 #여행스타그램",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#도쿄여행",
+          "#신주쿠역",
+          "#교통정보",
+          "#일본교통",
+          "#신주쿠",
+          "#지하철",
+          "#여행꿀팁",
+          "#안내",
+          "#필수정보",
+          "#여행준비",
+          "#도쿄",
+          "#일본",
+          "#여행스타그램"
+        ],
+        "alt_texts": [
+          "신주쿠역 서쪽 출구 지하 통로 변경 안내 이미지",
+          "마루노우치선, 오에도선 노선도 이미지",
+          "신주쿠역 공사 현장 이미지",
+          "신주쿠역 안내 표지판 이미지",
+          "스마트폰으로 열차 시간표 확인하는 모습 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 도쿄 신주쿠역을 이용하는 한국인 여행자 / 최적 게시 시간: 평일 오전 9시~11시, 오후 6시~8시 / 기대 반응: 정보 확인 및 공유, 댓글 문의 / 이 콘텐츠의 강점: 여행 직전 필수적인 실용 정보 제공",
+      "image": {
+        "keyword": "Shinjuku Station West Exit underground passage change notice",
+        "unsplash_url": "https://unsplash.com/s/photos/Shinjuku-Station-West-Exit-underground-passage-change-notice",
+        "pexels_url": "https://www.pexels.com/search/Shinjuku%20Station%20West%20Exit%20underground%20passage%20change%20notice/"
+      }
+    },
+    {
+      "id": "plan_389db701",
+      "created_at": "2026-12-17T05:39:01.771465",
+      "category": "event",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "横浜花博、10者が見どころ一挙公開。蜷川実花テラスや自動運転バス、相棒のぬいぐるみと巡る旅も",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2165417.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "2027년 요코하마에서 열리는 대규모 꽃 박람회, 놓치지 마세요!"
+      },
+      "content": {
+        "thumbnail_title": "🌸2027 요코하마 꽃 박람회🌸",
+        "cards": [
+          {
+            "title": "행사 개요",
+            "content": "2027년, 요코하마에서 'GREEN×EXPO 2027'이 개최됩니다. 일본을 대표하는 10개 기업 및 단체가 참여하여 다채로운 볼거리를 선보일 예정입니다.",
+            "alt_text": "2027 요코하마 꽃 박람회 개최를 알리는 이미지"
+          },
+          {
+            "title": "주요 볼거리",
+            "content": "니나가와 미카 테라스, 자율 주행 버스 체험, 그리고 귀여운 인형과 함께하는 특별한 여행 등 다양한 테마 공간이 마련됩니다.",
+            "alt_text": "니나가와 미카 테라스의 화려한 꽃 장식을 보여주는 이미지"
+          },
+          {
+            "title": "참가 정보",
+            "content": "GREEN×EXPO 협찬사, 요코하마시, 카나가와현, UR 도시기구 등 여러 기관이 함께 준비하며, 최신 정보는 발표회에서 공개되었습니다.",
+            "alt_text": "행사에 참여하는 기관 로고들을 나열한 이미지"
+          },
+          {
+            "title": "미래 기술 체험",
+            "content": "자율 주행 버스 등 미래 기술을 접목한 전시와 체험 프로그램도 준비되어 있어, 색다른 경험을 선사할 것입니다.",
+            "alt_text": "자율 주행 버스 이미지"
+          },
+          {
+            "title": "여행 팁",
+            "content": "2027년 요코하마 여행을 계획 중이라면, 이 특별한 꽃 박람회를 놓치지 마세요! 자세한 일정 및 티켓 정보는 추후 공개될 예정입니다.",
+            "alt_text": "방문객들이 즐거워하는 꽃 박람회 현장 이미지"
+          }
+        ],
+        "caption": "🌸2027년, 요코하마에서 펼쳐질 놀라운 꽃의 향연!🌸\n니나가와 미카 테라스, 자율 주행 버스 체험 등 놓칠 수 없는 볼거리 가득!\n미래를 만나는 특별한 경험, 2027 요코하마 꽃 박람회에서 즐겨보세요! 💐\n\n#요코하마여행 #일본축제 #GREENEXPO2027 #꽃박람회 #여행정보 #플라잉재팬",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#요코하마",
+          "#요코하마여행",
+          "#일본축제",
+          "#GREENEXPO2027",
+          "#꽃박람회",
+          "#일본이벤트",
+          "#여행정보",
+          "#2027년여행",
+          "#일본가볼만한곳",
+          "#니나가와미카",
+          "#자율주행버스",
+          "#일본관광",
+          "#해외여행"
+        ],
+        "alt_texts": [
+          "2027 요코하마 꽃 박람회 개최를 알리는 이미지",
+          "니나가와 미카 테라스의 화려한 꽃 장식을 보여주는 이미지",
+          "행사에 참여하는 기관 로고들을 나열한 이미지",
+          "자율 주행 버스 이미지",
+          "방문객들이 즐거워하는 꽃 박람회 현장 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 2027년 일본 여행을 계획하는 한국인 여행객 / 최적 게시 시간: 저녁 8시~10시 / 기대 반응: 높은 관심과 정보 공유 / 이 콘텐츠의 강점: 미래의 대규모 이벤트를 선제적으로 알려주는 정보성",
+      "image": {
+        "keyword": "Yokohama Flower Expo 2027, Mika Ninagawa Terrace, Autonomous Bus, Japan Travel Event",
+        "unsplash_url": "https://unsplash.com/s/photos/Yokohama-Flower-Expo-2027,-Mika-Ninagawa-Terrace,-Autonomous-Bus,-Japan-Travel-Event",
+        "pexels_url": "https://www.pexels.com/search/Yokohama%20Flower%20Expo%202027,%20Mika%20Ninagawa%20Terrace,%20Autonomous%20Bus,%20Japan%20Travel%20Event/"
+      }
+    },
     {
       "id": "plan_1aee0d9f",
       "created_at": "2026-12-17T03:15:04.378189",
@@ -923,160 +1077,6 @@
         "keyword": "ANA Boeing 777-300, airport event, last flight, Japan travel, airplane",
         "unsplash_url": "https://unsplash.com/s/photos/ANA-Boeing-777-300,-airport-event,-last-flight,-Japan-travel,-airplane",
         "pexels_url": "https://www.pexels.com/search/ANA%20Boeing%20777-300,%20airport%20event,%20last%20flight,%20Japan%20travel,%20airplane/"
-      }
-    },
-    {
-      "id": "plan_ef26279a",
-      "created_at": "2026-12-14T10:44:24.574223",
-      "category": "tips",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "みせるモバイル定期券、3月13日開始。ICOCAアプリで発行、エリア内はタッチ・エリア外は“見せて”通過",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2164528.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 철도 이용 시 편의성이 더욱 높아질 새로운 모바일 정기권 출시 소식!"
-      },
-      "content": {
-        "thumbnail_title": "JR 모바일 정기권 3/13 출시! 📱",
-        "cards": [
-          {
-            "title": "모바일 정기권",
-            "content": "2027년 3월 13일부터 JR 서일본, JR 도카이, JR 시코쿠 3개사에서 '보여주는 모바일 정기권'이 시작됩니다. ICOCA 앱으로 발행 가능하며, 이용 구간에 따라 스마트폰을 제시하거나 터치하는 방식으로 통과할 수 있습니다.",
-            "alt_text": "일본 JR 열차 내부 모습"
-          },
-          {
-            "title": "이용 방법",
-            "content": "기존 실물 정기권 대신 스마트폰 앱을 통해 편리하게 이용할 수 있습니다. 특히, 구간 내에서는 터치, 구간 외에서는 앱 화면을 보여주는 방식으로 통과가 가능해 더욱 간편해집니다.",
-            "alt_text": "스마트폰으로 ICOCA 앱을 사용하는 모습"
-          },
-          {
-            "title": "발행 및 시작일",
-            "content": "ICOCA 앱에서 발행되며, 2027년 3월 13일부터 이용 가능합니다. 일본 철도 이용객들에게 큰 변화를 가져올 것으로 기대됩니다.",
-            "alt_text": "ICOCA 앱 로고"
-          },
-          {
-            "title": "미래 철도 이용",
-            "content": "스마트폰 기반의 모바일 정기권 도입은 일본 철도 이용의 편리성을 한 단계 높일 것입니다. 앞으로 더욱 다양한 서비스가 기대됩니다.",
-            "alt_text": "일본 기차역 플랫폼"
-          },
-          {
-            "title": "이용 팁",
-            "content": "출시 초기에는 혼란이 있을 수 있으니, 미리 앱 사용법과 구간별 통과 방법을 숙지해두는 것이 좋습니다. 여행 전 JR 공식 홈페이지에서 최신 정보를 확인하세요!",
-            "alt_text": "열차 안에서 스마트폰을 보는 여행객"
-          }
-        ],
-        "caption": "일본 여행 필수템! 🚄 JR 모바일 정기권이 2027년 3월 13일부터 시작됩니다! ICOCA 앱으로 편리하게 발급받고, 스마트폰만 제시하면 OK! 🤩 일본 열차 이용이 더욱 스마트해질 거예요. #일본여행 #JR #모바일정기권 #ICOCA",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#일본기차",
-          "#JR서일본",
-          "#JR도카이",
-          "#JR시코쿠",
-          "#ICOCA",
-          "#모바일정기권",
-          "#일본철도",
-          "#여행꿀팁",
-          "#일본교통",
-          "#해외여행",
-          "#여행정보",
-          "#2027년",
-          "#스마트여행"
-        ],
-        "alt_texts": [
-          "일본 JR 열차 내부 모습",
-          "스마트폰으로 ICOCA 앱을 사용하는 모습",
-          "ICOCA 앱 로고",
-          "일본 기차역 플랫폼",
-          "열차 안에서 스마트폰을 보는 여행객"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 철도 이용 예정인 한국인 여행자 / 최적 게시 시간: 오후 7시 ~ 9시 (퇴근 후 정보 탐색 시간) / 기대 반응: 정보 공유 및 문의 증가 / 이 콘텐츠의 강점: 일본 철도 이용의 편의성을 높이는 구체적인 정보 제공",
-      "image": {
-        "keyword": "Japan train, mobile ticket, ICOCA app, JR West, JR Central, JR Shikoku",
-        "unsplash_url": "https://unsplash.com/s/photos/Japan-train,-mobile-ticket,-ICOCA-app,-JR-West,-JR-Central,-JR-Shikoku",
-        "pexels_url": "https://www.pexels.com/search/Japan%20train,%20mobile%20ticket,%20ICOCA%20app,%20JR%20West,%20JR%20Central,%20JR%20Shikoku/"
-      }
-    },
-    {
-      "id": "plan_162f697c",
-      "created_at": "2026-12-14T10:44:19.233440",
-      "category": "tips",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "ANAの燃油サーチャージ、1～2月発券分を値上げでハワイ片道4万円台に。3月発券分は単月で算定",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2164673.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 여행 경비 절약 꿀팁!"
-      },
-      "content": {
-        "thumbnail_title": "✈️ANA 유류할증료 인상!",
-        "cards": [
-          {
-            "title": "유류할증료 인상",
-            "content": "ANA 항공, 2027년 1월 1일부터 2월 28일까지 발권되는 항공권에 대해 유류할증료를 인상합니다. 하와이 왕복 기준 최대 4만원 이상 오를 예정입니다.",
-            "alt_text": "ANA 항공 로고와 함께 유류할증료 인상 관련 그래픽"
-          },
-          {
-            "title": "인상 시기",
-            "content": "이번 유류할증료 인상은 2027년 1월 1일부터 2월 28일까지 발권하는 항공권에 적용됩니다. 3월 발권분부터는 월별로 산정됩니다.",
-            "alt_text": "달력 이미지와 함께 1월, 2월, 3월 날짜 표시"
-          },
-          {
-            "title": "영향 받는 노선",
-            "content": "일본 출발/도착 노선 포함, ANA가 운항하는 모든 노선에 영향을 미칠 수 있습니다. 특히 장거리 노선에서 인상폭이 클 수 있습니다.",
-            "alt_text": "세계 지도 위에 일본과 주변 국가 표시"
-          },
-          {
-            "title": "사전 발권 유리",
-            "content": "인상 전에 미리 발권하면 항공권 비용을 절약할 수 있습니다. 일본 여행 계획이 있다면 서둘러 예약하는 것이 좋습니다.",
-            "alt_text": "비행기 티켓 이미지와 함께 'SAVE MONEY' 문구"
-          },
-          {
-            "title": "확인 필수!",
-            "content": "정확한 유류할증료 금액은 ANA 공식 홈페이지나 예약 시점에서 반드시 확인하세요. 여행 시점에 따라 변동될 수 있습니다.",
-            "alt_text": "돋보기 아이콘과 함께 'CHECK NOW' 버튼"
-          }
-        ],
-        "caption": "✈️ ANA 항공 유류할증료 인상 예정! ✈️\n\n일본 여행 계획 중이신가요? ANA 항공의 유류할증료가 2027년 1월 1일부터 인상됩니다. 😭\n\n✅ 인상 기간: 2027년 1월 1일 ~ 2월 28일 발권분\n✅ 영향: 일본 포함 전 노선, 장거리 노선 인상폭 클 수 있음\n\n미리 발권하면 비용 절약 가능! 지금 바로 ANA 홈페이지에서 확인하고 알뜰하게 일본 여행 준비하세요! 😉\n\n#일본여행 #ANA항공 #유류할증료 #항공권 #여행정보 #일본 #여행준비 #항공권예약 #꿀팁 #가성비여행 #여행스타그램 #플라잉재팬 #해외여행 #여행꿀팁 #여행계획",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#ANA항공",
-          "#유류할증료",
-          "#항공권",
-          "#일본",
-          "#여행준비",
-          "#항공권예약",
-          "#여행꿀팁",
-          "#가성비여행",
-          "#여행스타그램",
-          "#해외여행",
-          "#여행계획",
-          "#항공정보",
-          "#일본항공"
-        ],
-        "alt_texts": [
-          "ANA 항공 로고와 함께 유류할증료 인상 관련 그래픽",
-          "달력 이미지와 함께 1월, 2월, 3월 날짜 표시",
-          "세계 지도 위에 일본과 주변 국가 표시",
-          "비행기 티켓 이미지와 함께 'SAVE MONEY' 문구",
-          "돋보기 아이콘과 함께 'CHECK NOW' 버튼"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중인 한국인 여행자 / 최적 게시 시간: 평일 저녁 7-9시, 주말 오후 2-4시 / 기대 반응: 항공권 비용 절약에 대한 관심, 사전 예약 촉구 / 이 콘텐츠의 강점: 일본 여행 시 직접적으로 체감할 수 있는 비용 관련 정보, 구체적인 수치 및 날짜 제시",
-      "image": {
-        "keyword": "ANA airline fuel surcharge increase Japan travel",
-        "unsplash_url": "https://unsplash.com/s/photos/ANA-airline-fuel-surcharge-increase-Japan-travel",
-        "pexels_url": "https://www.pexels.com/search/ANA%20airline%20fuel%20surcharge%20increase%20Japan%20travel/"
       }
     }
   ]
