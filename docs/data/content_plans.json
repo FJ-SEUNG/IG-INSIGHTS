@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-16T11:40:31.370731",
+  "last_updated": "2026-12-17T03:15:06.378409",
   "plans": [
+    {
+      "id": "plan_1aee0d9f",
+      "created_at": "2026-12-17T03:15:04.378189",
+      "category": "tips",
+      "priority": "medium",
+      "status": "new",
+      "source": {
+        "title": "ゼンリン×スヌーピー「47都道府県ピンバッジ」本日発売！　ピーナッツが日本列島を旅するTシャツ＆トートバッグも登場",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2165453.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "중",
+        "appeal": "일본 전역을 담은 스누피 굿즈, 여행 기념품으로 딱!"
+      },
+      "content": {
+        "thumbnail_title": "✈️스누피가 일본 여행! 🗺️",
+        "cards": [
+          {
+            "title": "핀배지 출시!",
+            "content": "젠린과 스누피가 협업한 '47都道府県 핀배지' 12월 17일 온라인 발매, 12월 20일 매장 판매 시작!",
+            "alt_text": "일본 47개 지역을 담은 스누피 핀배지 이미지"
+          },
+          {
+            "title": "T셔츠 & 토트백",
+            "content": "일본 열도를 여행하는 스누피 디자인의 티셔츠와 토트백도 함께 출시되어 여행 기념품으로 제격입니다.",
+            "alt_text": "스누피가 일본 여행하는 디자인의 티셔츠와 토트백 이미지"
+          },
+          {
+            "title": "지도 테마 굿즈",
+            "content": "지도 디자인 문구 및 잡화 브랜드 'Map Design GALLERY'와 'PEANUTS'의 두 번째 콜라보레이션입니다.",
+            "alt_text": "지도 디자인과 스누피가 결합된 굿즈 이미지"
+          },
+          {
+            "title": "여행 기념품",
+            "content": "일본 각 지역의 개성이 담긴 핀배지와 스누피 굿즈는 특별한 여행 추억을 간직하기에 좋습니다.",
+            "alt_text": "일본 각 지역의 랜드마크가 그려진 스누피 굿즈 이미지"
+          },
+          {
+            "title": "구매 팁",
+            "content": "인기 상품은 조기 품절될 수 있으니, 관심 있다면 발매일에 맞춰 공식 온라인 스토어를 확인하는 것을 추천합니다.",
+            "alt_text": "온라인 스토어에서 굿즈를 구매하는 손 이미지"
+          }
+        ],
+        "caption": "✈️ 스누피와 함께 떠나는 일본 여행! 🗺️\n젠린과 스누피가 만난 '47都道府県 핀배지'와 스누피 디자인의 티셔츠, 토트백이 출시되었어요!\n일본 전역을 담은 특별한 굿즈로 여행의 추억을 기념해보세요!\n\n📍 12월 17일 온라인 발매, 12월 20일 매장 판매 시작!\n\n#스누피굿즈 #일본여행기념품 #여행선물 #플라잉재팬",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#스누피",
+          "#일본굿즈",
+          "#여행기념품",
+          "#일본쇼핑",
+          "#도쿄여행",
+          "#오사카여행",
+          "#후쿠오카여행",
+          "#삿포로여행",
+          "#여행선물",
+          "#한정판",
+          "#일본직구",
+          "#스누피콜라보",
+          "#여행스타그램"
+        ],
+        "alt_texts": [
+          "일본 47개 지역을 담은 스누피 핀배지 이미지",
+          "스누피가 일본 여행하는 디자인의 티셔츠와 토트백 이미지",
+          "지도 디자인과 스누피가 결합된 굿즈 이미지",
+          "일본 각 지역의 랜드마크가 그려진 스누피 굿즈 이미지",
+          "온라인 스토어에서 굿즈를 구매하는 손 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행을 계획 중인 20-40대 한국인 / 최적 게시 시간: 오후 7-9시 / 기대 반응: 높은 관심과 구매 문의 / 이 콘텐츠의 강점: 귀여운 스누피 캐릭터와 일본 전역을 담은 희소성 있는 굿즈 정보",
+      "image": {
+        "keyword": "Snoopy Japan prefecture pin badge, Snoopy t-shirt Japan travel, Snoopy tote bag Japan souvenir",
+        "unsplash_url": "https://unsplash.com/s/photos/Snoopy-Japan-prefecture-pin-badge,-Snoopy-t-shirt-Japan-travel,-Snoopy-tote-bag-Japan-souvenir",
+        "pexels_url": "https://www.pexels.com/search/Snoopy%20Japan%20prefecture%20pin%20badge,%20Snoopy%20t-shirt%20Japan%20travel,%20Snoopy%20tote%20bag%20Japan%20souvenir/"
+      }
+    },
+    {
+      "id": "plan_12c19f09",
+      "created_at": "2026-12-17T03:14:59.516586",
+      "category": "hotplace",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "JR、連続5日間乗り放題「大人の休日倶楽部パス」第3回は明日発売。東京～新青森往復のみでも1万4400円お得",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2165474.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "JR 동일본, 5일 무제한 탑승 가능한 '대인의 휴일 클럽 패스' 3차 발매!"
+      },
+      "content": {
+        "thumbnail_title": "JR 5일 무제한 패스 🚄",
+        "cards": [
+          {
+            "title": "패스 정보",
+            "content": "JR 동일본에서 '대인의 휴일 클럽 패스' 2026년도 제3차 판매를 12월 18일에 시작합니다. 이 패스는 5일간 JR 동일본 노선을 무제한으로 이용할 수 있습니다.",
+            "alt_text": "JR 동일본 열차 티켓 이미지"
+          },
+          {
+            "title": "이용 기간",
+            "content": "패스 이용 가능 기간은 2027년 1월 18일부터 1월 30일까지입니다. 여행 계획을 미리 세우고 이 기간에 맞춰 이용하세요.",
+            "alt_text": "달력에 표시된 날짜 이미지"
+          },
+          {
+            "title": "가격 혜택",
+            "content": "예시로 도쿄에서 신아오모리 왕복만 해도 14,400엔을 절약할 수 있습니다. 여러 지역을 5일 동안 알차게 여행할 수 있는 기회입니다.",
+            "alt_text": "돈이 쌓여있는 이미지"
+          },
+          {
+            "title": "대상",
+            "content": "이 패스는 '대인의 휴일 클럽' 회원만을 대상으로 합니다. 회원 가입 후 패스 구매가 가능합니다.",
+            "alt_text": "여권을 들고 있는 사람 이미지"
+          },
+          {
+            "title": "활용 팁",
+            "content": "5일간의 자유로운 여행을 계획할 수 있으니, 도호쿠 지역의 겨울 명소들을 묶어서 여행하는 것을 추천합니다. 겨울 축제 시즌에 맞춰 이용하면 더욱 알차게 즐길 수 있습니다.",
+            "alt_text": "겨울 눈 풍경 이미지"
+          }
+        ],
+        "caption": "JR 동일본에서 준비한 역대급 혜택! 🚄 5일 무제한 탑승 가능한 '대인의 휴일 클럽 패스' 3차 판매가 12월 18일에 시작됩니다! ❄️ 2027년 1월 18일 ~ 1월 30일 이용 가능하며, 도쿄-신아오모리 왕복만으로도 14,400엔 절약! 💰 '대인의 휴일 클럽' 회원이라면 놓치지 마세요! 지금 바로 겨울 여행 계획 세우고 알찬 혜택 누리세요! ☃️ #일본여행 #JR패스 #대인의휴일클럽패스 #도호쿠여행 #일본교통 #플라잉재팬 #겨울여행 #JR동일본 #여행정보 #일본알뜰여행 #여행꿀팁 #일본자유여행 #패스할인 #나만의여행 #여행스타그램",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#JR패스",
+          "#대인의휴일클럽패스",
+          "#도호쿠여행",
+          "#일본교통",
+          "#겨울여행",
+          "#JR동일본",
+          "#여행정보",
+          "#일본알뜰여행",
+          "#여행꿀팁",
+          "#일본자유여행",
+          "#패스할인",
+          "#나만의여행",
+          "#여행스타그램"
+        ],
+        "alt_texts": [
+          "JR 동일본 열차 티켓 이미지",
+          "달력에 표시된 날짜 이미지",
+          "돈이 쌓여있는 이미지",
+          "여권을 들고 있는 사람 이미지",
+          "겨울 눈 풍경 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행을 계획 중인 50대 이상 한국인 여행자 / 최적 게시 시간: 오후 8시 / 기대 반응: 패스 구매 및 정보 공유 활발 / 이 콘텐츠의 강점: 구체적인 할인 금액 제시로 높은 관심 유도",
+      "image": {
+        "keyword": "JR East train pass, winter festival Japan, travel savings",
+        "unsplash_url": "https://unsplash.com/s/photos/JR-East-train-pass,-winter-festival-Japan,-travel-savings",
+        "pexels_url": "https://www.pexels.com/search/JR%20East%20train%20pass,%20winter%20festival%20Japan,%20travel%20savings/"
+      }
+    },
     {
       "id": "plan_750392a4",
       "created_at": "2026-12-16T11:40:29.370534",
@@ -923,160 +1077,6 @@
         "keyword": "ANA airline fuel surcharge increase Japan travel",
         "unsplash_url": "https://unsplash.com/s/photos/ANA-airline-fuel-surcharge-increase-Japan-travel",
         "pexels_url": "https://www.pexels.com/search/ANA%20airline%20fuel%20surcharge%20increase%20Japan%20travel/"
-      }
-    },
-    {
-      "id": "plan_ec84a399",
-      "created_at": "2026-12-13T13:12:43.607286",
-      "category": "hotplace",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "銀座コージーコーナー、クリスマスケーキ18品が店頭発売。サンタやトナカイのプチデコに定番苺サンドショートも",
-        "url": "https://gourmet.watch.impress.co.jp/docs/news/2162938.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "달콤한 크리스마스, 일본에서 미리 준비하세요! 🎄🍰"
-      },
-      "content": {
-        "thumbnail_title": "긴자 코지코너 🎅 크리스마스 케이크 🍰",
-        "cards": [
-          {
-            "title": "크리스마스 케이크 18종",
-            "content": "긴자 코지코너에서 2026년 크리스마스 케이크 18종을 출시합니다. 전국 생크림 케이크 취급점에서 12월 19일부터 판매 시작하며, 일부 품목은 이미 판매 중입니다.",
-            "alt_text": "다양한 크리스마스 케이크들이 진열된 모습"
-          },
-          {
-            "title": "산타 & 토끼 디자인",
-            "content": "이번 크리스마스 케이크 라인업에는 귀여운 산타클로스와 토끼 모양의 미니 데코레이션 케이크들이 포함되어 있습니다. 아이들은 물론 어른들의 눈길도 사로잡을 디자인입니다.",
-            "alt_text": "산타클로스와 토끼 모양의 귀여운 미니 케이크"
-          },
-          {
-            "title": "스테디셀러 딸기 쇼트",
-            "content": "꾸준히 사랑받는 스테디셀러 메뉴인 딸기 샌드 쇼트 케이크도 이번 크리스마스 시즌에도 만나볼 수 있습니다. 신선한 생크림과 달콤한 딸기의 조화가 일품입니다.",
-            "alt_text": "클래식한 디자인의 딸기 샌드 쇼트 케이크"
-          },
-          {
-            "title": "전국 매장 판매",
-            "content": "일본 전국 생크림 케이크 취급점에서 구매 가능합니다. 여행 중이라면 방문 예정 도시의 매장 정보를 미리 확인해보세요. 12월 19일 출시 예정입니다.",
-            "alt_text": "일본 지도 위에 여러 도시의 매장 위치를 표시한 이미지"
-          },
-          {
-            "title": "미리 예약하세요!",
-            "content": "인기 있는 케이크는 조기 품절될 수 있으니, 원하는 케이크가 있다면 출시일 이후 바로 방문하거나 사전 예약 가능 여부를 확인하는 것이 좋습니다. 12월 19일 출시!",
-            "alt_text": "예약 주문을 받고 있는 베이커리 직원의 모습"
-          }
-        ],
-        "caption": "일본 여행 중이라면 놓칠 수 없는 달콤한 소식! 🎄 긴자 코지코너에서 2026년 크리스마스 케이크 18종을 12월 19일부터 전국 매장에서 판매합니다. 🎅 산타 & 토끼 디자인부터 스테디셀러 딸기 쇼트까지! 🍰 사랑하는 사람들과 함께 특별한 크리스마스를 준비해보세요. ✨\n\n#일본여행 #긴자코지코너 #크리스마스케이크 #일본디저트 #여행꿀팁 #플라잉재팬",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#긴자코지코너",
-          "#크리스마스케이크",
-          "#일본디저트",
-          "#일본크리스마스",
-          "#여행정보",
-          "#일본쇼핑",
-          "#일본맛집",
-          "#도쿄여행",
-          "#오사카여행",
-          "#겨울여행",
-          "#연말여행",
-          "#디저트스타그램",
-          "#여행스타그램"
-        ],
-        "alt_texts": [
-          "다양한 크리스마스 케이크들이 진열된 모습",
-          "산타클로스와 토끼 모양의 귀여운 미니 케이크",
-          "클래식한 디자인의 딸기 샌드 쇼트 케이크",
-          "일본 지도 위에 여러 도시의 매장 위치를 표시한 이미지",
-          "예약 주문을 받고 있는 베이커리 직원의 모습"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중인 20-40대 한국인 / 최적 게시 시간: 오후 5-7시 / 기대 반응: 케이크 비주얼에 대한 감탄, 구매 의사 표현, 여행 계획 문의 / 이 콘텐츠의 강점: 시즌성 있는 정보, 귀여운 비주얼, 실질적인 구매 정보 제공",
-      "image": {
-        "keyword": "Christmas cake, Ginza Cozy Corner, Japanese bakery, festive treats, holiday season",
-        "unsplash_url": "https://unsplash.com/s/photos/Christmas-cake,-Ginza-Cozy-Corner,-Japanese-bakery,-festive-treats,-holiday-season",
-        "pexels_url": "https://www.pexels.com/search/Christmas%20cake,%20Ginza%20Cozy%20Corner,%20Japanese%20bakery,%20festive%20treats,%20holiday%20season/"
-      }
-    },
-    {
-      "id": "plan_f82d3a48",
-      "created_at": "2026-12-13T13:11:44.990060",
-      "category": "transport",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "特急「成田エクスプレス」、成田空港発全列車を新宿駅行きに　2027年3月13日ダイヤ改正",
-        "url": "https://www.traicy.com/posts/20261213396083/",
-        "date": "Sun, 13 Dec 2026 07:40:26 +0000"
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "나리타 공항에서 신주쿠까지 직통! 나리타 익스프레스 변경 정보 놓치지 마세요!"
-      },
-      "content": {
-        "thumbnail_title": "🚄나리타 익스프레스, 신주쿠 직통!",
-        "cards": [
-          {
-            "title": "운행 변경",
-            "content": "2027년 3월 13일부터 나리타 익스프레스 모든 열차가 신주쿠역까지 직통 운행합니다.",
-            "alt_text": "나리타 익스프레스 열차 이미지"
-          },
-          {
-            "title": "증편 열차",
-            "content": "새롭게 '나리타 익스프레스 42호'가 도쿄~신주쿠 구간에 증편됩니다. 12량 편성으로 운행됩니다.",
-            "alt_text": "나리타 익스프레스 42호 열차 노선도"
-          },
-          {
-            "title": "도쿄역 분리",
-            "content": "도쿄역에서 열차가 분리되어, 일부는 오오후나 방면으로, 일부는 신주쿠 방면으로 운행될 예정입니다.",
-            "alt_text": "도쿄역에서 열차 분리되는 모습 상상 이미지"
-          },
-          {
-            "title": "이용 편의 증대",
-            "content": "나리타 공항에서 신주쿠까지 환승 없이 한 번에 이동 가능하여 여행객의 편의가 크게 증대될 것으로 기대됩니다.",
-            "alt_text": "나리타 공항에서 신주쿠까지 가는 경로 이미지"
-          },
-          {
-            "title": "미리 확인!",
-            "content": "2027년 3월 13일 이후 일본 여행 계획 시, 변경된 나리타 익스프레스 운행 정보를 꼭 확인하세요!",
-            "alt_text": "달력에 2027년 3월 13일 표시 이미지"
-          }
-        ],
-        "caption": "✨나리타 공항에서 신주쿠까지 더욱 편리해진다!✨\n\n2027년 3월 13일부터 나리타 익스프레스가 전 열차 신주쿠역까지 직통 운행으로 변경됩니다!\n\n여행의 시작과 끝, 나리타 공항 이동이 더욱 쉬워질 예정이니, 변경된 운행 정보를 미리 확인하고 알찬 일본 여행 계획 세우세요! ✈️",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#나리타공항",
-          "#나리타익스프레스",
-          "#신주쿠",
-          "#일본교통",
-          "#교통정보",
-          "#일본여행정보",
-          "#여행꿀팁",
-          "#일본",
-          "#도쿄",
-          "#2027년",
-          "#열차",
-          "#직통",
-          "#여행준비"
-        ],
-        "alt_texts": [
-          "나리타 익스프레스 열차 이미지",
-          "나리타 익스프레스 42호 열차 노선도",
-          "도쿄역에서 열차 분리되는 모습 상상 이미지",
-          "나리타 공항에서 신주쿠까지 가는 경로 이미지",
-          "달력에 2027년 3월 13일 표시 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행 예정인 한국인 / 최적 게시 시간: 오후 8시~10시 (여행 계획 세우는 시간) / 기대 반응: 정보 습득 및 공유, 여행 계획 수정 / 이 콘텐츠의 강점: 구체적인 날짜와 변경 내용 명시로 실질적인 도움 제공",
-      "image": {
-        "keyword": "Narita Express, Shinjuku, Tokyo, Japan train, Airport transfer",
-        "unsplash_url": "https://unsplash.com/s/photos/Narita-Express,-Shinjuku,-Tokyo,-Japan-train,-Airport-transfer",
-        "pexels_url": "https://www.pexels.com/search/Narita%20Express,%20Shinjuku,%20Tokyo,%20Japan%20train,%20Airport%20transfer/"
       }
     }
   ]
