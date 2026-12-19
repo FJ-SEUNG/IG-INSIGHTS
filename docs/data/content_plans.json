@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-18T05:03:09.434748",
+  "last_updated": "2026-12-19T02:10:07.704324",
   "plans": [
+    {
+      "id": "plan_b0b463df",
+      "created_at": "2026-12-19T02:10:05.704141",
+      "category": "hotplace",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "スヌーピータウンショップ 東京駅店がリニューアル。駅長姿をデザインした限定アイテムなど",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2166056.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "도쿄역에서만 만날 수 있는 특별한 스누피 굿즈!"
+      },
+      "content": {
+        "thumbnail_title": "✨도쿄역 스누피 타운 리뉴얼!✨",
+        "cards": [
+          {
+            "title": "도쿄역 스누피 타운",
+            "content": "12월 4일, 도쿄역 캐릭터 스트리트 내 '스누피 타운샵 도쿄역점'이 새롭게 리뉴얼 오픈했어요! 기존 매장보다 넓어진 공간에서 만나요.",
+            "alt_text": "새롭게 단장한 스누피 타운샵 도쿄역점 외관"
+          },
+          {
+            "title": "한정판 굿즈!",
+            "content": "이번 리뉴얼을 기념해, 역장 유니폼을 입은 스누피 한정판 아이템들이 출시되었어요! 🐻‍✈️ 특별한 기념품으로 딱이에요.",
+            "alt_text": "역장 유니폼을 입은 스누피 한정판 굿즈 이미지"
+          },
+          {
+            "title": "다양한 스누피 상품",
+            "content": "귀여운 스누피 인형, 문구류, 생활용품 등 다양한 스누피 관련 상품들을 만나볼 수 있답니다. 📚",
+            "alt_text": "스누피 타운샵 내부의 다양한 상품 진열 모습"
+          },
+          {
+            "title": "도쿄역 방문 시 필수 코스",
+            "content": "일본 여행 중 도쿄역에 들른다면, 이곳은 꼭 방문해야 할 스팟! 📍 스누피 팬이라면 놓치지 마세요.",
+            "alt_text": "도쿄역 내 캐릭터 스트리트 안내 표지판"
+          },
+          {
+            "title": "방문 팁",
+            "content": "인기 상품은 조기 품절될 수 있으니, 원하는 상품이 있다면 오픈 시간에 맞춰 방문하는 것을 추천드려요! 🏃‍♀️",
+            "alt_text": "매장 앞에서 줄 서 있는 사람들의 모습 (예시)"
+          }
+        ],
+        "caption": "💖 스누피 팬들 주목! 💖 도쿄역 스누피 타운샵이 12월 4일 새롭게 리뉴얼 오픈했어요! 🐻‍✈️ 역장 스누피 한정판 굿즈는 물론, 더욱 넓어진 공간에서 다양한 스누피 상품들을 만나볼 수 있답니다. 도쿄 여행 필수 코스로 찜콩! 📍\n\n#일본여행 #도쿄여행 #스누피 #스누피타운 #도쿄역 #캐릭터굿즈 #한정판 #일본쇼핑 #도쿄핫플 #플라잉재팬 #여행정보 #일본쇼핑리스트 #도쿄쇼핑 #스누피그램 #여행스타그램",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#도쿄여행",
+          "#스누피",
+          "#스누피타운",
+          "#도쿄역",
+          "#캐릭터굿즈",
+          "#한정판",
+          "#일본쇼핑",
+          "#도쿄핫플",
+          "#여행정보",
+          "#일본쇼핑리스트",
+          "#도쿄쇼핑",
+          "#스누피그램",
+          "#여행스타그램"
+        ],
+        "alt_texts": [
+          "새롭게 단장한 스누피 타운샵 도쿄역점 외관",
+          "역장 유니폼을 입은 스누피 한정판 굿즈 이미지",
+          "스누피 타운샵 내부의 다양한 상품 진열 모습",
+          "도쿄역 내 캐릭터 스트리트 안내 표지판",
+          "매장 앞에서 줄 서 있는 사람들의 모습 (예시)"
+        ]
+      },
+      "marketer_analysis": "타겟: 스누피 팬, 캐릭터 굿즈 관심 있는 한국인 여행객 / 최적 게시 시간: 평일 오후 1시 ~ 3시 / 기대 반응: 스누피 굿즈 정보에 대한 높은 관심 및 공유 / 이 콘텐츠의 강점: 도쿄역에서만 구매 가능한 희소성 있는 한정판 굿즈 정보 제공",
+      "image": {
+        "keyword": "Snoopy Town Tokyo Station new store limited edition merchandise",
+        "unsplash_url": "https://unsplash.com/s/photos/Snoopy-Town-Tokyo-Station-new-store-limited-edition-merchandise",
+        "pexels_url": "https://www.pexels.com/search/Snoopy%20Town%20Tokyo%20Station%20new%20store%20limited%20edition%20merchandise/"
+      }
+    },
+    {
+      "id": "plan_8fb757a9",
+      "created_at": "2026-12-19T02:09:59.903108",
+      "category": "hotplace",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "セブンで発売「ハローキティ」リップチャーム＆コスメポーチ。クラシカルなチェック柄で登場、ズボラに優しいブリルミー第6弾コラボ",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2166220.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 편의점 신상 굿즈, 귀여운 산리오 캐릭터와 함께라면 쇼핑이 즐거워져요!"
+      },
+      "content": {
+        "thumbnail_title": "💖세븐일레븐X산리오💖 신상 굿즈!",
+        "cards": [
+          {
+            "title": "콜라보 신상",
+            "content": "일본 세븐일레븐에서 'BRILMY'와 '헬로키티'의 세 번째 협업 신상 굿즈가 12월 18일에 출시되었어요. 이번엔 클래식한 체크 패턴으로 더욱 특별함을 더했답니다.",
+            "alt_text": "세븐일레븐에서 판매하는 헬로키티 콜라보 굿즈 이미지"
+          },
+          {
+            "title": "실용성 UP!",
+            "content": "이번 신상은 '귀차니즘'을 가진 사람들도 쉽게 사용할 수 있도록 디자인된 뷰티 브랜드 'BRILMY'와 함께했어요. 립 참과 파우치 두 가지 아이템으로 구성되어 있어요.",
+            "alt_text": "헬로키티 립 참과 코스메틱 파우치 세트 이미지"
+          },
+          {
+            "title": "어디서 구매?",
+            "content": "일본 전역의 세븐일레븐 매장에서 만나볼 수 있어요. 여행 중 세븐일레븐에 들를 계획이라면 꼭 확인해보세요!",
+            "alt_text": "일본 세븐일레븐 매장 외부 간판 이미지"
+          },
+          {
+            "title": "가격 정보",
+            "content": "립 참은 1,969엔, 코스메틱 파우치는 2,409엔에 판매됩니다. (가격은 변동될 수 있습니다.)",
+            "alt_text": "헬로키티 굿즈 가격표 이미지"
+          },
+          {
+            "title": "쇼핑 꿀팁!",
+            "content": "한정판으로 출시되어 조기 품절될 수 있으니, 마음에 드는 상품이라면 서둘러 구매하는 것이 좋아요. 여행 기념품으로도 최고랍니다!",
+            "alt_text": "쇼핑백에 담긴 헬로키티 굿즈 이미지"
+          }
+        ],
+        "caption": "💖일본 세븐일레븐에서 만나는 헬로키티의 깜짝 선물!💖 \nBRILMY와 헬로키티의 세 번째 콜라보 신상이 12월 18일부터 일본 전역 세븐일레븐에서 판매 시작했어요! 😭✨\n클래식한 체크 패턴의 립 참과 파우치는 여행 중에도, 일상에서도 유용하게 사용할 수 있을 거예요. \n귀여운 산리오 굿즈로 일본 여행의 즐거움을 더해보세요! ✈️💖\n\n#일본여행 #세븐일레븐 #헬로키티 #산리오 #일본쇼핑 #굿즈 #한정판 #일본편의점 #여행준비 #일본기념품 #쇼핑리스트 #일본생활 #플라잉재팬 #여행정보 #득템",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#세븐일레븐",
+          "#헬로키티",
+          "#산리오",
+          "#일본쇼핑",
+          "#일본굿즈",
+          "#한정판",
+          "#일본편의점",
+          "#여행준비",
+          "#일본기념품",
+          "#쇼핑리스트",
+          "#일본생활",
+          "#여행정보",
+          "#득템"
+        ],
+        "alt_texts": [
+          "세븐일레븐에서 판매하는 헬로키티 콜라보 굿즈 이미지",
+          "헬로키티 립 참과 코스메틱 파우치 세트 이미지",
+          "일본 세븐일레븐 매장 외부 간판 이미지",
+          "헬로키티 굿즈 가격표 이미지",
+          "쇼핑백에 담긴 헬로키티 굿즈 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행을 계획 중인 2030 여성 / 최적 게시 시간: 오후 7-9시 / 기대 반응: '너무 귀여워요!', '당장 사러 가야지!', '정보 감사합니다!' 등 긍정적인 댓글 및 저장 / 이 콘텐츠의 강점: 최신 출시 정보, 실용성, 귀여운 비주얼, 구매처 및 가격 정보 명확화",
+      "image": {
+        "keyword": "Hello Kitty, Seven Eleven, Japan, collaboration, cosmetic pouch, lip charm, check pattern, limited edition, cute, travel souvenir",
+        "unsplash_url": "https://unsplash.com/s/photos/Hello-Kitty,-Seven-Eleven,-Japan,-collaboration,-cosmetic-pouch,-lip-charm,-check-pattern,-limited-edition,-cute,-travel-souvenir",
+        "pexels_url": "https://www.pexels.com/search/Hello%20Kitty,%20Seven%20Eleven,%20Japan,%20collaboration,%20cosmetic%20pouch,%20lip%20charm,%20check%20pattern,%20limited%20edition,%20cute,%20travel%20souvenir/"
+      }
+    },
     {
       "id": "plan_791db4e7",
       "created_at": "2026-12-18T05:03:07.434489",
@@ -923,160 +1077,6 @@
         "keyword": "Tokyo DisneySea Duffy and Friends Heartbound Ribbon new merchandise",
         "unsplash_url": "https://unsplash.com/s/photos/Tokyo-DisneySea-Duffy-and-Friends-Heartbound-Ribbon-new-merchandise",
         "pexels_url": "https://www.pexels.com/search/Tokyo%20DisneySea%20Duffy%20and%20Friends%20Heartbound%20Ribbon%20new%20merchandise/"
-      }
-    },
-    {
-      "id": "plan_cde5bc5e",
-      "created_at": "2026-12-15T19:24:48.662138",
-      "category": "tips",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "JAL、「幼児」扱いを2歳未満へ引き下げ。国際線とルール共通化、28年3月搭乗分から",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2164936.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "JAL 항공권 예약 시 꼭 확인해야 할 연령 규정 변경!"
-      },
-      "content": {
-        "thumbnail_title": "✈️JAL 만 2세 미만 규정 변경!",
-        "cards": [
-          {
-            "title": "연령 규정 변경",
-            "content": "JAL이 2028년 3월 26일 탑승분부터 국제선과 동일하게 만 2세 미만 유아 규정을 적용합니다.",
-            "alt_text": "JAL 항공기 이미지"
-          },
-          {
-            "title": "기존 규정",
-            "content": "현재 국내선에서는 만 3세 미만까지 '유아'로 분류되어 수하물 규정 등에서 혜택이 있었습니다.",
-            "alt_text": "어린이와 부모가 공항에서 수하물을 보내는 모습"
-          },
-          {
-            "title": "새로운 규정",
-            "content": "2028년 3월 26일부터는 만 2세 미만만 유아로 취급되며, 수하물 등 규정이 국제선과 동일하게 적용됩니다.",
-            "alt_text": "항공권과 여권 이미지"
-          },
-          {
-            "title": "변경 시점",
-            "content": "이 변경 사항은 2028년 3월 26일 탑승하는 항공편부터 적용됩니다. 그 이전 예약 및 탑승은 기존 규정을 따릅니다.",
-            "alt_text": "달력에 2028년 3월 26일 표시된 이미지"
-          },
-          {
-            "title": "예약 팁",
-            "content": "JAL 항공권 예약 시, 출발 날짜를 기준으로 자녀의 나이를 정확히 확인하고 예약하세요! 특히 2028년 3월 26일 이후 탑승 예정이라면 미리 숙지해야 합니다.",
-            "alt_text": "노트북으로 항공권 예약하는 모습"
-          }
-        ],
-        "caption": "📢 JAL 이용 예정이라면 주목! ✈️\n\n2028년 3월 26일부터 JAL 국내선 유아 연령 기준이 만 3세 미만에서 만 2세 미만으로 변경됩니다.\n\n국제선과 동일한 규정이 적용되니, 해당 날짜 이후 탑승 예정이라면 꼭 확인하세요!\n\n#JAL #일본항공 #항공권 #일본여행꿀팁 #여행정보 #플라잉재팬 #항공규정 #여행준비 #2028년",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#JAL",
-          "#일본항공",
-          "#항공권",
-          "#일본여행준비",
-          "#여행정보",
-          "#항공규정",
-          "#어린이동반여행",
-          "#해외여행",
-          "#일본",
-          "#여행팁",
-          "#2028년",
-          "#국제선",
-          "#국내선"
-        ],
-        "alt_texts": [
-          "JAL 항공기 이미지",
-          "어린이와 부모가 공항에서 수하물을 보내는 모습",
-          "항공권과 여권 이미지",
-          "달력에 2028년 3월 26일 표시된 이미지",
-          "노트북으로 항공권 예약하는 모습"
-        ]
-      },
-      "marketer_analysis": "타겟: JAL 항공권을 이용하는 만 2세 미만 영유아 동반 한국인 여행객 / 최적 게시 시간: 평일 저녁 7시-9시 / 기대 반응: 규정 변경에 대한 인지 및 항공권 예약 시 주의사항 숙지 / 이 콘텐츠의 강점: 구체적인 변경 날짜와 연령 정보를 명확히 제시하여 실질적인 도움 제공",
-      "image": {
-        "keyword": "JAL airplane, Japan travel, infant age rule change, airline policy update, travel tips",
-        "unsplash_url": "https://unsplash.com/s/photos/JAL-airplane,-Japan-travel,-infant-age-rule-change,-airline-policy-update,-travel-tips",
-        "pexels_url": "https://www.pexels.com/search/JAL%20airplane,%20Japan%20travel,%20infant%20age%20rule%20change,%20airline%20policy%20update,%20travel%20tips/"
-      }
-    },
-    {
-      "id": "plan_860aaa49",
-      "created_at": "2026-12-15T19:24:41.983638",
-      "category": "transport",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "JAL、航空券予約後の購入期限を「72～24時間以内」から「24時間以内」へ変更",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2164952.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 항공권 구매 기한 변경, 미리 알아두면 놓치는 정보 없어요!"
-      },
-      "content": {
-        "thumbnail_title": "✈️ JAL 항공권 구매 ⏰ 24시간 이내로 변경!",
-        "cards": [
-          {
-            "title": "JAL 구매 기한 변경",
-            "content": "일본 국내선 항공권 구매 기한이 기존 '72~24시간 이내'에서 '24시간 이내'로 변경됩니다.",
-            "alt_text": "일본항공(JAL) 로고와 변경될 구매 기한을 나타내는 시계 이미지"
-          },
-          {
-            "title": "변경 시점",
-            "content": "2027년 3월 17일 예약분부터 적용되니, 예약 시점을 꼭 확인하세요.",
-            "alt_text": "달력에 2027년 3월 17일이 표시된 이미지"
-          },
-          {
-            "title": "예약 후 즉시 결제",
-            "content": "항공권 예약 후 24시간 안에 구매를 완료해야 합니다. 늦지 않게 결제하세요!",
-            "alt_text": "결제 완료를 나타내는 체크 표시와 함께 비행기 티켓 이미지"
-          },
-          {
-            "title": "일본 여행 준비",
-            "content": "JAL 이용 예정이라면, 변경된 규정에 맞춰 여행 계획을 세우는 것이 좋습니다.",
-            "alt_text": "일본 지도가 표시된 비행기 좌석 이미지"
-          },
-          {
-            "title": "놓치지 마세요!",
-            "content": "항공권 구매 기한 변경은 여행 계획에 영향을 줄 수 있으니, 미리 인지하고 대비하세요.",
-            "alt_text": "경고 표시와 함께 여행 가방 이미지"
-          }
-        ],
-        "caption": "🇯🇵 JAL 일본 국내선 항공권 구매 기한이 바뀝니다! ✈️\n\n✈️ 2027년 3월 17일 예약분부터, 항공권 구매 기한이 기존 72~24시간 이내에서 **24시간 이내**로 단축됩니다!\n\n예약 후 24시간 안에 결제를 완료해야 하니, JAL 이용 예정이신 분들은 꼭! 꼭! 기억해두세요.\n\n갑작스러운 변경으로 혼란 없도록, 미리미리 준비해서 즐거운 일본 여행 되세요! ✨\n\n#일본여행 #JAL #항공권 #여행정보 #플라잉재팬",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#JAL",
-          "#일본항공",
-          "#항공권",
-          "#항공권예매",
-          "#일본국내선",
-          "#여행준비",
-          "#여행꿀팁",
-          "#일본여행정보",
-          "#해외여행",
-          "#여행스타그램",
-          "#일본",
-          "#여행",
-          "#일본항공권"
-        ],
-        "alt_texts": [
-          "일본항공(JAL) 로고와 변경될 구매 기한을 나타내는 시계 이미지",
-          "달력에 2027년 3월 17일이 표시된 이미지",
-          "결제 완료를 나타내는 체크 표시와 함께 비행기 티켓 이미지",
-          "일본 지도가 표시된 비행기 좌석 이미지",
-          "경고 표시와 함께 여행 가방 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중인 한국인 여행자 / 최적 게시 시간: 평일 저녁 7~9시, 주말 오후 1~3시 / 기대 반응: 정보 습득 및 공유, 예약 시점 확인 / 이 콘텐츠의 강점: 일본 여행에 필수적인 항공권 관련 최신 정보, 구체적인 날짜 및 시간 명시",
-      "image": {
-        "keyword": "JAL airplane ticket purchase deadline change",
-        "unsplash_url": "https://unsplash.com/s/photos/JAL-airplane-ticket-purchase-deadline-change",
-        "pexels_url": "https://www.pexels.com/search/JAL%20airplane%20ticket%20purchase%20deadline%20change/"
       }
     }
   ]
