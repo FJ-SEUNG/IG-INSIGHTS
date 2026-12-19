@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-19T02:10:07.704324",
+  "last_updated": "2026-12-19T04:55:43.656809",
   "plans": [
+    {
+      "id": "plan_dfeb749f",
+      "created_at": "2026-12-19T04:55:41.656611",
+      "category": "event",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "花博最大2.5ha「日本政府苑」の全容明らかに。伝統の衣食住からAR・農業ロボットまで、日本の自然観と未来の暮らし展示",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2166235.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "2027년 일본에서 열리는 국제원예박람회, '일본정부원'에서 미래 농업과 전통 생활을 미리 만나보세요!"
+      },
+      "content": {
+        "thumbnail_title": "🌸2027 일본 원예박람회 D-3🌸",
+        "cards": [
+          {
+            "title": "박람회 개막",
+            "content": "2027년 3월 19일, 'GREEN×EXPO 2027'이 일본에서 개최됩니다. 3개월 앞으로 다가온 이번 박람회는 일본의 자연관과 미래 생활을 선보입니다.",
+            "alt_text": "2027년 일본 국제원예박람회 개최를 알리는 이미지"
+          },
+          {
+            "title": "일본정부원",
+            "content": "전체 면적의 2.5ha를 차지하는 '일본정부원'은 박람회 최대 규모 전시입니다. 전통적인 의식주부터 최첨단 AR, 농업 로봇까지 다양하게 체험할 수 있습니다.",
+            "alt_text": "'일본정부원' 전시 컨셉을 나타내는 이미지"
+          },
+          {
+            "title": "미래 농업 기술",
+            "content": "미래형 농업 기술을 직접 볼 수 있는 기회! 농업 로봇 시연과 AR 기술을 활용한 농업 체험 등 혁신적인 기술들을 만나보세요.",
+            "alt_text": "농업 로봇이 작동하는 모습"
+          },
+          {
+            "title": "전통과 미래의 조화",
+            "content": "일본의 전통적인 생활 방식과 미래 기술이 융합된 전시를 통해 일본의 독창적인 자연관을 경험할 수 있습니다.",
+            "alt_text": "전통 정원과 현대 기술이 조화된 모습"
+          },
+          {
+            "title": "방문 팁",
+            "content": "박람회 기간 동안 특별한 체험 프로그램이 운영될 예정입니다. 자세한 일정은 추후 공개되니, 2027년 일본 여행 계획 시 참고하세요!",
+            "alt_text": "박람회 방문객들이 즐거워하는 모습"
+          }
+        ],
+        "caption": "✨2027년, 일본에서 펼쳐지는 미래 기술과 전통의 향연!✨\n\n3개월 앞으로 다가온 'GREEN×EXPO 2027' 국제원예박람회!\n\n최대 규모 '일본정부원'에서는 전통 의식주부터 AR, 농업 로봇까지!\n\n미래 농업 기술과 일본의 독창적인 자연관을 직접 경험해보세요!\n\n2027년 일본 여행 계획에 꼭 넣어두세요! ✈️",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#일본박람회",
+          "#국제원예박람회",
+          "#GREENEXPO2027",
+          "#일본정부원",
+          "#미래농업",
+          "#AR기술",
+          "#농업로봇",
+          "#일본축제",
+          "#일본이벤트",
+          "#2027일본",
+          "#일본가볼만한곳",
+          "#일본정보",
+          "#여행팁"
+        ],
+        "alt_texts": [
+          "2027년 일본 국제원예박람회 개최를 알리는 이미지",
+          "'일본정부원' 전시 컨셉을 나타내는 이미지",
+          "농업 로봇이 작동하는 모습",
+          "전통 정원과 현대 기술이 조화된 모습",
+          "박람회 방문객들이 즐거워하는 모습"
+        ]
+      },
+      "marketer_analysis": "타겟: 2027년 일본 여행을 계획 중이거나 관심 있는 한국인 여행자 / 최적 게시 시간: 주말 오후 1시~3시 / 기대 반응: 흥미 유발, 정보 공유, 여행 계획 참고 / 이 콘텐츠의 강점: 향후 일본 여행 시 방문할 만한 대규모 이벤트 정보를 선제적으로 제공",
+      "image": {
+        "keyword": "Japan garden expo, futuristic agriculture, traditional Japanese lifestyle, AR technology, agricultural robots, 2027 event Japan",
+        "unsplash_url": "https://unsplash.com/s/photos/Japan-garden-expo,-futuristic-agriculture,-traditional-Japanese-lifestyle,-AR-technology,-agricultural-robots,-2027-event-Japan",
+        "pexels_url": "https://www.pexels.com/search/Japan%20garden%20expo,%20futuristic%20agriculture,%20traditional%20Japanese%20lifestyle,%20AR%20technology,%20agricultural%20robots,%202027%20event%20Japan/"
+      }
+    },
+    {
+      "id": "plan_de64b991",
+      "created_at": "2026-12-19T04:55:36.951281",
+      "category": "hotplace",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "Zoff×スヌーピーのコラボ第6弾、テーマは「僕は僕を愛してる！」。秋冬仕様のスヌーピーも",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2166202.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "스누피 덕후들 주목! 일본 Zoff에서 귀여운 스누피 콜라보 안경이 새로 나왔어요!"
+      },
+      "content": {
+        "thumbnail_title": "💖스누피 안경 득템 찬스!💖",
+        "cards": [
+          {
+            "title": "신상 출시!",
+            "content": "일본 안경 브랜드 Zoff에서 스누피와 협업한 'Zoff PEANUTS COLLECTION'의 새로운 아이웨어를 12월 11일에 출시했어요! 👓",
+            "alt_text": "Zoff와 스누피가 협업한 새로운 안경 컬렉션 출시를 알리는 이미지"
+          },
+          {
+            "title": "어디서 사나요?",
+            "content": "전국 Zoff 매장과 Zoff 공식 온라인 스토어에서 구매 가능합니다. 일본 여행 중이라면 꼭 들러보세요!",
+            "alt_text": "일본 Zoff 매장 또는 온라인 스토어에서 구매할 수 있음을 알리는 안내 이미지"
+          },
+          {
+            "title": "테마는?",
+            "content": "이번 컬렉션의 테마는 '나는 나를 사랑해!'로, 가을/겨울 시즌에 어울리는 스누피 디자인을 만나볼 수 있어요.",
+            "alt_text": "새로운 Zoff x 스누피 안경 컬렉션의 테마를 나타내는 이미지"
+          },
+          {
+            "title": "스누피 덕후 강추!",
+            "content": "평소 스누피를 좋아했다면 놓칠 수 없는 디자인! 특별한 기념품으로도 좋아요. 🎁",
+            "alt_text": "귀여운 스누피 디자인 안경을 착용한 모습 또는 제품 이미지"
+          },
+          {
+            "title": "구매 팁!",
+            "content": "인기 상품은 조기 품절될 수 있으니, 관심 있다면 서둘러 방문하세요! 🏃‍♀️",
+            "alt_text": "빠른 구매를 독려하는 이미지"
+          }
+        ],
+        "caption": "🇯🇵 스누피 팬이라면 무조건 주목! 🇯🇵 \n일본 Zoff에서 스누피와의 6번째 콜라보레이션, 'Zoff PEANUTS COLLECTION' 신상 아이웨어가 12월 11일에 출시되었어요! 👓✨\n\n✨ 테마: '나는 나를 사랑해!'\n📍 구매처: 전국 Zoff 매장, Zoff 공식 온라인 스토어\n\n가을/겨울 시즌에 딱 맞는 스누피 디자인으로, 일본 여행 기념품으로도 최고! 😍\n\n#스누피안경 #Zoff #일본쇼핑 #스누피콜라보 #일본여행준비 #플라잉재팬",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#Zoff",
+          "#스누피",
+          "#스누피안경",
+          "#일본쇼핑",
+          "#일본쇼핑리스트",
+          "#일본굿즈",
+          "#도쿄여행",
+          "#오사카여행",
+          "#후쿠오카여행",
+          "#일본기념품",
+          "#겨울여행",
+          "#여행꿀팁",
+          "#아이웨어"
+        ],
+        "alt_texts": [
+          "Zoff와 스누피가 협업한 새로운 안경 컬렉션 출시를 알리는 이미지",
+          "일본 Zoff 매장 또는 온라인 스토어에서 구매할 수 있음을 알리는 안내 이미지",
+          "새로운 Zoff x 스누피 안경 컬렉션의 테마를 나타내는 이미지",
+          "귀여운 스누피 디자인 안경을 착용한 모습 또는 제품 이미지",
+          "빠른 구매를 독려하는 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행 예정인 20-40대 스누피 팬 / 최적 게시 시간: 평일 오후 6-8시, 주말 오후 2-4시 / 기대 반응: 스누피 관련 정보에 대한 높은 관심과 공유, 구매 문의 / 이 콘텐츠의 강점: 최신 출시 정보와 함께 구매처, 테마 등 실질적인 정보 제공, 타겟층의 명확한 관심사 공략",
+      "image": {
+        "keyword": "Zoff Snoopy collaboration eyeglasses",
+        "unsplash_url": "https://unsplash.com/s/photos/Zoff-Snoopy-collaboration-eyeglasses",
+        "pexels_url": "https://www.pexels.com/search/Zoff%20Snoopy%20collaboration%20eyeglasses/"
+      }
+    },
     {
       "id": "plan_b0b463df",
       "created_at": "2026-12-19T02:10:05.704141",
@@ -923,160 +1077,6 @@
         "keyword": "Jeju Air, Hakodate, Incheon, discount flight, winter travel Japan",
         "unsplash_url": "https://unsplash.com/s/photos/Jeju-Air,-Hakodate,-Incheon,-discount-flight,-winter-travel-Japan",
         "pexels_url": "https://www.pexels.com/search/Jeju%20Air,%20Hakodate,%20Incheon,%20discount%20flight,%20winter%20travel%20Japan/"
-      }
-    },
-    {
-      "id": "plan_b1a7810c",
-      "created_at": "2026-12-16T10:12:27.666264",
-      "category": "transport",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "LINEミニアプリで「Yahoo!路線情報」提供開始。遅延・運休情報を地図上で確認、追加アプリ不要",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2165322.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 여행 중 갑작스러운 교통 지연/운휴 정보를 실시간으로, 그것도 추가 앱 없이 바로 확인할 수 있는 꿀팁!"
-      },
-      "content": {
-        "thumbnail_title": "일본 열차 지연/운휴 🚄 실시간 확인법!",
-        "cards": [
-          {
-            "title": "LINE으로 확인",
-            "content": "이제 LINE 메신저 안에서 'Yahoo! 노선 정보' 미니 앱을 통해 일본 전국의 열차 지연 및 운휴 정보를 바로 확인할 수 있어요. 추가 앱 다운로드 없이 간편하게 이용 가능합니다.",
-            "alt_text": "LINE 앱 화면에서 'Yahoo! 노선 정보' 미니 앱을 실행하는 모습"
-          },
-          {
-            "title": "지도에서 한눈에",
-            "content": "지연이나 운휴 발생 시, 지도 위에 표시되어 어느 구간에서 문제가 발생했는지 직관적으로 파악할 수 있습니다. 복잡한 노선도에서 길 찾기 어려울 때 유용해요.",
-            "alt_text": "Yahoo! 노선 정보 앱의 지도 화면에 열차 지연/운휴 정보가 표시된 모습"
-          },
-          {
-            "title": "전국 철도망",
-            "content": "JR, 사철 등 일본 전국의 거의 모든 철도망 정보를 다루고 있어, 어느 지역을 여행하든 유용하게 사용할 수 있습니다. 예상치 못한 상황에 당황하지 마세요!",
-            "alt_text": "일본 전국 철도 노선망이 표시된 지도 이미지"
-          },
-          {
-            "title": "홈/앱/검색 탭",
-            "content": "LINE 앱의 홈 탭, 앱 탭 또는 검색창에서 'Yahoo! 노선 정보'를 검색하여 바로 접속할 수 있습니다. 익숙한 LINE 인터페이스로 쉽게 이용하세요.",
-            "alt_text": "LINE 앱 홈 화면에서 검색창에 'Yahoo! 노선 정보'를 입력하는 모습"
-          },
-          {
-            "title": "꿀팁 & 주의사항",
-            "content": "여행 전 미리 LINE 앱 업데이트와 'Yahoo! 노선 정보' 미니 앱을 탐색해두는 것을 추천해요. 또한, 지연/운휴 정보는 실시간으로 변동될 수 있으니 주기적으로 확인하는 것이 좋습니다.",
-            "alt_text": "여행자가 스마트폰으로 LINE 앱을 보며 안심하는 모습"
-          }
-        ],
-        "caption": "일본 여행 중 갑자기 열차가 지연되거나 운휴된다면? 😱\n\n이제 걱정 끝! LINE 메신저에서 'Yahoo! 노선 정보' 미니 앱으로 추가 앱 설치 없이 전국 열차 지연/운휴 정보를 실시간으로 확인할 수 있어요. 🗺️ 지도에서 한눈에 파악하고 당황하지 말고 스마트하게 대처하세요! 🚄\n\n#일본여행필수템 #일본교통정보 #LINE미니앱 #Yahoo노선정보 #여행꿀팁",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#일본교통",
-          "#일본열차",
-          "#지연정보",
-          "#운휴정보",
-          "#LINE",
-          "#Yahoo",
-          "#여행정보",
-          "#일본자유여행",
-          "#일본스타그램",
-          "#여행필수",
-          "#일본여행준비",
-          "#스마트여행",
-          "#해외여행"
-        ],
-        "alt_texts": [
-          "LINE 앱 화면에서 'Yahoo! 노선 정보' 미니 앱을 실행하는 모습",
-          "Yahoo! 노선 정보 앱의 지도 화면에 열차 지연/운휴 정보가 표시된 모습",
-          "일본 전국 철도 노선망이 표시된 지도 이미지",
-          "LINE 앱 홈 화면에서 검색창에 'Yahoo! 노선 정보'를 입력하는 모습",
-          "여행자가 스마트폰으로 LINE 앱을 보며 안심하는 모습"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본을 처음 방문하거나 대중교통 이용이 잦은 한국인 여행자 / 최적 게시 시간: 오후 6시~8시 (여행 계획 세우는 시간) / 기대 반응: 정보 저장, 공유, 댓글 문의 / 이 콘텐츠의 강점: 실생활에 바로 적용 가능한 매우 구체적이고 유용한 정보",
-      "image": {
-        "keyword": "japan train delay map line app",
-        "unsplash_url": "https://unsplash.com/s/photos/japan-train-delay-map-line-app",
-        "pexels_url": "https://www.pexels.com/search/japan%20train%20delay%20map%20line%20app/"
-      }
-    },
-    {
-      "id": "plan_44c544d5",
-      "created_at": "2026-12-16T10:12:22.238478",
-      "category": "event",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "「ダッフィー＆フレンズのハートバウンド・リボン」新作グッズ全部見せます！　バッグチャームなど全20種類",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2165394.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "디즈니씨 한정! 다 وفي＆프렌즈 신상 굿즈 20종 출시 임박! 💖"
-      },
-      "content": {
-        "thumbnail_title": "디즈니씨 💖신상 굿즈 20종!",
-        "cards": [
-          {
-            "title": "이벤트 기간",
-            "content": "도쿄 디즈니씨에서 '더피&프렌즈의 하트바운드 리본' 이벤트가 2027년 1월 14일부터 3월 31일까지 열립니다. 🎀",
-            "alt_text": "도쿄 디즈니씨 이벤트 캘린더 이미지"
-          },
-          {
-            "title": "신상 굿즈 20종",
-            "content": "이번 이벤트에서는 총 20가지 종류의 새로운 더피&프렌즈 굿즈가 출시됩니다. 🧸",
-            "alt_text": "더피&프렌즈 캐릭터들이 굿즈를 들고 있는 이미지"
-          },
-          {
-            "title": "주요 상품",
-            "content": "귀여운 가방 참을 포함한 다양한 신상품들을 만나볼 수 있어요. 👜",
-            "alt_text": "다양한 더피&프렌즈 가방 참 디자인 이미지"
-          },
-          {
-            "title": "놓치지 마세요!",
-            "content": "한정 기간 동안만 판매되니, 방문 계획이 있다면 서둘러야 해요! 🏃‍♀️",
-            "alt_text": "달려가는 더피&프렌즈 캐릭터 일러스트"
-          },
-          {
-            "title": "방문 팁",
-            "content": "인기 상품은 조기 품절될 수 있으니, 오픈 시간에 맞춰 방문하거나 온라인 구매 가능 여부를 미리 확인하세요. 💻",
-            "alt_text": "디즈니씨 공식 웹사이트 캡처 화면"
-          }
-        ],
-        "caption": "✨도쿄 디즈니씨에서 특별한 이벤트가 열립니다!✨\n\n'더피&프렌즈의 하트바운드 리본' 테마로 2027년 1월 14일부터 3월 31일까지 진행되며, 무려 20가지의 신상 굿즈가 출시될 예정이에요! 💖\n\n사랑스러운 더피와 친구들의 굿즈를 놓치고 싶지 않다면, 지금 바로 여행 계획에 추가해보세요! ✈️\n\n#디즈니씨 #더피앤프렌즈 #일본여행 #도쿄여행 #한정판굿즈",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#도쿄여행",
-          "#디즈니씨",
-          "#더피앤프렌즈",
-          "#신상굿즈",
-          "#도쿄디즈니씨",
-          "#일본쇼핑",
-          "#여행정보",
-          "#2027년",
-          "#한정판",
-          "#디즈니굿즈",
-          "#여행꿀팁",
-          "#일본어트래블",
-          "#해외여행"
-        ],
-        "alt_texts": [
-          "도쿄 디즈니씨 이벤트 캘린더 이미지",
-          "더피&프렌즈 캐릭터들이 굿즈를 들고 있는 이미지",
-          "다양한 더피&프렌즈 가방 참 디자인 이미지",
-          "달려가는 더피&프렌즈 캐릭터 일러스트",
-          "디즈니씨 공식 웹사이트 캡처 화면"
-        ]
-      },
-      "marketer_analysis": "타겟: 도쿄 디즈니씨 방문 예정인 20-30대 여성 여행객 / 최적 게시 시간: 평일 오후 6-8시 / 기대 반응: 높은 관심과 공유, 이벤트 기간 및 굿즈 정보에 대한 문의 증가 / 이 콘텐츠의 강점: 디즈니 캐릭터를 활용한 높은 화제성, 구체적인 기간 및 상품 수 명시",
-      "image": {
-        "keyword": "Tokyo DisneySea Duffy and Friends Heartbound Ribbon new merchandise",
-        "unsplash_url": "https://unsplash.com/s/photos/Tokyo-DisneySea-Duffy-and-Friends-Heartbound-Ribbon-new-merchandise",
-        "pexels_url": "https://www.pexels.com/search/Tokyo%20DisneySea%20Duffy%20and%20Friends%20Heartbound%20Ribbon%20new%20merchandise/"
       }
     }
   ]
