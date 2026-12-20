@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-20T01:56:22.322959",
+  "last_updated": "2026-12-20T04:45:12.109535",
   "plans": [
+    {
+      "id": "plan_a4d5a940",
+      "created_at": "2026-12-20T04:45:10.109225",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "JAL、「広げようJALマイルライフキャンペーン」実施　対象サービス利用で追加Life Statusポイント付与",
+        "url": "https://www.traicy.com/posts/20261220395788/",
+        "date": "Sun, 20 Dec 2026 02:45:53 +0000"
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "JAL 마일리지 적립 꿀팁! 최대 10,000마일 추가 적립 기회!"
+      },
+      "content": {
+        "thumbnail_title": "✈️ JAL 추가 마일 찬스! ✈️",
+        "cards": [
+          {
+            "title": "캠페인 기간",
+            "content": "JAL 마일 라이프 캠페인이 2024년 11월 20일부터 2027년 1월 31일까지 진행됩니다. 지금 바로 참여하세요!",
+            "alt_text": "JAL 마일 라이프 캠페인 기간 안내"
+          },
+          {
+            "title": "참여 방법",
+            "content": "캠페인 기간 중 대상 서비스를 3개 이상 이용하고 마일리지를 적립하면 추가 Life Status 포인트를 받을 수 있습니다. JAL 마일리지 혜택을 놓치지 마세요!",
+            "alt_text": "JAL 마일리지 적립 방법 안내"
+          },
+          {
+            "title": "추가 혜택",
+            "content": "캠페인 기간 동안 3개 이상의 대상 서비스를 이용하면 최대 10,000 Life Status 포인트가 추가로 적립됩니다. JAL 마일리지 적립을 더욱 풍성하게 만들어 보세요!",
+            "alt_text": "JAL 추가 마일리지 적립 혜택 안내"
+          },
+          {
+            "title": "대상 서비스",
+            "content": "JAL 국내선/국제선 항공권, JAL 그룹 국내선 항공권, JAL 마일리지 프로그램 제휴 항공사 탑승 등 다양한 서비스가 포함됩니다. 자세한 내용은 JAL 홈페이지를 확인하세요.",
+            "alt_text": "JAL 캠페인 대상 서비스 목록"
+          },
+          {
+            "title": "꿀팁!",
+            "content": "JAL 마일리지는 항공권 구매뿐만 아니라 다양한 제휴사에서도 사용할 수 있습니다. 이번 캠페인을 통해 마일리지를 알차게 모아 일본 여행을 더욱 스마트하게 계획해 보세요!",
+            "alt_text": "JAL 마일리지 활용 꿀팁"
+          }
+        ],
+        "caption": "✈️ JAL 마일리지, 더 많이 쌓을 기회! ✈️\n\n일본 항공사 JAL에서 '마일 라이프 캠페인'을 진행합니다! 2027년 1월 31일까지 대상 서비스 3개 이상 이용 시 추가 Life Status 포인트 적립 혜택을 받을 수 있어요. 최대 10,000 포인트까지! 🤩\n\n일본 여행 계획 중이라면 JAL 이용하고 마일리지 꿀팁도 챙겨가세요! 💯\n\n#일본여행 #플라잉재팬 #JAL #일본항공 #마일리지 #JAL마일리지 #일본여행정보 #여행꿀팁 #항공권 #일본 #여행 #일본생활 #일본자유여행 #여행스타그램 #일본맛집",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#JAL",
+          "#일본항공",
+          "#마일리지",
+          "#JAL마일리지",
+          "#일본여행정보",
+          "#여행꿀팁",
+          "#항공권",
+          "#일본",
+          "#여행",
+          "#일본생활",
+          "#일본자유여행",
+          "#여행스타그램",
+          "#일본맛집"
+        ],
+        "alt_texts": [
+          "JAL 마일 라이프 캠페인 기간 안내",
+          "JAL 마일리지 적립 방법 안내",
+          "JAL 추가 마일리지 적립 혜택 안내",
+          "JAL 캠페인 대상 서비스 목록",
+          "JAL 마일리지 활용 꿀팁"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행을 계획 중인 한국인 여행자 / 최적 게시 시간: 오후 6시 ~ 9시 / 기대 반응: JAL 이용객의 높은 관심, 마일리지 적립 관련 문의 증가 / 이 콘텐츠의 강점: 구체적인 기간, 참여 방법, 혜택 명시로 실질적인 정보 제공",
+      "image": {
+        "keyword": "JAL airplane, boarding pass, Japanese scenery, travel bag, airplane window",
+        "unsplash_url": "https://unsplash.com/s/photos/JAL-airplane,-boarding-pass,-Japanese-scenery,-travel-bag,-airplane-window",
+        "pexels_url": "https://www.pexels.com/search/JAL%20airplane,%20boarding%20pass,%20Japanese%20scenery,%20travel%20bag,%20airplane%20window/"
+      }
+    },
+    {
+      "id": "plan_b3d29b92",
+      "created_at": "2026-12-20T04:45:04.147876",
+      "category": "hotplace",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "ジェラピケ×スヌーピーのコラボ第2弾！　家族みんなで楽しめるルームウェアが新登場",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2166159.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본에서만 만날 수 있는 스누피 콜라보! 귀여운 잠옷으로 여행의 추억을 더하세요."
+      },
+      "content": {
+        "thumbnail_title": "💖스누피X제라피케 한정템💖",
+        "cards": [
+          {
+            "title": "콜라보 출시!",
+            "content": "일본의 인기 홈웨어 브랜드 'gelato pique(제라토 피케)'와 스누피의 두 번째 콜라보 컬렉션이 12월 18일에 발매되었습니다.",
+            "alt_text": "스누피와 제라토 피케 로고가 함께 있는 콜라보레이션 이미지"
+          },
+          {
+            "title": "귀여운 컬렉션",
+            "content": "'PEANUTS meets GELATO PIQUE' 컬렉션은 가족 모두가 즐길 수 있는 귀여운 디자인의 룸웨어로 구성되어 있습니다.",
+            "alt_text": "스누피 캐릭터가 그려진 제라토 피케 룸웨어 착용 모습"
+          },
+          {
+            "title": "구매처 안내",
+            "content": "일본 전국 제라토 피케 매장 및 각 온라인 스토어에서 구매 가능합니다.",
+            "alt_text": "일본 제라토 피케 매장 외관 사진"
+          },
+          {
+            "title": "여행 선물로 딱!",
+            "content": "귀여운 디자인으로 선물용으로도 인기가 많으며, 일본 여행 중 특별한 기념품이 될 수 있습니다.",
+            "alt_text": "선물 포장된 제라토 피케 스누피 룸웨어 세트"
+          },
+          {
+            "title": "놓치지 마세요!",
+            "content": "한정판으로 출시되어 조기 품절될 수 있으니, 관심 있다면 서둘러 확인해 보세요!",
+            "alt_text": "매장 내 제라토 피케 스누피 룸웨어 진열 모습"
+          }
+        ],
+        "caption": "🇯🇵일본 여행 필수템 등장!🇯🇵\n스누피와 제라토 피케의 두 번째 만남!\n'PEANUTS meets GELATO PIQUE' 컬렉션이 12월 18일부터 일본 전역에서 판매 시작했어요.\n귀여운 스누피 룸웨어로 여행의 설렘을 더하고, 소중한 사람들에게 특별한 선물을 해보세요! 🎁\n\n#일본쇼핑 #스누피 #제라토피케 #한정판",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#일본쇼핑",
+          "#스누피",
+          "#제라토피케",
+          "#룸웨어",
+          "#일본한정",
+          "#여행선물",
+          "#귀여운템",
+          "#일본직구",
+          "#여행준비",
+          "#인싸템",
+          "#일본꿀템",
+          "#캐릭터상품",
+          "#여행스타그램"
+        ],
+        "alt_texts": [
+          "스누피와 제라토 피케 로고가 함께 있는 콜라보레이션 이미지",
+          "스누피 캐릭터가 그려진 제라토 피케 룸웨어 착용 모습",
+          "일본 제라토 피케 매장 외관 사진",
+          "선물 포장된 제라토 피케 스누피 룸웨어 세트",
+          "매장 내 제라토 피케 스누피 룸웨어 진열 모습"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행을 계획 중인 20-40대 여성 / 최적 게시 시간: 평일 저녁 7-9시, 주말 오후 1-3시 / 기대 반응: 높은 관심 및 구매 문의, 친구 태그 / 이 콘텐츠의 강점: 귀여운 캐릭터와 인기 브랜드의 콜라보, 실용적인 선물 아이템 제시",
+      "image": {
+        "keyword": "snoopy gelato pique collaboration pajamas japan",
+        "unsplash_url": "https://unsplash.com/s/photos/snoopy-gelato-pique-collaboration-pajamas-japan",
+        "pexels_url": "https://www.pexels.com/search/snoopy%20gelato%20pique%20collaboration%20pajamas%20japan/"
+      }
+    },
     {
       "id": "plan_4883eb8a",
       "created_at": "2026-12-20T01:56:20.322783",
@@ -923,160 +1077,6 @@
         "keyword": "Yokohama Flower Expo 2027, Mika Ninagawa Terrace, Autonomous Bus, Japan Travel Event",
         "unsplash_url": "https://unsplash.com/s/photos/Yokohama-Flower-Expo-2027,-Mika-Ninagawa-Terrace,-Autonomous-Bus,-Japan-Travel-Event",
         "pexels_url": "https://www.pexels.com/search/Yokohama%20Flower%20Expo%202027,%20Mika%20Ninagawa%20Terrace,%20Autonomous%20Bus,%20Japan%20Travel%20Event/"
-      }
-    },
-    {
-      "id": "plan_1aee0d9f",
-      "created_at": "2026-12-17T03:15:04.378189",
-      "category": "tips",
-      "priority": "medium",
-      "status": "new",
-      "source": {
-        "title": "ゼンリン×スヌーピー「47都道府県ピンバッジ」本日発売！　ピーナッツが日本列島を旅するTシャツ＆トートバッグも登場",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2165453.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "중",
-        "appeal": "일본 전역을 담은 스누피 굿즈, 여행 기념품으로 딱!"
-      },
-      "content": {
-        "thumbnail_title": "✈️스누피가 일본 여행! 🗺️",
-        "cards": [
-          {
-            "title": "핀배지 출시!",
-            "content": "젠린과 스누피가 협업한 '47都道府県 핀배지' 12월 17일 온라인 발매, 12월 20일 매장 판매 시작!",
-            "alt_text": "일본 47개 지역을 담은 스누피 핀배지 이미지"
-          },
-          {
-            "title": "T셔츠 & 토트백",
-            "content": "일본 열도를 여행하는 스누피 디자인의 티셔츠와 토트백도 함께 출시되어 여행 기념품으로 제격입니다.",
-            "alt_text": "스누피가 일본 여행하는 디자인의 티셔츠와 토트백 이미지"
-          },
-          {
-            "title": "지도 테마 굿즈",
-            "content": "지도 디자인 문구 및 잡화 브랜드 'Map Design GALLERY'와 'PEANUTS'의 두 번째 콜라보레이션입니다.",
-            "alt_text": "지도 디자인과 스누피가 결합된 굿즈 이미지"
-          },
-          {
-            "title": "여행 기념품",
-            "content": "일본 각 지역의 개성이 담긴 핀배지와 스누피 굿즈는 특별한 여행 추억을 간직하기에 좋습니다.",
-            "alt_text": "일본 각 지역의 랜드마크가 그려진 스누피 굿즈 이미지"
-          },
-          {
-            "title": "구매 팁",
-            "content": "인기 상품은 조기 품절될 수 있으니, 관심 있다면 발매일에 맞춰 공식 온라인 스토어를 확인하는 것을 추천합니다.",
-            "alt_text": "온라인 스토어에서 굿즈를 구매하는 손 이미지"
-          }
-        ],
-        "caption": "✈️ 스누피와 함께 떠나는 일본 여행! 🗺️\n젠린과 스누피가 만난 '47都道府県 핀배지'와 스누피 디자인의 티셔츠, 토트백이 출시되었어요!\n일본 전역을 담은 특별한 굿즈로 여행의 추억을 기념해보세요!\n\n📍 12월 17일 온라인 발매, 12월 20일 매장 판매 시작!\n\n#스누피굿즈 #일본여행기념품 #여행선물 #플라잉재팬",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#스누피",
-          "#일본굿즈",
-          "#여행기념품",
-          "#일본쇼핑",
-          "#도쿄여행",
-          "#오사카여행",
-          "#후쿠오카여행",
-          "#삿포로여행",
-          "#여행선물",
-          "#한정판",
-          "#일본직구",
-          "#스누피콜라보",
-          "#여행스타그램"
-        ],
-        "alt_texts": [
-          "일본 47개 지역을 담은 스누피 핀배지 이미지",
-          "스누피가 일본 여행하는 디자인의 티셔츠와 토트백 이미지",
-          "지도 디자인과 스누피가 결합된 굿즈 이미지",
-          "일본 각 지역의 랜드마크가 그려진 스누피 굿즈 이미지",
-          "온라인 스토어에서 굿즈를 구매하는 손 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중인 20-40대 한국인 / 최적 게시 시간: 오후 7-9시 / 기대 반응: 높은 관심과 구매 문의 / 이 콘텐츠의 강점: 귀여운 스누피 캐릭터와 일본 전역을 담은 희소성 있는 굿즈 정보",
-      "image": {
-        "keyword": "Snoopy Japan prefecture pin badge, Snoopy t-shirt Japan travel, Snoopy tote bag Japan souvenir",
-        "unsplash_url": "https://unsplash.com/s/photos/Snoopy-Japan-prefecture-pin-badge,-Snoopy-t-shirt-Japan-travel,-Snoopy-tote-bag-Japan-souvenir",
-        "pexels_url": "https://www.pexels.com/search/Snoopy%20Japan%20prefecture%20pin%20badge,%20Snoopy%20t-shirt%20Japan%20travel,%20Snoopy%20tote%20bag%20Japan%20souvenir/"
-      }
-    },
-    {
-      "id": "plan_12c19f09",
-      "created_at": "2026-12-17T03:14:59.516586",
-      "category": "hotplace",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "JR、連続5日間乗り放題「大人の休日倶楽部パス」第3回は明日発売。東京～新青森往復のみでも1万4400円お得",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2165474.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "JR 동일본, 5일 무제한 탑승 가능한 '대인의 휴일 클럽 패스' 3차 발매!"
-      },
-      "content": {
-        "thumbnail_title": "JR 5일 무제한 패스 🚄",
-        "cards": [
-          {
-            "title": "패스 정보",
-            "content": "JR 동일본에서 '대인의 휴일 클럽 패스' 2026년도 제3차 판매를 12월 18일에 시작합니다. 이 패스는 5일간 JR 동일본 노선을 무제한으로 이용할 수 있습니다.",
-            "alt_text": "JR 동일본 열차 티켓 이미지"
-          },
-          {
-            "title": "이용 기간",
-            "content": "패스 이용 가능 기간은 2027년 1월 18일부터 1월 30일까지입니다. 여행 계획을 미리 세우고 이 기간에 맞춰 이용하세요.",
-            "alt_text": "달력에 표시된 날짜 이미지"
-          },
-          {
-            "title": "가격 혜택",
-            "content": "예시로 도쿄에서 신아오모리 왕복만 해도 14,400엔을 절약할 수 있습니다. 여러 지역을 5일 동안 알차게 여행할 수 있는 기회입니다.",
-            "alt_text": "돈이 쌓여있는 이미지"
-          },
-          {
-            "title": "대상",
-            "content": "이 패스는 '대인의 휴일 클럽' 회원만을 대상으로 합니다. 회원 가입 후 패스 구매가 가능합니다.",
-            "alt_text": "여권을 들고 있는 사람 이미지"
-          },
-          {
-            "title": "활용 팁",
-            "content": "5일간의 자유로운 여행을 계획할 수 있으니, 도호쿠 지역의 겨울 명소들을 묶어서 여행하는 것을 추천합니다. 겨울 축제 시즌에 맞춰 이용하면 더욱 알차게 즐길 수 있습니다.",
-            "alt_text": "겨울 눈 풍경 이미지"
-          }
-        ],
-        "caption": "JR 동일본에서 준비한 역대급 혜택! 🚄 5일 무제한 탑승 가능한 '대인의 휴일 클럽 패스' 3차 판매가 12월 18일에 시작됩니다! ❄️ 2027년 1월 18일 ~ 1월 30일 이용 가능하며, 도쿄-신아오모리 왕복만으로도 14,400엔 절약! 💰 '대인의 휴일 클럽' 회원이라면 놓치지 마세요! 지금 바로 겨울 여행 계획 세우고 알찬 혜택 누리세요! ☃️ #일본여행 #JR패스 #대인의휴일클럽패스 #도호쿠여행 #일본교통 #플라잉재팬 #겨울여행 #JR동일본 #여행정보 #일본알뜰여행 #여행꿀팁 #일본자유여행 #패스할인 #나만의여행 #여행스타그램",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#JR패스",
-          "#대인의휴일클럽패스",
-          "#도호쿠여행",
-          "#일본교통",
-          "#겨울여행",
-          "#JR동일본",
-          "#여행정보",
-          "#일본알뜰여행",
-          "#여행꿀팁",
-          "#일본자유여행",
-          "#패스할인",
-          "#나만의여행",
-          "#여행스타그램"
-        ],
-        "alt_texts": [
-          "JR 동일본 열차 티켓 이미지",
-          "달력에 표시된 날짜 이미지",
-          "돈이 쌓여있는 이미지",
-          "여권을 들고 있는 사람 이미지",
-          "겨울 눈 풍경 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중인 50대 이상 한국인 여행자 / 최적 게시 시간: 오후 8시 / 기대 반응: 패스 구매 및 정보 공유 활발 / 이 콘텐츠의 강점: 구체적인 할인 금액 제시로 높은 관심 유도",
-      "image": {
-        "keyword": "JR East train pass, winter festival Japan, travel savings",
-        "unsplash_url": "https://unsplash.com/s/photos/JR-East-train-pass,-winter-festival-Japan,-travel-savings",
-        "pexels_url": "https://www.pexels.com/search/JR%20East%20train%20pass,%20winter%20festival%20Japan,%20travel%20savings/"
       }
     }
   ]
