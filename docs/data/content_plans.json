@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-22T03:56:25.787788",
+  "last_updated": "2026-12-22T06:32:36.045367",
   "plans": [
+    {
+      "id": "plan_0684e466",
+      "created_at": "2026-12-22T06:32:34.045162",
+      "category": "breaking",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "鎌倉・鶴岡八幡宮周辺で2027年初詣の交通規制。12月31日23時～1月3日、小田急は元日朝に臨時列車",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2166556.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 최대 명절, 새해 첫 참배 시 교통 통제 정보 미리 확인!"
+      },
+      "content": {
+        "thumbnail_title": "⛩️2027년 새해 첫 참배 교통 통제",
+        "cards": [
+          {
+            "title": "교통 통제 구간",
+            "content": "2027년 1월 1일, 가마쿠라 츠루오카 하치만궁 주변 도심에서 교통 통제가 실시됩니다. 특히 12월 31일 23시부터 1월 1일 17시까지 집중됩니다.",
+            "alt_text": "가마쿠라 츠루오카 하치만궁 전경"
+          },
+          {
+            "title": "추가 통제일",
+            "content": "1월 2일과 3일에도 각각 오전 9시부터 오후 5시까지 해당 구간의 교통 통제가 이어집니다. 방문 계획이 있다면 반드시 확인하세요.",
+            "alt_text": "일본 전통 건축물 이미지"
+          },
+          {
+            "title": "대중교통",
+            "content": "오다큐선은 1월 1일 이른 아침에 임시 열차를 운행할 예정입니다. 교통 통제 시간과 겹치지 않도록 열차 시간표를 미리 확인하는 것이 좋습니다.",
+            "alt_text": "일본 기차 승강장 이미지"
+          },
+          {
+            "title": "대안 교통",
+            "content": "교통 통제 구간을 피해서 이동해야 하므로, 대중교통 이용 시 평소보다 시간이 더 소요될 수 있습니다. 도보 이동 또는 다른 교통수단 이용을 고려하세요.",
+            "alt_text": "일본 거리 풍경 이미지"
+          },
+          {
+            "title": "주의사항",
+            "content": "새해 첫 참배 기간에는 많은 인파가 몰릴 것으로 예상됩니다. 소지품 관리에 유의하시고, 현지 교통 안내에 따라 안전하게 여행하시길 바랍니다.",
+            "alt_text": "사람들이 붐비는 일본 축제 현장"
+          }
+        ],
+        "caption": "🇯🇵 2027년 새해, 가마쿠라 츠루오카 하치만궁 방문 예정이라면 주목! ⛩️\n\n새해 첫 참배 기간, 츠루오카 하치만궁 주변 도심에서 교통 통제가 실시됩니다.\n\n✅ 통제 기간: 12월 31일 23시 ~ 1월 1일 17시, 1월 2일·3일 각 9시 ~ 17시\n\n여행 계획에 차질 없도록 미리 확인하시고 안전하고 즐거운 일본 여행 되세요! ✈️",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#가마쿠라",
+          "#츠루오카하치만궁",
+          "#일본교통",
+          "#새해여행",
+          "#일본명소",
+          "#2027년",
+          "#여행정보",
+          "#일본가볼만한곳",
+          "#일본축제",
+          "#일본새해",
+          "#교통통제",
+          "#여행꿀팁",
+          "#해외여행"
+        ],
+        "alt_texts": [
+          "가마쿠라 츠루오카 하치만궁 전경",
+          "일본 전통 건축물 이미지",
+          "일본 기차 승강장 이미지",
+          "일본 거리 풍경 이미지",
+          "사람들이 붐비는 일본 축제 현장"
+        ]
+      },
+      "marketer_analysis": "타겟: 2027년 새해 일본 가마쿠라 지역 방문 예정인 한국인 여행자 / 최적 게시 시간: 오후 6시 ~ 9시 / 기대 반응: 정보 습득 및 여행 계획 반영 / 이 콘텐츠의 강점: 실질적인 교통 통제 정보 제공으로 여행 중 발생할 수 있는 불편함 사전 예방",
+      "image": {
+        "keyword": "Kamakura, Tsurugaoka Hachimangu Shrine, Japanese New Year, traffic control, public transportation, shrine, travel information",
+        "unsplash_url": "https://unsplash.com/s/photos/Kamakura,-Tsurugaoka-Hachimangu-Shrine,-Japanese-New-Year,-traffic-control,-public-transportation,-shrine,-travel-information",
+        "pexels_url": "https://www.pexels.com/search/Kamakura,%20Tsurugaoka%20Hachimangu%20Shrine,%20Japanese%20New%20Year,%20traffic%20control,%20public%20transportation,%20shrine,%20travel%20information/"
+      }
+    },
+    {
+      "id": "plan_299e8fbf",
+      "created_at": "2026-12-22T06:32:25.624680",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "成田山新勝寺、2027年初詣の混雑ピークは三が日11時～13時。1月中は成田駅付近から交通規制、京成は終夜運転も",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2166889.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "2027년 새해 첫날, 나리타산 신쇼지 방문 계획이라면 꼭 알아야 할 교통 정보!"
+      },
+      "content": {
+        "thumbnail_title": "⛩️2027년 나리타산 신쇼지 새해 첫날 교통 안내",
+        "cards": [
+          {
+            "title": "교통 규제",
+            "content": "2027년 1월 1일부터 1월 31일까지 JR 나리타역과 게이세이 나리타역 주변 도로에서 교통 규제가 실시됩니다. 특히 참배길 중심으로 차량 통행이 제한될 예정입니다.",
+            "alt_text": "나리타산 신쇼지 입구 도로 통제 안내 표지판"
+          },
+          {
+            "title": "혼잡 예상 시간",
+            "content": "2027년 새해 첫날(1월 1일) 가장 혼잡할 것으로 예상되는 시간은 오전 11시부터 오후 1시 사이입니다.",
+            "alt_text": "새해 첫날 신쇼지 인파 예상 그래픽"
+          },
+          {
+            "title": "게이세이 전철",
+            "content": "혼잡에 대비하여 게이세이 전철에서는 1월 1일 새벽부터 종야 운전을 실시할 예정입니다. 막차 시간에 구애받지 않고 방문 가능합니다.",
+            "alt_text": "게이세이 전철 종야 운전 안내 이미지"
+          },
+          {
+            "title": "교통 규제 변동",
+            "content": "실제 교통 상황에 따라 통제 시간은 변동될 수 있습니다. 방문 전 최신 정보를 확인하는 것이 중요합니다.",
+            "alt_text": "교통 상황 변동 가능성 안내 아이콘"
+          },
+          {
+            "title": "꿀팁",
+            "content": "혼잡을 피하고 싶다면 1월 1일 오전 11시 이전 또는 오후 1시 이후 방문을 추천합니다. 대중교통 이용 시에는 게이세이 전철 종야 운전을 활용해 보세요.",
+            "alt_text": "새해 첫날 나리타산 신쇼지 방문 꿀팁"
+          }
+        ],
+        "caption": "✈️ 2027년 새해, 나리타산 신쇼지 방문 계획 중이신가요? 1월 1일부터 31일까지 나리타역 주변 도로에서 교통 규제가 실시되니 꼭 참고하세요! 특히 1월 1일은 오전 11시부터 오후 1시까지 혼잡이 예상됩니다. 게이세이 전철은 종야 운전을 실시하니 편하게 다녀오세요! 💖\n\n✨ 나리타산 신쇼지 방문 예정이라면 이 정보 꼭 저장하세요!",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#나리타산신쇼지",
+          "#일본교통",
+          "#새해여행",
+          "#2027년",
+          "#일본새해",
+          "#나리타",
+          "#일본축제",
+          "#일본정보",
+          "#여행정보",
+          "#해외여행",
+          "#자유여행",
+          "#여행스타그램",
+          "#일본"
+        ],
+        "alt_texts": [
+          "나리타산 신쇼지 입구 도로 통제 안내 표지판",
+          "새해 첫날 신쇼지 인파 예상 그래픽",
+          "게이세이 전철 종야 운전 안내 이미지",
+          "교통 상황 변동 가능성 안내 아이콘",
+          "새해 첫날 나리타산 신쇼지 방문 꿀팁"
+        ]
+      },
+      "marketer_analysis": "타겟: 2026년 말~2027년 초 일본 여행 예정인 한국인 / 최적 게시 시간: 여행 계획 시즌인 11월~12월, 오후 6시~9시 / 기대 반응: 정보 저장, 공유, 댓글 문의 / 이 콘텐츠의 강점: 새해 첫날 특정 관광지의 상세한 교통 정보를 제공하여 실질적인 도움 제공",
+      "image": {
+        "keyword": "Naritasan Shinsho-ji temple, New Year's Day, traffic control, Keisei train, crowd forecast",
+        "unsplash_url": "https://unsplash.com/s/photos/Naritasan-Shinsho-ji-temple,-New-Year's-Day,-traffic-control,-Keisei-train,-crowd-forecast",
+        "pexels_url": "https://www.pexels.com/search/Naritasan%20Shinsho-ji%20temple,%20New%20Year's%20Day,%20traffic%20control,%20Keisei%20train,%20crowd%20forecast/"
+      }
+    },
     {
       "id": "plan_cd5ac813",
       "created_at": "2026-12-22T03:56:23.787543",
@@ -923,160 +1077,6 @@
         "keyword": "Zoff Snoopy collaboration eyeglasses",
         "unsplash_url": "https://unsplash.com/s/photos/Zoff-Snoopy-collaboration-eyeglasses",
         "pexels_url": "https://www.pexels.com/search/Zoff%20Snoopy%20collaboration%20eyeglasses/"
-      }
-    },
-    {
-      "id": "plan_b0b463df",
-      "created_at": "2026-12-19T02:10:05.704141",
-      "category": "hotplace",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "スヌーピータウンショップ 東京駅店がリニューアル。駅長姿をデザインした限定アイテムなど",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2166056.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "도쿄역에서만 만날 수 있는 특별한 스누피 굿즈!"
-      },
-      "content": {
-        "thumbnail_title": "✨도쿄역 스누피 타운 리뉴얼!✨",
-        "cards": [
-          {
-            "title": "도쿄역 스누피 타운",
-            "content": "12월 4일, 도쿄역 캐릭터 스트리트 내 '스누피 타운샵 도쿄역점'이 새롭게 리뉴얼 오픈했어요! 기존 매장보다 넓어진 공간에서 만나요.",
-            "alt_text": "새롭게 단장한 스누피 타운샵 도쿄역점 외관"
-          },
-          {
-            "title": "한정판 굿즈!",
-            "content": "이번 리뉴얼을 기념해, 역장 유니폼을 입은 스누피 한정판 아이템들이 출시되었어요! 🐻‍✈️ 특별한 기념품으로 딱이에요.",
-            "alt_text": "역장 유니폼을 입은 스누피 한정판 굿즈 이미지"
-          },
-          {
-            "title": "다양한 스누피 상품",
-            "content": "귀여운 스누피 인형, 문구류, 생활용품 등 다양한 스누피 관련 상품들을 만나볼 수 있답니다. 📚",
-            "alt_text": "스누피 타운샵 내부의 다양한 상품 진열 모습"
-          },
-          {
-            "title": "도쿄역 방문 시 필수 코스",
-            "content": "일본 여행 중 도쿄역에 들른다면, 이곳은 꼭 방문해야 할 스팟! 📍 스누피 팬이라면 놓치지 마세요.",
-            "alt_text": "도쿄역 내 캐릭터 스트리트 안내 표지판"
-          },
-          {
-            "title": "방문 팁",
-            "content": "인기 상품은 조기 품절될 수 있으니, 원하는 상품이 있다면 오픈 시간에 맞춰 방문하는 것을 추천드려요! 🏃‍♀️",
-            "alt_text": "매장 앞에서 줄 서 있는 사람들의 모습 (예시)"
-          }
-        ],
-        "caption": "💖 스누피 팬들 주목! 💖 도쿄역 스누피 타운샵이 12월 4일 새롭게 리뉴얼 오픈했어요! 🐻‍✈️ 역장 스누피 한정판 굿즈는 물론, 더욱 넓어진 공간에서 다양한 스누피 상품들을 만나볼 수 있답니다. 도쿄 여행 필수 코스로 찜콩! 📍\n\n#일본여행 #도쿄여행 #스누피 #스누피타운 #도쿄역 #캐릭터굿즈 #한정판 #일본쇼핑 #도쿄핫플 #플라잉재팬 #여행정보 #일본쇼핑리스트 #도쿄쇼핑 #스누피그램 #여행스타그램",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#도쿄여행",
-          "#스누피",
-          "#스누피타운",
-          "#도쿄역",
-          "#캐릭터굿즈",
-          "#한정판",
-          "#일본쇼핑",
-          "#도쿄핫플",
-          "#여행정보",
-          "#일본쇼핑리스트",
-          "#도쿄쇼핑",
-          "#스누피그램",
-          "#여행스타그램"
-        ],
-        "alt_texts": [
-          "새롭게 단장한 스누피 타운샵 도쿄역점 외관",
-          "역장 유니폼을 입은 스누피 한정판 굿즈 이미지",
-          "스누피 타운샵 내부의 다양한 상품 진열 모습",
-          "도쿄역 내 캐릭터 스트리트 안내 표지판",
-          "매장 앞에서 줄 서 있는 사람들의 모습 (예시)"
-        ]
-      },
-      "marketer_analysis": "타겟: 스누피 팬, 캐릭터 굿즈 관심 있는 한국인 여행객 / 최적 게시 시간: 평일 오후 1시 ~ 3시 / 기대 반응: 스누피 굿즈 정보에 대한 높은 관심 및 공유 / 이 콘텐츠의 강점: 도쿄역에서만 구매 가능한 희소성 있는 한정판 굿즈 정보 제공",
-      "image": {
-        "keyword": "Snoopy Town Tokyo Station new store limited edition merchandise",
-        "unsplash_url": "https://unsplash.com/s/photos/Snoopy-Town-Tokyo-Station-new-store-limited-edition-merchandise",
-        "pexels_url": "https://www.pexels.com/search/Snoopy%20Town%20Tokyo%20Station%20new%20store%20limited%20edition%20merchandise/"
-      }
-    },
-    {
-      "id": "plan_8fb757a9",
-      "created_at": "2026-12-19T02:09:59.903108",
-      "category": "hotplace",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "セブンで発売「ハローキティ」リップチャーム＆コスメポーチ。クラシカルなチェック柄で登場、ズボラに優しいブリルミー第6弾コラボ",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2166220.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 편의점 신상 굿즈, 귀여운 산리오 캐릭터와 함께라면 쇼핑이 즐거워져요!"
-      },
-      "content": {
-        "thumbnail_title": "💖세븐일레븐X산리오💖 신상 굿즈!",
-        "cards": [
-          {
-            "title": "콜라보 신상",
-            "content": "일본 세븐일레븐에서 'BRILMY'와 '헬로키티'의 세 번째 협업 신상 굿즈가 12월 18일에 출시되었어요. 이번엔 클래식한 체크 패턴으로 더욱 특별함을 더했답니다.",
-            "alt_text": "세븐일레븐에서 판매하는 헬로키티 콜라보 굿즈 이미지"
-          },
-          {
-            "title": "실용성 UP!",
-            "content": "이번 신상은 '귀차니즘'을 가진 사람들도 쉽게 사용할 수 있도록 디자인된 뷰티 브랜드 'BRILMY'와 함께했어요. 립 참과 파우치 두 가지 아이템으로 구성되어 있어요.",
-            "alt_text": "헬로키티 립 참과 코스메틱 파우치 세트 이미지"
-          },
-          {
-            "title": "어디서 구매?",
-            "content": "일본 전역의 세븐일레븐 매장에서 만나볼 수 있어요. 여행 중 세븐일레븐에 들를 계획이라면 꼭 확인해보세요!",
-            "alt_text": "일본 세븐일레븐 매장 외부 간판 이미지"
-          },
-          {
-            "title": "가격 정보",
-            "content": "립 참은 1,969엔, 코스메틱 파우치는 2,409엔에 판매됩니다. (가격은 변동될 수 있습니다.)",
-            "alt_text": "헬로키티 굿즈 가격표 이미지"
-          },
-          {
-            "title": "쇼핑 꿀팁!",
-            "content": "한정판으로 출시되어 조기 품절될 수 있으니, 마음에 드는 상품이라면 서둘러 구매하는 것이 좋아요. 여행 기념품으로도 최고랍니다!",
-            "alt_text": "쇼핑백에 담긴 헬로키티 굿즈 이미지"
-          }
-        ],
-        "caption": "💖일본 세븐일레븐에서 만나는 헬로키티의 깜짝 선물!💖 \nBRILMY와 헬로키티의 세 번째 콜라보 신상이 12월 18일부터 일본 전역 세븐일레븐에서 판매 시작했어요! 😭✨\n클래식한 체크 패턴의 립 참과 파우치는 여행 중에도, 일상에서도 유용하게 사용할 수 있을 거예요. \n귀여운 산리오 굿즈로 일본 여행의 즐거움을 더해보세요! ✈️💖\n\n#일본여행 #세븐일레븐 #헬로키티 #산리오 #일본쇼핑 #굿즈 #한정판 #일본편의점 #여행준비 #일본기념품 #쇼핑리스트 #일본생활 #플라잉재팬 #여행정보 #득템",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#세븐일레븐",
-          "#헬로키티",
-          "#산리오",
-          "#일본쇼핑",
-          "#일본굿즈",
-          "#한정판",
-          "#일본편의점",
-          "#여행준비",
-          "#일본기념품",
-          "#쇼핑리스트",
-          "#일본생활",
-          "#여행정보",
-          "#득템"
-        ],
-        "alt_texts": [
-          "세븐일레븐에서 판매하는 헬로키티 콜라보 굿즈 이미지",
-          "헬로키티 립 참과 코스메틱 파우치 세트 이미지",
-          "일본 세븐일레븐 매장 외부 간판 이미지",
-          "헬로키티 굿즈 가격표 이미지",
-          "쇼핑백에 담긴 헬로키티 굿즈 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중인 2030 여성 / 최적 게시 시간: 오후 7-9시 / 기대 반응: '너무 귀여워요!', '당장 사러 가야지!', '정보 감사합니다!' 등 긍정적인 댓글 및 저장 / 이 콘텐츠의 강점: 최신 출시 정보, 실용성, 귀여운 비주얼, 구매처 및 가격 정보 명확화",
-      "image": {
-        "keyword": "Hello Kitty, Seven Eleven, Japan, collaboration, cosmetic pouch, lip charm, check pattern, limited edition, cute, travel souvenir",
-        "unsplash_url": "https://unsplash.com/s/photos/Hello-Kitty,-Seven-Eleven,-Japan,-collaboration,-cosmetic-pouch,-lip-charm,-check-pattern,-limited-edition,-cute,-travel-souvenir",
-        "pexels_url": "https://www.pexels.com/search/Hello%20Kitty,%20Seven%20Eleven,%20Japan,%20collaboration,%20cosmetic%20pouch,%20lip%20charm,%20check%20pattern,%20limited%20edition,%20cute,%20travel%20souvenir/"
       }
     }
   ]
