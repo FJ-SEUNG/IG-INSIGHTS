@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-21T05:17:32.841232",
+  "last_updated": "2026-12-22T03:56:25.787788",
   "plans": [
+    {
+      "id": "plan_cd5ac813",
+      "created_at": "2026-12-22T03:56:23.787543",
+      "category": "tips",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "伊勢神宮、大晦日～1月4日20時は終日参拝が可能。周辺は1月末まで交通規制、近鉄の初詣割引きっぷも",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2166607.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "연말연시 일본 여행 시 꼭 알아야 할 이세신궁 참배 시간 및 교통 정보!"
+      },
+      "content": {
+        "thumbnail_title": "✨이세신궁 연말연시 참배✨",
+        "cards": [
+          {
+            "title": "참배 시간",
+            "content": "2027년 연말연시, 이세신궁은 12월 31일 5시부터 1월 4일 20시까지 종일 참배 가능합니다. 특히 1월 1일부터 1월 3일까지는 삼가일로 종일 참배할 수 있어요.",
+            "alt_text": "이세신궁 본전 전경"
+          },
+          {
+            "title": "1월 5-6일",
+            "content": "1월 5일과 6일에는 오전 5시부터 오후 8시까지 참배가 가능하며, 1월 7일 이후부터는 오전 5시부터 오후 6시까지 참배 시간을 운영합니다.",
+            "alt_text": "이세신궁 참배객들 모습"
+          },
+          {
+            "title": "교통 통제",
+            "content": "이세신궁 주변은 1월 말까지 교통 통제가 실시됩니다. 자가용 이용 시 미리 교통 정보를 확인하고 방문하는 것이 좋습니다.",
+            "alt_text": "이세신궁 주변 도로 표지판"
+          },
+          {
+            "title": "교통 할인",
+            "content": "긴테츠(近鉄)에서는 연말연시 특별 참배를 위한 할인 티켓을 판매합니다. 긴테츠를 이용하면 편리하고 경제적으로 이세신궁을 방문할 수 있어요.",
+            "alt_text": "긴테츠 열차 이미지"
+          },
+          {
+            "title": "방문 팁",
+            "content": "연말연시는 많은 참배객으로 붐빌 수 있으니, 여유로운 참배를 원한다면 이른 시간 방문을 추천합니다. 따뜻한 옷차림은 필수!",
+            "alt_text": "이세신궁의 신성한 분위기"
+          }
+        ],
+        "caption": "일본의 대표 성지, 이세신궁! 🎌 연말연시 특별 참배 시간에 맞춰 방문 계획 세우고 계신가요? \n\n✅ 12/31~1/4 종일 참배 가능 (삼가일 24시간)\n✅ 1/5~1/6 오전 5시 ~ 오후 8시\n✅ 1/7~ 오전 5시 ~ 오후 6시\n\n🎉 1월 말까지 교통 통제 예정이니 대중교통 이용 추천!\n\n새해 소원 빌러 이세신궁으로 떠나보세요! ✨\n\n#이세신궁 #일본여행 #연말여행 #새해여행 #일본신사 #일본축제 #플라잉재팬 #일본정보",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#이세신궁",
+          "#일본신사",
+          "#일본연말",
+          "#일본새해",
+          "#일본축제",
+          "#일본교통",
+          "#일본여행정보",
+          "#일본관광",
+          "#여행정보",
+          "#일본가볼만한곳",
+          "#미에현",
+          "#일본성지",
+          "#새해복많이받으세요"
+        ],
+        "alt_texts": [
+          "이세신궁 본전 전경",
+          "이세신궁 참배객들 모습",
+          "이세신궁 주변 도로 표지판",
+          "긴테츠 열차 이미지",
+          "이세신궁의 신성한 분위기"
+        ]
+      },
+      "marketer_analysis": "타겟: 연말연시 일본 여행 예정인 한국인 여행자 / 최적 게시 시간: 오후 6시 ~ 8시 / 기대 반응: 정보성 콘텐츠에 대한 높은 관심, 댓글 문의 증가 / 이 콘텐츠의 강점: 시기적절한 정보 제공, 구체적인 수치 및 정보 포함",
+      "image": {
+        "keyword": "Ise Jingu, Japanese shrine, New Year's visit, travel information, Japan",
+        "unsplash_url": "https://unsplash.com/s/photos/Ise-Jingu,-Japanese-shrine,-New-Year's-visit,-travel-information,-Japan",
+        "pexels_url": "https://www.pexels.com/search/Ise%20Jingu,%20Japanese%20shrine,%20New%20Year's%20visit,%20travel%20information,%20Japan/"
+      }
+    },
+    {
+      "id": "plan_e7cbbca7",
+      "created_at": "2026-12-22T03:56:17.638318",
+      "category": "tips",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "川崎大師、大晦日22時～三が日に交通規制。駅からは歩行者用道路に、京急の大師線増発や直通バスも",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2166577.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "새해 첫날, 가와사키 대사 참배 계획 중이라면 꼭 알아야 할 교통 통제 정보!"
+      },
+      "content": {
+        "thumbnail_title": "🎍가와사키 대사 교통 통제 🚨",
+        "cards": [
+          {
+            "title": "교통 통제 기간",
+            "content": "2027년 새해 첫날, 가와사키 대사 주변 도로가 통제됩니다. 대망의 12월 31일 밤 10시부터 1월 1일 저녁 7시까지, 그리고 1월 2일과 3일에도 각각 오전 10시부터 저녁 7시까지 차량 통행이 금지됩니다.",
+            "alt_text": "가와사키 대사 새해 교통 통제 기간 안내"
+          },
+          {
+            "title": "통제 구역",
+            "content": "가와사키 대사 경내뿐만 아니라 대사 공원 주변까지 넓은 범위가 통제 대상입니다. 대중교통 이용 시 도보 이동이 필요할 수 있으니 참고하세요.",
+            "alt_text": "가와사키 대사 교통 통제 구역 표시"
+          },
+          {
+            "title": "대중교통 증편",
+            "content": "이용객 편의를 위해 케이큐(京急) 다이시선 열차가 증편 운행됩니다. 또한, 직통 버스도 운행될 예정이니 교통 통제 기간에도 원활한 방문이 가능합니다.",
+            "alt_text": "케이큐 다이시선 열차 증편 및 직통 버스 운행 안내"
+          },
+          {
+            "title": "새해 첫 참배",
+            "content": "일본의 새해 첫 참배(하츠모데) 명소 중 하나인 가와사키 대사는 많은 인파가 몰릴 것으로 예상됩니다. 방문 계획이 있다면 미리 교통 정보를 확인하고 여유 있게 출발하는 것이 좋습니다.",
+            "alt_text": "가와사키 대사 새해 첫 참배 인파 예상"
+          },
+          {
+            "title": "꿀팁 & 주의사항",
+            "content": "교통 통제로 인해 평소보다 이동 시간이 길어질 수 있습니다. 대중교통 이용 시 환승 정보 및 막차 시간을 미리 확인하고, 짐이 많다면 택시나 렌터카 이용에 제약이 있을 수 있으니 주의하세요.",
+            "alt_text": "가와사키 대사 방문 시 꿀팁 및 주의사항"
+          }
+        ],
+        "caption": "2027년 새해, 가와사키 대사 방문 계획 있으신가요? 🎍\n\n12월 31일 밤 10시부터 1월 3일 저녁 7시까지 가와사키 대사 주변이 차량 통제됩니다. 🚨\n\n하지만 걱정 마세요! 케이큐 다이시선 열차 증편과 직통 버스가 운행될 예정입니다. 🚌\n\n새해 첫 참배, 교통 통제 정보 미리 확인하고 즐거운 여행 되세요! ✨\n\n#일본여행 #가와사키대사 #새해참배 #교통통제 #일본교통",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#가와사키대사",
+          "#새해참배",
+          "#하츠모데",
+          "#일본교통",
+          "#교통정보",
+          "#일본축제",
+          "#2027년",
+          "#여행꿀팁",
+          "#일본정보",
+          "#해외여행",
+          "#신년",
+          "#일본생활",
+          "#여행스타그램"
+        ],
+        "alt_texts": [
+          "가와사키 대사 새해 교통 통제 기간 안내",
+          "가와사키 대사 교통 통제 구역 표시",
+          "케이큐 다이시선 열차 증편 및 직통 버스 운행 안내",
+          "가와사키 대사 새해 첫 참배 인파 예상",
+          "가와사키 대사 방문 시 꿀팁 및 주의사항"
+        ]
+      },
+      "marketer_analysis": "타겟: 2027년 새해 시즌 가와사키 지역 방문 예정인 한국인 여행자 / 최적 게시 시간: 여행 계획을 세우는 저녁 시간대 또는 주말 / 기대 반응: 정보의 실용성으로 인한 저장 및 공유 증가 / 이 콘텐츠의 강점: 특정 기간의 매우 구체적인 교통 통제 정보 제공으로 즉각적인 도움 제공",
+      "image": {
+        "keyword": "Kawasaki Daishi temple, New Year's Eve, traffic control, public transportation, Japan travel",
+        "unsplash_url": "https://unsplash.com/s/photos/Kawasaki-Daishi-temple,-New-Year's-Eve,-traffic-control,-public-transportation,-Japan-travel",
+        "pexels_url": "https://www.pexels.com/search/Kawasaki%20Daishi%20temple,%20New%20Year's%20Eve,%20traffic%20control,%20public%20transportation,%20Japan%20travel/"
+      }
+    },
     {
       "id": "plan_361189fd",
       "created_at": "2026-12-21T05:17:30.841058",
@@ -923,160 +1077,6 @@
         "keyword": "Hello Kitty, Seven Eleven, Japan, collaboration, cosmetic pouch, lip charm, check pattern, limited edition, cute, travel souvenir",
         "unsplash_url": "https://unsplash.com/s/photos/Hello-Kitty,-Seven-Eleven,-Japan,-collaboration,-cosmetic-pouch,-lip-charm,-check-pattern,-limited-edition,-cute,-travel-souvenir",
         "pexels_url": "https://www.pexels.com/search/Hello%20Kitty,%20Seven%20Eleven,%20Japan,%20collaboration,%20cosmetic%20pouch,%20lip%20charm,%20check%20pattern,%20limited%20edition,%20cute,%20travel%20souvenir/"
-      }
-    },
-    {
-      "id": "plan_791db4e7",
-      "created_at": "2026-12-18T05:03:07.434489",
-      "category": "hotplace",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "韓国発「コンポーズコーヒー」日本1号店が新宿に上陸。12月24日から24時間営業",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2165992.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "한국인이 사랑하는 컴포즈커피, 일본 신주쿠에 24시간 오픈!"
-      },
-      "content": {
-        "thumbnail_title": "☕️컴포즈커피, 일본 상륙!🇯🇵",
-        "cards": [
-          {
-            "title": "컴포즈커피 일본 1호점",
-            "content": "한국의 인기 커피 브랜드 '컴포즈커피'가 드디어 일본에 상륙했습니다. 12월 24일, 도쿄 신주쿠에 1호점 '컴포즈커피 신주쿠 본점'이 오픈합니다.",
-            "alt_text": "컴포즈커피 신주쿠 본점 외관"
-          },
-          {
-            "title": "24시간 영업",
-            "content": "특히 이곳은 24시간 영업을 하기 때문에 언제든지 편하게 방문할 수 있습니다. 늦은 밤이나 이른 아침에도 맛있는 커피를 즐길 수 있다는 점이 큰 장점입니다.",
-            "alt_text": "24시간 영업 안내 문구"
-          },
-          {
-            "title": "위치 정보",
-            "content": "주소는 '도쿄도 신주쿠구 가부키초 2-19-10'입니다. 신주쿠 지역을 여행하신다면 꼭 들러보세요!",
-            "alt_text": "신주쿠 거리 풍경"
-          },
-          {
-            "title": "한국인 여행자에게 희소식",
-            "content": "일본 여행 중 익숙한 커피가 그리울 때, 혹은 밤늦게까지 영업하는 카페를 찾고 있을 때 완벽한 선택지가 될 것입니다.",
-            "alt_text": "컴포즈커피 로고"
-          },
-          {
-            "title": "오픈 기념 이벤트?",
-            "content": "현재 오픈 기념 특별 이벤트 정보는 아직 공개되지 않았습니다. 오픈 후 방문하여 어떤 프로모션이 있는지 직접 확인해보세요!",
-            "alt_text": "커피잔과 케이크"
-          }
-        ],
-        "caption": "드디어 컴포즈커피가 일본에 진출합니다! ☕️🇯🇵\n12월 24일, 도쿄 신주쿠에 '컴포즈커피 신주쿠 본점'이 오픈하며, 무려 24시간 영업을 한다고 해요.\n일본 여행 중 익숙한 맛이 그리울 때, 혹은 늦은 밤 커피가 생각날 때 최고의 장소가 될 거예요.\n신주쿠 방문 예정이시라면 꼭 들러보세요! 😉\n\n#컴포즈커피 #일본컴포즈커피 #컴포즈커피신주쿠 #일본카페 #도쿄카페 #신주쿠카페 #일본여행 #한국카페 #해외진출 #24시간카페 #도쿄여행 #신주쿠 #일본디저트 #플라잉재팬",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#컴포즈커피",
-          "#컴포즈커피일본",
-          "#컴포즈커피신주쿠",
-          "#도쿄카페",
-          "#신주쿠카페",
-          "#일본카페",
-          "#24시간카페",
-          "#도쿄여행",
-          "#신주쿠",
-          "#해외진출",
-          "#한국카페",
-          "#일본디저트",
-          "#여행꿀팁"
-        ],
-        "alt_texts": [
-          "컴포즈커피 신주쿠 본점 외관",
-          "24시간 영업 안내 문구",
-          "신주쿠 거리 풍경",
-          "컴포즈커피 로고",
-          "커피잔과 케이크"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중인 20-40대 한국인 / 최적 게시 시간: 평일 오후 5-7시 / 기대 반응: 신규 오픈 정보에 대한 높은 관심, 방문 인증샷 및 후기 기대 / 이 콘텐츠의 강점: 한국인에게 매우 익숙하고 인기 있는 브랜드의 일본 상륙이라는 점, 24시간 영업이라는 실용적인 정보 제공",
-      "image": {
-        "keyword": "compose coffee japan shinjuku",
-        "unsplash_url": "https://unsplash.com/s/photos/compose-coffee-japan-shinjuku",
-        "pexels_url": "https://www.pexels.com/search/compose%20coffee%20japan%20shinjuku/"
-      }
-    },
-    {
-      "id": "plan_ba998cb1",
-      "created_at": "2026-12-18T05:03:02.068733",
-      "category": "tips",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "JALの燃油サーチャージ、1～2月発券分は値上げ。韓国7400円、欧米豪6万5000円",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2166011.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 항공권 구매 예정이라면 주목! JAL 유류할증료 인상 소식과 함께 미리 준비해야 할 꿀팁까지!"
-      },
-      "content": {
-        "thumbnail_title": "✈️JAL 유류할증료 ✈️ 인상!",
-        "cards": [
-          {
-            "title": "JAL 유류할증료 인상",
-            "content": "JAL(일본항공)의 2024년 1월 1일부터 2월 28일까지 발권하는 항공권에 대한 유류할증료가 인상됩니다. 한국 노선은 7,400원, 미주/유럽/호주 노선은 65,000원이 각각 오릅니다.",
-            "alt_text": "JAL 항공권 유류할증료 인상 안내"
-          },
-          {
-            "title": "인상 전 발권 고려",
-            "content": "일본 여행 계획이 있다면, 유류할증료 인상 전에 미리 발권하는 것이 비용 절약에 도움이 될 수 있습니다. 특히 1월 말 이전에 발권을 완료하는 것이 유리합니다.",
-            "alt_text": "항공권 발권 일자 확인 이미지"
-          },
-          {
-            "title": "다른 항공사 비교",
-            "content": "JAL 외에도 다른 항공사의 유류할증료 정책을 비교해보는 것이 좋습니다. 항공권 가격 비교 사이트나 각 항공사 홈페이지를 통해 최신 정보를 확인하세요.",
-            "alt_text": "항공권 가격 비교 화면"
-          },
-          {
-            "title": "환율 변동 주시",
-            "content": "유류할증료 인상과 더불어 엔화 환율 변동도 함께 고려해야 합니다. 환율 추이를 지켜보며 항공권 구매 시점을 결정하는 것이 현명합니다.",
-            "alt_text": "엔화 환율 그래프"
-          },
-          {
-            "title": "여행 준비 꿀팁",
-            "content": "항공권 외에도 숙소, 교통패스, 여행자 보험 등 미리 예약하고 준비해야 할 사항들이 많습니다. 여유를 가지고 꼼꼼하게 체크하여 즐거운 일본 여행을 계획하세요!",
-            "alt_text": "여행 준비물 목록"
-          }
-        ],
-        "caption": "✈️ JAL 유류할증료 인상 안내 ✈️\n\n일본 여행 준비 중이신 플라잉재팬 팔로워분들 주목! 📢\nJAL(일본항공)의 1월 1일부터 2월 28일까지 발권하는 항공권에 대한 유류할증료가 인상됩니다. 한국 노선은 7,400원, 미주/유럽/호주 노선은 65,000원이 오르니, 여행 계획이 있다면 서둘러 발권하는 것이 좋겠죠? 😉\n\n#JAL #일본항공 #유류할증료 #항공권 #일본여행 #여행준비 #플라잉재팬",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#JAL",
-          "#일본항공",
-          "#유류할증료",
-          "#항공권",
-          "#일본항공권",
-          "#여행정보",
-          "#일본",
-          "#해외여행",
-          "#여행팁",
-          "#항공사",
-          "#여행계획",
-          "#일본자유여행",
-          "#일본가볼만한곳"
-        ],
-        "alt_texts": [
-          "JAL 항공권 유류할증료 인상 안내",
-          "항공권 발권 일자 확인 이미지",
-          "항공권 가격 비교 화면",
-          "엔화 환율 그래프",
-          "여행 준비물 목록"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중인 20-40대 한국인 / 최적 게시 시간: 평일 오후 6-8시, 주말 오후 1-3시 / 기대 반응: 정보성 게시글 공유 및 댓글 문의 / 이 콘텐츠의 강점: 시의성 있는 정보와 실질적인 절약 팁 제공",
-      "image": {
-        "keyword": "Japan Airlines, fuel surcharge, flight ticket, travel, economy, cost saving",
-        "unsplash_url": "https://unsplash.com/s/photos/Japan-Airlines,-fuel-surcharge,-flight-ticket,-travel,-economy,-cost-saving",
-        "pexels_url": "https://www.pexels.com/search/Japan%20Airlines,%20fuel%20surcharge,%20flight%20ticket,%20travel,%20economy,%20cost%20saving/"
       }
     }
   ]
