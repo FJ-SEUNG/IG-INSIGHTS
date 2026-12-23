@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-23T03:19:52.160378",
+  "last_updated": "2026-12-23T05:49:07.895148",
   "plans": [
+    {
+      "id": "plan_d842ca59",
+      "created_at": "2026-12-23T05:49:05.894977",
+      "category": "breaking",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "浅草寺の2027年初詣、雷門通り・並木通りで交通規制。都営バス迂回や境内の混雑ライブカメラも",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2167244.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "새해 첫날, 도쿄 아사쿠사 센소지 방문 계획이라면 꼭 알아야 할 교통 통제 정보!"
+      },
+      "content": {
+        "thumbnail_title": "⛩️2027 아사쿠사 교통 통제!⛩️",
+        "cards": [
+          {
+            "title": "교통 통제 기간",
+            "content": "2026년 12월 31일 ~ 2027년 1월 3일까지, 아사쿠사 센소지 주변 주요 도로의 차량 통행이 전면 금지됩니다.",
+            "alt_text": "2027년 1월 1일, 아사쿠사 센소지 주변 도로의 차량 통제 표지판"
+          },
+          {
+            "title": "통제 구간",
+            "content": "특히, 많은 관광객이 찾는 가미나리몬(雷門) 거리와 나미키(並木) 거리에서 교통 통제가 이루어질 예정입니다.",
+            "alt_text": "아사쿠사 가미나리몬 앞에서 촬영한 혼잡한 거리 모습"
+          },
+          {
+            "title": "대중교통 우회",
+            "content": "도영 버스 노선도 해당 기간 동안 우회 운행되므로, 대중교통 이용 시 경로 변경을 확인해야 합니다.",
+            "alt_text": "도쿄 지하철 노선도와 버스 노선이 표시된 지도"
+          },
+          {
+            "title": "혼잡 예상",
+            "content": "새해 첫날, 센소지를 방문하려는 인파로 인해 매우 혼잡할 것으로 예상됩니다. 미리 계획을 세우는 것이 좋습니다.",
+            "alt_text": "새해 첫날, 아사쿠사 센소지 경내에 새해 소원을 빌기 위해 줄 서 있는 사람들"
+          },
+          {
+            "title": "실시간 정보 확인",
+            "content": "혼잡 상황 및 실시간 교통 정보를 확인할 수 있는 라이브 카메라를 활용하여 방문 계획을 세우는 것을 추천합니다.",
+            "alt_text": "아사쿠사 센소지 경내를 비추는 CCTV 화면 캡처"
+          }
+        ],
+        "caption": "2027년 새해, 도쿄 아사쿠사 센소지 방문 예정이신가요? 🇯🇵\n12월 31일부터 1월 3일까지 가미나리몬 거리와 나미키 거리에서 차량 통제가 실시됩니다. 🚗🚫\n대중교통 이용 시 버스 우회 노선도 꼭 확인하세요! 🚌\n혼잡 예상되니, 실시간 카메라로 상황 체크하고 여유로운 새해 맞이하세요! ✨\n\n#아사쿠사 #센소지 #도쿄여행 #일본새해 #교통정보 #2027년 #새해맞이 #일본축제 #여행꿀팁 #플라잉재팬 #일본여행 #도쿄 #여행스타그램 #새해여행 #꿀팁",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#아사쿠사",
+          "#센소지",
+          "#도쿄여행",
+          "#일본새해",
+          "#교통정보",
+          "#2027년",
+          "#새해맞이",
+          "#일본축제",
+          "#여행꿀팁",
+          "#도쿄",
+          "#여행스타그램",
+          "#새해여행",
+          "#꿀팁"
+        ],
+        "alt_texts": [
+          "2027년 1월 1일, 아사쿠사 센소지 주변 도로의 차량 통제 표지판",
+          "아사쿠사 가미나리몬 앞에서 촬영한 혼잡한 거리 모습",
+          "도쿄 지하철 노선도와 버스 노선이 표시된 지도",
+          "새해 첫날, 아사쿠사 센소지 경내에 새해 소원을 빌기 위해 줄 서 있는 사람들",
+          "아사쿠사 센소지 경내를 비추는 CCTV 화면 캡처"
+        ]
+      },
+      "marketer_analysis": "타겟: 2026년 말 ~ 2027년 초 일본, 특히 도쿄 방문 예정인 한국인 여행자 / 최적 게시 시간: 여행 계획 시즌인 2~3개월 전, 또는 실제 방문 직전 / 기대 반응: 정보의 실용성으로 인한 저장 및 공유 / 이 콘텐츠의 강점: 시기적절한 교통 통제 정보로 여행 계획에 필수적인 도움 제공",
+      "image": {
+        "keyword": "Asakusa Senso-ji temple, Tokyo, Japan, New Year's Day, traffic control, road closure, public transportation, bus detour, crowded, live camera",
+        "unsplash_url": "https://unsplash.com/s/photos/Asakusa-Senso-ji-temple,-Tokyo,-Japan,-New-Year's-Day,-traffic-control,-road-closure,-public-transportation,-bus-detour,-crowded,-live-camera",
+        "pexels_url": "https://www.pexels.com/search/Asakusa%20Senso-ji%20temple,%20Tokyo,%20Japan,%20New%20Year's%20Day,%20traffic%20control,%20road%20closure,%20public%20transportation,%20bus%20detour,%20crowded,%20live%20camera/"
+      }
+    },
+    {
+      "id": "plan_c50b473a",
+      "created_at": "2026-12-23T05:48:58.418586",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "成田空港、国際線施設使用料を最大640円値上げ。1タミ・2タミ出国は3100円に",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2167326.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 여행 준비 중이라면 꼭 확인해야 할 나리타 공항 이용료 인상 소식!"
+      },
+      "content": {
+        "thumbnail_title": "✈️나리타 공항 이용료 인상! ✈️",
+        "cards": [
+          {
+            "title": "이용료 인상",
+            "content": "2027년 4월 1일 발권분부터 국제선 여객 서비스 시설 사용료(PSFC)가 인상됩니다. ✈️",
+            "alt_text": "나리타 공항 이용료 인상 관련 안내문"
+          },
+          {
+            "title": "구체적 금액",
+            "content": "1터미널, 2터미널 출국 시 기존보다 최대 640엔 인상된 3,100엔이 적용될 예정입니다. 💰",
+            "alt_text": "인상된 나리타 공항 이용료 금액 표시"
+          },
+          {
+            "title": "징수 방식",
+            "content": "인상된 요금은 항공권 구매 시 자동으로 징수되므로, 별도의 절차 없이 결제됩니다. 💳",
+            "alt_text": "항공권 구매 시 요금 자동 징수 안내"
+          },
+          {
+            "title": "영향",
+            "content": "이번 인상은 일본 여행 경비에 영향을 줄 수 있으니, 여행 계획 시 참고하시는 것이 좋습니다. 🗓️",
+            "alt_text": "일본 여행 계획 세우는 모습"
+          },
+          {
+            "title": "여행 팁",
+            "content": "인상 시점을 고려하여 항공권을 미리 예약하거나, 인상 후 여행 계획이라면 예산을 넉넉하게 잡는 것을 추천합니다. 👍",
+            "alt_text": "여행 예산 계획 팁"
+          }
+        ],
+        "caption": "🚨 나리타 공항 이용료 인상 예정 소식! 🚨\n\n2027년 4월 1일부터 나리타 공항 국제선 이용료가 인상됩니다. ✈️\n\n1, 2터미널 출국 시 최대 640엔 인상된 3,100엔이 적용될 예정이며, 항공권 구매 시 자동 징수됩니다. 💰\n\n일본 여행 준비 중이라면 꼭 확인하시고, 예산 계획에 참고하세요! 😉\n\n#일본여행 #나리타공항 #항공권 #여행경비 #여행꿀팁 #플라잉재팬",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#나리타공항",
+          "#도쿄여행",
+          "#일본항공권",
+          "#여행정보",
+          "#해외여행",
+          "#일본입국",
+          "#여행준비",
+          "#일본생활",
+          "#여행팁",
+          "#공항이용료",
+          "#2027년",
+          "#여행예산",
+          "#필수정보"
+        ],
+        "alt_texts": [
+          "나리타 공항 이용료 인상 관련 안내문",
+          "인상된 나리타 공항 이용료 금액 표시",
+          "항공권 구매 시 요금 자동 징수 안내",
+          "일본 여행 계획 세우는 모습",
+          "여행 예산 계획 팁"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행을 계획 중인 한국인 여행자 / 최적 게시 시간: 평일 저녁 8시 ~ 10시 / 기대 반응: 정보 습득 및 공유, 여행 계획 수정 / 이 콘텐츠의 강점: 실질적인 비용 정보로 여행 계획에 직접적인 영향을 주는 필수 정보 제공",
+      "image": {
+        "keyword": "narita airport fee increase notice",
+        "unsplash_url": "https://unsplash.com/s/photos/narita-airport-fee-increase-notice",
+        "pexels_url": "https://www.pexels.com/search/narita%20airport%20fee%20increase%20notice/"
+      }
+    },
     {
       "id": "plan_65203812",
       "created_at": "2026-12-23T03:19:50.160199",
@@ -923,160 +1077,6 @@
         "keyword": "snoopy gelato pique collaboration pajamas japan",
         "unsplash_url": "https://unsplash.com/s/photos/snoopy-gelato-pique-collaboration-pajamas-japan",
         "pexels_url": "https://www.pexels.com/search/snoopy%20gelato%20pique%20collaboration%20pajamas%20japan/"
-      }
-    },
-    {
-      "id": "plan_4883eb8a",
-      "created_at": "2026-12-20T01:56:20.322783",
-      "category": "transport",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "ジェットスター、国内17路線が片道3790円～の「スーパースターセール」実施中。2027年上半期搭乗分が対象",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2166104.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 국내선 최저가 3,790엔부터! 2027년 상반기까지 초특가 찬스!"
-      },
-      "content": {
-        "thumbnail_title": "✈️일본 최저가 3,790엔!✈️",
-        "cards": [
-          {
-            "title": "특가 찬스!",
-            "content": "일본 최대 저가 항공사 중 하나인 제트스타가 '슈퍼스타 세일'을 진행합니다. 2027년 1월 3일부터 6월 30일까지 탑승 가능한 일본 국내선 항공권을 편도 3,790엔부터 구매할 수 있습니다.",
-            "alt_text": "제트스타 항공권 특가 세일 안내"
-          },
-          {
-            "title": "세일 기간",
-            "content": "이번 특가 세일은 12월 18일 오후 12시부터 12월 23일 오후 4시 59분까지 진행됩니다. 놓치면 후회할 가격이니 서둘러 예약하세요!",
-            "alt_text": "제트스타 슈퍼스타 세일 기간"
-          },
-          {
-            "title": "대상 노선",
-            "content": "일본 국내선 17개 노선이 이번 세일 대상입니다. (노선별로 탑승 가능 기간 상이)",
-            "alt_text": "제트스타 일본 국내선 노선 지도"
-          },
-          {
-            "title": "탑승 기간",
-            "content": "2027년 1월 3일부터 2027년 6월 30일까지 탑승 가능한 항공권이 대상입니다. 2027년 상반기 일본 여행 계획이 있다면 절호의 기회입니다.",
-            "alt_text": "2027년 상반기 제트스타 탑승 가능 기간"
-          },
-          {
-            "title": "꿀팁!",
-            "content": "저렴한 가격으로 여러 도시를 여행할 계획이라면, 이번 세일 기간을 활용해 보세요. 다만, 특가 항공권은 수하물 규정이나 변경/취소 수수료가 일반 항공권과 다를 수 있으니 꼭 확인하세요!",
-            "alt_text": "일본 여행 계획 세우는 모습"
-          }
-        ],
-        "caption": "✈️ 2027년 일본 여행, 역대급 초특가로 떠나요! ✈️\n\n제트스타 '슈퍼스타 세일'이 시작되었습니다! 🤩\n\n✅ 편도 3,790엔부터!\n✅ 2027년 1월 3일 ~ 6월 30일 탑승 가능\n✅ 12월 18일 ~ 23일 한정 판매\n\n2027년 상반기 일본 여행 계획 중이시라면, 지금 바로 제트스타 홈페이지에서 특가 항공권을 확인해 보세요! 🇯🇵\n\n#일본여행 #제트스타 #항공권특가 #2027년여행",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#제트스타",
-          "#일본항공권",
-          "#해외여행",
-          "#가성비여행",
-          "#일본저가항공",
-          "#2027년여행",
-          "#항공권세일",
-          "#일본자유여행",
-          "#여행정보",
-          "#일본",
-          "#여행스타그램",
-          "#일본국내선",
-          "#특가항공권"
-        ],
-        "alt_texts": [
-          "제트스타 항공권 특가 세일 안내",
-          "제트스타 슈퍼스타 세일 기간",
-          "제트스타 일본 국내선 노선 지도",
-          "2027년 상반기 제트스타 탑승 가능 기간",
-          "일본 여행 계획 세우는 모습"
-        ]
-      },
-      "marketer_analysis": "타겟: 2027년 상반기 일본 여행 계획이 있는 20-30대 한국인 여행자 / 최적 게시 시간: 저녁 7-9시 (퇴근 후 정보 탐색 시간) / 기대 반응: 높은 클릭률 및 공유, 댓글 문의 / 이 콘텐츠의 강점: 매우 구체적인 가격 정보와 명확한 세일 기간 제시로 즉각적인 행동 유도 가능",
-      "image": {
-        "keyword": "Jetstar Japan domestic flight sale, cheap airplane ticket, travel deal, Japan trip",
-        "unsplash_url": "https://unsplash.com/s/photos/Jetstar-Japan-domestic-flight-sale,-cheap-airplane-ticket,-travel-deal,-Japan-trip",
-        "pexels_url": "https://www.pexels.com/search/Jetstar%20Japan%20domestic%20flight%20sale,%20cheap%20airplane%20ticket,%20travel%20deal,%20Japan%20trip/"
-      }
-    },
-    {
-      "id": "plan_3acdf384",
-      "created_at": "2026-12-20T01:56:14.888676",
-      "category": "tips",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "スヌーピー「47都道府県ピンバッジ」店舗販売は今日から！　ゼンリン第2弾コラボ、3点以上購入で限定ステッカーもらえる",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2166289.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "귀여운 스누피 굿즈로 일본 여행 기념품 득템 찬스!"
-      },
-      "content": {
-        "thumbnail_title": "💖스누피 47도도현 핀뱃지💖",
-        "cards": [
-          {
-            "title": "전국 핀뱃지!",
-            "content": "일본 47개 도도현을 테마로 한 스누피 핀뱃지가 12월 20일부터 전국 매장에서 판매 시작! 각 지역 특색을 담은 디자인으로 소장 가치 UP!",
-            "alt_text": "일본 47개 도도현을 상징하는 스누피 핀뱃지 컬렉션 이미지"
-          },
-          {
-            "title": "맵 디자인 갤러리",
-            "content": "이번 핀뱃지는 지도 테마 문구/잡화 브랜드 '맵 디자인 갤러리'와 'PEANUTS'의 두 번째 콜라보레이션 상품입니다.",
-            "alt_text": "'맵 디자인 갤러리'와 'PEANUTS' 로고가 함께 있는 콜라보 이미지"
-          },
-          {
-            "title": "한정 스티커 증정!",
-            "content": "핀뱃지를 3개 이상 구매하시면 특별 한정판 스티커를 증정하는 이벤트도 진행됩니다. (재고 소진 시까지)",
-            "alt_text": "스누피 핀뱃지 3개 이상 구매 시 증정되는 한정 스티커 이미지"
-          },
-          {
-            "title": "어디서 구매할까?",
-            "content": "전국의 '맵 디자인 갤러리' 매장에서 만나보실 수 있습니다. (온라인 판매 정보는 추후 공지 예정)",
-            "alt_text": "다양한 스누피 굿즈가 진열된 매장 내부 이미지"
-          },
-          {
-            "title": "여행 기념품 꿀팁!",
-            "content": "일본 여행 중 방문하는 지역의 핀뱃지를 구매하여 특별한 기념품으로 간직하거나 선물해보세요. 47개 전부 모으는 재미도 쏠쏠하답니다!",
-            "alt_text": "여행 중 획득한 스누피 핀뱃지를 자랑하는 모습"
-          }
-        ],
-        "caption": "🇯🇵일본 여행 필수템! 귀여운 스누피 47도도현 핀뱃지 컬렉션이 12월 20일부터 전국 매장에서 판매 시작했어요!💖\n\n여행지의 특별한 추억을 담아갈 수 있는 기회!\n3개 이상 구매 시 한정 스티커도 받을 수 있으니 놓치지 마세요!✨\n\n#스누피 #일본여행기념품 #여행선물 #플라잉재팬",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#스누피",
-          "#일본쇼핑",
-          "#일본기념품",
-          "#도쿄여행",
-          "#오사카여행",
-          "#후쿠오카여행",
-          "#교토여행",
-          "#여행스타그램",
-          "#해외여행",
-          "#일본굿즈",
-          "#한정판",
-          "#핀뱃지",
-          "#PEANUTS"
-        ],
-        "alt_texts": [
-          "일본 47개 도도현을 상징하는 스누피 핀뱃지 컬렉션 이미지",
-          "'맵 디자인 갤러리'와 'PEANUTS' 로고가 함께 있는 콜라보 이미지",
-          "스누피 핀뱃지 3개 이상 구매 시 증정되는 한정 스티커 이미지",
-          "다양한 스누피 굿즈가 진열된 매장 내부 이미지",
-          "여행 중 획득한 스누피 핀뱃지를 자랑하는 모습"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중인 2040 여성 / 최적 게시 시간: 오후 8시 ~ 10시 / 기대 반응: 높은 관심과 공유, 구매 문의 / 이 콘텐츠의 강점: 귀여운 캐릭터와 실용적인 기념품 정보를 결합하여 높은 구매 욕구 자극",
-      "image": {
-        "keyword": "snoopy 47 prefectures pin badge japan map design gallery limited sticker",
-        "unsplash_url": "https://unsplash.com/s/photos/snoopy-47-prefectures-pin-badge-japan-map-design-gallery-limited-sticker",
-        "pexels_url": "https://www.pexels.com/search/snoopy%2047%20prefectures%20pin%20badge%20japan%20map%20design%20gallery%20limited%20sticker/"
       }
     }
   ]
