@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-22T06:32:36.045367",
+  "last_updated": "2026-12-23T03:19:52.160378",
   "plans": [
+    {
+      "id": "plan_65203812",
+      "created_at": "2026-12-23T03:19:50.160199",
+      "category": "tips",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "ミャクミャク×大阪メトロのコラボグッズが買える。なんば駅に初の自販機を設置",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2167082.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "오사카 여행 필수템! 귀여운 '미ャク미ャ크' 굿즈, 난바역에서만 득템 가능!"
+      },
+      "content": {
+        "thumbnail_title": "✨미ャク미ャ크 굿즈 득템 찬스✨",
+        "cards": [
+          {
+            "title": "미ャ크미ャ크 굿즈",
+            "content": "오사카·간사이 엑스포 공식 캐릭터 '미ャク미ャ크'와 오사카 메트로가 만났어요! 💖 특별한 콜라보 굿즈를 만나보세요.",
+            "alt_text": "오사카 메트로와 미ャ크미ャ크 캐릭터가 함께 있는 굿즈 이미지"
+          },
+          {
+            "title": "첫 자동판매기 설치",
+            "content": "이 굿즈들을 구매할 수 있는 자동판매기가 오사카 메트로 미도스지선 '난바역' 개찰구 외부에 최초로 설치되었습니다. 📍",
+            "alt_text": "난바역에 설치된 자동판매기 이미지"
+          },
+          {
+            "title": "구매 장소",
+            "content": "구매는 오사카 메트로 미도스지선 '난바역'의 개찰구 외에서 가능해요. 여행 중 동선에 맞춰 방문하기 좋아요. 🚇",
+            "alt_text": "난바역 지하철 노선도 및 안내 표지판 이미지"
+          },
+          {
+            "title": "구매 시점",
+            "content": "설치일은 12월 22일입니다. 현재도 구매 가능하며, 한정 수량일 수 있으니 서둘러 방문하세요! 🏃‍♀️",
+            "alt_text": "달력에 12월 22일이 표시된 이미지"
+          },
+          {
+            "title": "꿀팁",
+            "content": "오사카 여행 기념품으로 독특한 굿즈를 찾고 있다면, 난바역 방문 시 꼭 들러보세요! 🎁 예상치 못한 득템이 될 거예요.",
+            "alt_text": "선물을 들고 있는 귀여운 미ャ크미ャ크 캐릭터 이미지"
+          }
+        ],
+        "caption": "✈️ 오사카 여행 필수 코스 추가! ✈️\n\n귀여운 '미ャ크미ャ크' 캐릭터 굿즈를 오사카에서 만날 수 있는 기회! 💖\n\n12월 22일, 오사카 메트로 미도스지선 '난바역'에 최초로 설치된 콜라보 굿즈 자동판매기에서 특별한 아이템을 득템하세요! 🎁\n\n여행 중 난바역을 지나친다면, 잊지 말고 방문해보세요! 😉\n\n#일본여행 #오사카여행 #미ャクミャク #난바역 #오사카메트로 #굿즈 #여행필수템 #한정판 #기념품 #여행스타그램 #플라잉재팬 #일본쇼핑 #오사카쇼핑 #여행정보 #일본이벤트",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#오사카여행",
+          "#미ャ크미ャ크",
+          "#난바역",
+          "#오사카메트로",
+          "#일본굿즈",
+          "#여행정보",
+          "#오사카",
+          "#일본쇼핑",
+          "#여행필수템",
+          "#기념품",
+          "#일본이벤트",
+          "#일본스타그램",
+          "#여행꿀팁"
+        ],
+        "alt_texts": [
+          "오사카 메트로와 미ャ크미ャ크 캐릭터가 함께 있는 굿즈 이미지",
+          "난바역에 설치된 자동판매기 이미지",
+          "난바역 지하철 노선도 및 안내 표지판 이미지",
+          "달력에 12월 22일이 표시된 이미지",
+          "선물을 들고 있는 귀여운 미ャ크미ャ크 캐릭터 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 오사카 여행 예정인 2030 한국인 여행자 / 최적 게시 시간: 평일 오후 6-8시, 주말 오후 2-4시 / 기대 반응: 정보 공유 및 구매 욕구 자극, 댓글 문의 증가 / 이 콘텐츠의 강점: 일본 현지에서만 구할 수 있는 희소성 있는 굿즈 정보, 구체적인 구매 장소 및 시점 명시",
+      "image": {
+        "keyword": "Myakku x Osaka Metro collaboration goods vending machine in Namba Station, Osaka",
+        "unsplash_url": "https://unsplash.com/s/photos/Myakku-x-Osaka-Metro-collaboration-goods-vending-machine-in-Namba-Station,-Osaka",
+        "pexels_url": "https://www.pexels.com/search/Myakku%20x%20Osaka%20Metro%20collaboration%20goods%20vending%20machine%20in%20Namba%20Station,%20Osaka/"
+      }
+    },
+    {
+      "id": "plan_14439b74",
+      "created_at": "2026-12-23T03:19:44.135727",
+      "category": "event",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "亀の井ホテル 草津湯畑、1泊2食ビュッフェが飲み放題付き1万2900円～。上州牛すき焼きに舞茸天ぷら、3つの源泉を堪能",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2167104.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 료칸 1박 2식 뷔페, 무제한 음료 포함 12,900엔부터! 겨울 여행 특가 찬스!"
+      },
+      "content": {
+        "thumbnail_title": "❄️겨울 일본 료칸 특가! 1만2천엔대!❄️",
+        "cards": [
+          {
+            "title": "료칸 특가",
+            "content": "카메노이 호텔 쿠사츠 유바타에서 1박 2식 뷔페와 무제한 음료 포함 상품을 12,900엔부터 제공합니다.",
+            "alt_text": "카메노이 호텔 쿠사츠 유바타 외관"
+          },
+          {
+            "title": "뷔페 메뉴",
+            "content": "조슈규 스키야키와 잎새버섯 튀김 등 풍성한 뷔페 메뉴를 즐길 수 있습니다. 3가지 온천도 함께 경험하세요.",
+            "alt_text": "호텔 뷔페 음식 이미지"
+          },
+          {
+            "title": "특별 할인",
+            "content": "라쿠텐 트래블 슈퍼세일 기간(12월 28일까지) 동안 예약 시, 최대 35% 할인 쿠폰을 추가로 사용할 수 있습니다.",
+            "alt_text": "라쿠텐 트래블 할인 쿠폰 이미지"
+          },
+          {
+            "title": "예약 팁",
+            "content": "겨울부터 내년 봄까지의 여행 예약이 가능하며, 인기 숙소는 조기 마감될 수 있으니 서두르는 것이 좋습니다.",
+            "alt_text": "달력에 표시된 날짜 이미지"
+          },
+          {
+            "title": "꿀팁",
+            "content": "료칸 예약 시, 포함된 식사 메뉴와 온천 이용 시간을 미리 확인하세요. 12,900엔은 1인 기준이며, 시즌에 따라 가격 변동이 있을 수 있습니다.",
+            "alt_text": "일본 료칸 다다미방 이미지"
+          }
+        ],
+        "caption": "겨울 일본 여행, 료칸에서 제대로 즐기자! ♨️\n\n카메노이 호텔 쿠사츠 유바타에서 1박 2식 뷔페와 무제한 음료를 12,900엔부터 즐길 수 있는 역대급 특가! 😮\n\n조슈규 스키야키, 잎새버섯 튀김 등 다채로운 뷔페와 3가지 온천까지! 💯\n\n라쿠텐 트래블 슈퍼세일 기간(12/28까지)을 놓치지 말고, 최대 35% 할인 쿠폰과 함께 겨울 료칸 여행을 계획해보세요! ✈️\n\n#일본료칸 #겨울여행 #일본온천 #료칸추천 #가성비여행 #일본호텔 #쿠사츠온천 #라쿠텐트래블 #료칸뷔페 #일본숙소 #여행정보 #플라잉재팬 #일본여행 #여행스타그램 #겨울특가",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#일본료칸",
+          "#겨울여행",
+          "#일본온천",
+          "#료칸추천",
+          "#가성비여행",
+          "#일본호텔",
+          "#쿠사츠온천",
+          "#라쿠텐트래블",
+          "#료칸뷔페",
+          "#일본숙소",
+          "#여행정보",
+          "#여행스타그램",
+          "#겨울특가"
+        ],
+        "alt_texts": [
+          "카메노이 호텔 쿠사츠 유바타 외관",
+          "호텔 뷔페 음식 이미지",
+          "라쿠텐 트래블 할인 쿠폰 이미지",
+          "달력에 표시된 날짜 이미지",
+          "일본 료칸 다다미방 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 겨울 시즌 일본 료칸 체험을 원하는 20-40대 한국인 여행자 / 최적 게시 시간: 평일 저녁 7-9시 / 기대 반응: 높은 예약률 및 상품 정보 문의 증가 / 이 콘텐츠의 강점: 파격적인 가격과 풍성한 구성으로 즉각적인 예약 행동 유발",
+      "image": {
+        "keyword": "Japanese Ryokan Buffet Unlimited Drinks Winter Sale",
+        "unsplash_url": "https://unsplash.com/s/photos/Japanese-Ryokan-Buffet-Unlimited-Drinks-Winter-Sale",
+        "pexels_url": "https://www.pexels.com/search/Japanese%20Ryokan%20Buffet%20Unlimited%20Drinks%20Winter%20Sale/"
+      }
+    },
     {
       "id": "plan_0684e466",
       "created_at": "2026-12-22T06:32:34.045162",
@@ -923,160 +1077,6 @@
         "keyword": "snoopy 47 prefectures pin badge japan map design gallery limited sticker",
         "unsplash_url": "https://unsplash.com/s/photos/snoopy-47-prefectures-pin-badge-japan-map-design-gallery-limited-sticker",
         "pexels_url": "https://www.pexels.com/search/snoopy%2047%20prefectures%20pin%20badge%20japan%20map%20design%20gallery%20limited%20sticker/"
-      }
-    },
-    {
-      "id": "plan_dfeb749f",
-      "created_at": "2026-12-19T04:55:41.656611",
-      "category": "event",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "花博最大2.5ha「日本政府苑」の全容明らかに。伝統の衣食住からAR・農業ロボットまで、日本の自然観と未来の暮らし展示",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2166235.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "2027년 일본에서 열리는 국제원예박람회, '일본정부원'에서 미래 농업과 전통 생활을 미리 만나보세요!"
-      },
-      "content": {
-        "thumbnail_title": "🌸2027 일본 원예박람회 D-3🌸",
-        "cards": [
-          {
-            "title": "박람회 개막",
-            "content": "2027년 3월 19일, 'GREEN×EXPO 2027'이 일본에서 개최됩니다. 3개월 앞으로 다가온 이번 박람회는 일본의 자연관과 미래 생활을 선보입니다.",
-            "alt_text": "2027년 일본 국제원예박람회 개최를 알리는 이미지"
-          },
-          {
-            "title": "일본정부원",
-            "content": "전체 면적의 2.5ha를 차지하는 '일본정부원'은 박람회 최대 규모 전시입니다. 전통적인 의식주부터 최첨단 AR, 농업 로봇까지 다양하게 체험할 수 있습니다.",
-            "alt_text": "'일본정부원' 전시 컨셉을 나타내는 이미지"
-          },
-          {
-            "title": "미래 농업 기술",
-            "content": "미래형 농업 기술을 직접 볼 수 있는 기회! 농업 로봇 시연과 AR 기술을 활용한 농업 체험 등 혁신적인 기술들을 만나보세요.",
-            "alt_text": "농업 로봇이 작동하는 모습"
-          },
-          {
-            "title": "전통과 미래의 조화",
-            "content": "일본의 전통적인 생활 방식과 미래 기술이 융합된 전시를 통해 일본의 독창적인 자연관을 경험할 수 있습니다.",
-            "alt_text": "전통 정원과 현대 기술이 조화된 모습"
-          },
-          {
-            "title": "방문 팁",
-            "content": "박람회 기간 동안 특별한 체험 프로그램이 운영될 예정입니다. 자세한 일정은 추후 공개되니, 2027년 일본 여행 계획 시 참고하세요!",
-            "alt_text": "박람회 방문객들이 즐거워하는 모습"
-          }
-        ],
-        "caption": "✨2027년, 일본에서 펼쳐지는 미래 기술과 전통의 향연!✨\n\n3개월 앞으로 다가온 'GREEN×EXPO 2027' 국제원예박람회!\n\n최대 규모 '일본정부원'에서는 전통 의식주부터 AR, 농업 로봇까지!\n\n미래 농업 기술과 일본의 독창적인 자연관을 직접 경험해보세요!\n\n2027년 일본 여행 계획에 꼭 넣어두세요! ✈️",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#일본박람회",
-          "#국제원예박람회",
-          "#GREENEXPO2027",
-          "#일본정부원",
-          "#미래농업",
-          "#AR기술",
-          "#농업로봇",
-          "#일본축제",
-          "#일본이벤트",
-          "#2027일본",
-          "#일본가볼만한곳",
-          "#일본정보",
-          "#여행팁"
-        ],
-        "alt_texts": [
-          "2027년 일본 국제원예박람회 개최를 알리는 이미지",
-          "'일본정부원' 전시 컨셉을 나타내는 이미지",
-          "농업 로봇이 작동하는 모습",
-          "전통 정원과 현대 기술이 조화된 모습",
-          "박람회 방문객들이 즐거워하는 모습"
-        ]
-      },
-      "marketer_analysis": "타겟: 2027년 일본 여행을 계획 중이거나 관심 있는 한국인 여행자 / 최적 게시 시간: 주말 오후 1시~3시 / 기대 반응: 흥미 유발, 정보 공유, 여행 계획 참고 / 이 콘텐츠의 강점: 향후 일본 여행 시 방문할 만한 대규모 이벤트 정보를 선제적으로 제공",
-      "image": {
-        "keyword": "Japan garden expo, futuristic agriculture, traditional Japanese lifestyle, AR technology, agricultural robots, 2027 event Japan",
-        "unsplash_url": "https://unsplash.com/s/photos/Japan-garden-expo,-futuristic-agriculture,-traditional-Japanese-lifestyle,-AR-technology,-agricultural-robots,-2027-event-Japan",
-        "pexels_url": "https://www.pexels.com/search/Japan%20garden%20expo,%20futuristic%20agriculture,%20traditional%20Japanese%20lifestyle,%20AR%20technology,%20agricultural%20robots,%202027%20event%20Japan/"
-      }
-    },
-    {
-      "id": "plan_de64b991",
-      "created_at": "2026-12-19T04:55:36.951281",
-      "category": "hotplace",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "Zoff×スヌーピーのコラボ第6弾、テーマは「僕は僕を愛してる！」。秋冬仕様のスヌーピーも",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2166202.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "스누피 덕후들 주목! 일본 Zoff에서 귀여운 스누피 콜라보 안경이 새로 나왔어요!"
-      },
-      "content": {
-        "thumbnail_title": "💖스누피 안경 득템 찬스!💖",
-        "cards": [
-          {
-            "title": "신상 출시!",
-            "content": "일본 안경 브랜드 Zoff에서 스누피와 협업한 'Zoff PEANUTS COLLECTION'의 새로운 아이웨어를 12월 11일에 출시했어요! 👓",
-            "alt_text": "Zoff와 스누피가 협업한 새로운 안경 컬렉션 출시를 알리는 이미지"
-          },
-          {
-            "title": "어디서 사나요?",
-            "content": "전국 Zoff 매장과 Zoff 공식 온라인 스토어에서 구매 가능합니다. 일본 여행 중이라면 꼭 들러보세요!",
-            "alt_text": "일본 Zoff 매장 또는 온라인 스토어에서 구매할 수 있음을 알리는 안내 이미지"
-          },
-          {
-            "title": "테마는?",
-            "content": "이번 컬렉션의 테마는 '나는 나를 사랑해!'로, 가을/겨울 시즌에 어울리는 스누피 디자인을 만나볼 수 있어요.",
-            "alt_text": "새로운 Zoff x 스누피 안경 컬렉션의 테마를 나타내는 이미지"
-          },
-          {
-            "title": "스누피 덕후 강추!",
-            "content": "평소 스누피를 좋아했다면 놓칠 수 없는 디자인! 특별한 기념품으로도 좋아요. 🎁",
-            "alt_text": "귀여운 스누피 디자인 안경을 착용한 모습 또는 제품 이미지"
-          },
-          {
-            "title": "구매 팁!",
-            "content": "인기 상품은 조기 품절될 수 있으니, 관심 있다면 서둘러 방문하세요! 🏃‍♀️",
-            "alt_text": "빠른 구매를 독려하는 이미지"
-          }
-        ],
-        "caption": "🇯🇵 스누피 팬이라면 무조건 주목! 🇯🇵 \n일본 Zoff에서 스누피와의 6번째 콜라보레이션, 'Zoff PEANUTS COLLECTION' 신상 아이웨어가 12월 11일에 출시되었어요! 👓✨\n\n✨ 테마: '나는 나를 사랑해!'\n📍 구매처: 전국 Zoff 매장, Zoff 공식 온라인 스토어\n\n가을/겨울 시즌에 딱 맞는 스누피 디자인으로, 일본 여행 기념품으로도 최고! 😍\n\n#스누피안경 #Zoff #일본쇼핑 #스누피콜라보 #일본여행준비 #플라잉재팬",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#Zoff",
-          "#스누피",
-          "#스누피안경",
-          "#일본쇼핑",
-          "#일본쇼핑리스트",
-          "#일본굿즈",
-          "#도쿄여행",
-          "#오사카여행",
-          "#후쿠오카여행",
-          "#일본기념품",
-          "#겨울여행",
-          "#여행꿀팁",
-          "#아이웨어"
-        ],
-        "alt_texts": [
-          "Zoff와 스누피가 협업한 새로운 안경 컬렉션 출시를 알리는 이미지",
-          "일본 Zoff 매장 또는 온라인 스토어에서 구매할 수 있음을 알리는 안내 이미지",
-          "새로운 Zoff x 스누피 안경 컬렉션의 테마를 나타내는 이미지",
-          "귀여운 스누피 디자인 안경을 착용한 모습 또는 제품 이미지",
-          "빠른 구매를 독려하는 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행 예정인 20-40대 스누피 팬 / 최적 게시 시간: 평일 오후 6-8시, 주말 오후 2-4시 / 기대 반응: 스누피 관련 정보에 대한 높은 관심과 공유, 구매 문의 / 이 콘텐츠의 강점: 최신 출시 정보와 함께 구매처, 테마 등 실질적인 정보 제공, 타겟층의 명확한 관심사 공략",
-      "image": {
-        "keyword": "Zoff Snoopy collaboration eyeglasses",
-        "unsplash_url": "https://unsplash.com/s/photos/Zoff-Snoopy-collaboration-eyeglasses",
-        "pexels_url": "https://www.pexels.com/search/Zoff%20Snoopy%20collaboration%20eyeglasses/"
       }
     }
   ]
