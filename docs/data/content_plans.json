@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-23T05:49:07.895148",
+  "last_updated": "2026-12-24T03:14:57.665209",
   "plans": [
+    {
+      "id": "plan_ea33b4d8",
+      "created_at": "2026-12-24T03:14:55.665041",
+      "category": "event",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "都営バス、コミケ当日に東京駅発の臨時直通バス。東京BRTも新橋発着のノンストップ臨時便を運行",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2167442.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "도쿄 코믹마켓 방문 시 교통 체증 걱정 끝! 도쿄역, 신바시에서 빅사이트까지 직통 버스 운행 정보!"
+      },
+      "content": {
+        "thumbnail_title": "코믹마켓 OK! 🚌 도쿄 직통버스!",
+        "cards": [
+          {
+            "title": "코믹마켓 109",
+            "content": "12월 29일부터 31일까지 도쿄 빅사이트에서 개최되는 '코믹마켓 109'에 맞춰 특별 운행됩니다.",
+            "alt_text": "코믹마켓 109 행사 포스터"
+          },
+          {
+            "title": "도쿄역 출발",
+            "content": "도쿄역 마루노우치 남쪽 출구에서 도쿄 빅사이트까지 가는 임시 직통 버스가 운행됩니다. 꽉 막히는 일반 교통편 대신 편리하게 이동하세요!",
+            "alt_text": "도쿄역 마루노우치 남쪽 출구 전경"
+          },
+          {
+            "title": "신바시역 출발",
+            "content": "도쿄 BRT도 신바시 발착 논스톱 임시편을 운행합니다. 신바시에서 빅사이트까지 더욱 빠르게 이동 가능해요.",
+            "alt_text": "신바시역 전경"
+          },
+          {
+            "title": "운행 기간",
+            "content": "행사 기간인 12월 29일, 30일, 31일 3일간 운행됩니다. 방문 계획이 있다면 꼭 확인하세요!",
+            "alt_text": "캘린더 아이콘에 12월 29-31일 표시"
+          },
+          {
+            "title": "꿀팁",
+            "content": "코믹마켓 방문 시 대중교통 혼잡이 예상되니, 이 임시 버스를 이용하면 시간을 절약하고 편안하게 이동할 수 있습니다. 정확한 시간표는 추후 공지될 예정이니 수시로 확인해주세요!",
+            "alt_text": "버스 아이콘과 시계 아이콘"
+          }
+        ],
+        "caption": "도쿄 빅사이트에서 열리는 코믹마켓 109 방문 예정이신가요? 🤩\n12월 29일부터 31일까지, 도쿄역과 신바시역에서 도쿄 빅사이트까지 가는 임시 직통 버스가 운행됩니다! \n\n교통 체증 걱정 없이 행사장을 편하게 오가세요! 🚌💨\n\n#일본여행 #도쿄여행 #코믹마켓 #도쿄빅사이트 #교통정보 #플라잉재팬",
+        "hashtags": [
+          "#일본여행",
+          "#도쿄여행",
+          "#코믹마켓",
+          "#코믹마켓109",
+          "#도쿄빅사이트",
+          "#도쿄교통",
+          "#임시버스",
+          "#일본교통",
+          "#도쿄",
+          "#여행정보",
+          "#일본축제",
+          "#플라잉재팬",
+          "#도쿄여행꿀팁",
+          "#일본뉴스",
+          "#여행스타그램"
+        ],
+        "alt_texts": [
+          "코믹마켓 109 행사 포스터",
+          "도쿄역 마루노우치 남쪽 출구 전경",
+          "신바시역 전경",
+          "캘린더 아이콘에 12월 29-31일 표시",
+          "버스 아이콘과 시계 아이콘"
+        ]
+      },
+      "marketer_analysis": "타겟: 코믹마켓 109 방문 예정인 한국인 여행자 / 최적 게시 시간: 이벤트 시작 1~2주 전, 또는 이벤트 당일 오전 / 기대 반응: 정보 습득 및 공유, 편리한 이동 수단 확보에 대한 만족도 / 이 콘텐츠의 강점: 특정 이벤트 방문객에게 매우 실용적이고 구체적인 교통 정보를 제공함",
+      "image": {
+        "keyword": "Tokyo Big Sight bus, Comiket bus, Tokyo station bus, Shimbashi bus, Japan event transportation",
+        "unsplash_url": "https://unsplash.com/s/photos/Tokyo-Big-Sight-bus,-Comiket-bus,-Tokyo-station-bus,-Shimbashi-bus,-Japan-event-transportation",
+        "pexels_url": "https://www.pexels.com/search/Tokyo%20Big%20Sight%20bus,%20Comiket%20bus,%20Tokyo%20station%20bus,%20Shimbashi%20bus,%20Japan%20event%20transportation/"
+      }
+    },
+    {
+      "id": "plan_e1c9b66b",
+      "created_at": "2026-12-24T03:14:50.648896",
+      "category": "tips",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "氷川神社の2027年初詣、大晦日～三が日は大宮駅付近から交通規制。元日0時から授与所など開設、露店170店も",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2167481.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "2027년 새해, 일본 최대 규모 신사 중 한 곳인 히카와 신사의 연말연시 특별 정보!"
+      },
+      "content": {
+        "thumbnail_title": "⛩️2027 히카와 신사 연말연시 정보",
+        "cards": [
+          {
+            "title": "교통 통제",
+            "content": "2027년 12월 31일(대만일)부터 1월 3일(삼가일)까지 오미야역 주변에서 교통 통제가 실시됩니다. 대중교통 이용 시 참고하세요.",
+            "alt_text": "교통 통제 안내 표지판 이미지"
+          },
+          {
+            "title": "개장 시간",
+            "content": "1월 1일(원일) 0시부터 영접소 등이 개설됩니다. 새해 첫날 참배를 계획하신다면 이 시간을 맞춰 방문하세요.",
+            "alt_text": "신사 영접소 개장 안내 이미지"
+          },
+          {
+            "title": "노점 170곳",
+            "content": "연말연시 기간 동안 약 170개의 노점이 운영될 예정입니다. 다양한 먹거리와 기념품을 즐길 수 있습니다.",
+            "alt_text": "신사 앞 노점 거리 이미지"
+          },
+          {
+            "title": "신사 정보",
+            "content": "무사시이치노미야 히카와 신사는 사이타마현 사이타마시 오미야구에 위치하며, 일본 신사 중 규모가 큰 곳으로 알려져 있습니다.",
+            "alt_text": "히카와 신사 본전 전경 이미지"
+          },
+          {
+            "title": "주의사항",
+            "content": "연말연시에는 많은 인파가 몰릴 것으로 예상되니, 안전에 유의하고 소지품 관리에 신경 써 주세요. 대중교통 이용을 권장합니다.",
+            "alt_text": "인파가 많은 신사 참배길 이미지"
+          }
+        ],
+        "caption": "✨2027년 새해, 일본 최대 규모 신사 중 한 곳인 히카와 신사 방문 예정이라면 꼭 확인하세요!✨\n\n⛩️ 12/31~1/3 오미야역 주변 교통 통제\n⏰ 1/1 0시부터 영접소 개설\n🎉 170여 개의 노점 운영\n\n새해 첫날, 히카와 신사에서 특별한 경험을 만들어 보세요! 💖\n\n#일본여행 #플라잉재팬 #히카와신사 #새해맞이 #일본축제 #연말정산 #일본신사 #사이타마 #오미야",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#히카와신사",
+          "#새해맞이",
+          "#일본축제",
+          "#연말정산",
+          "#일본신사",
+          "#사이타마",
+          "#오미야",
+          "#2027년",
+          "#해피뉴이어",
+          "#일본정보",
+          "#여행꿀팁",
+          "#일본가볼만한곳",
+          "#새해복많이받으세요"
+        ],
+        "alt_texts": [
+          "교통 통제 안내 표지판 이미지",
+          "신사 영접소 개장 안내 이미지",
+          "신사 앞 노점 거리 이미지",
+          "히카와 신사 본전 전경 이미지",
+          "인파가 많은 신사 참배길 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 2027년 새해 일본 여행을 계획 중인 한국인 여행자 / 최적 게시 시간: 여행 계획 시즌인 11월~12월 중순, 오후 6시~9시 / 기대 반응: 정보의 실용성으로 인한 저장 및 공유 증가 / 이 콘텐츠의 강점: 구체적인 날짜, 시간, 장소 정보를 포함하여 즉시 활용 가능한 정보 제공",
+      "image": {
+        "keyword": "Hikawa Shrine, Saitama, Japan, New Year's, Shrine, Festival, Food stalls, Traffic control",
+        "unsplash_url": "https://unsplash.com/s/photos/Hikawa-Shrine,-Saitama,-Japan,-New-Year's,-Shrine,-Festival,-Food-stalls,-Traffic-control",
+        "pexels_url": "https://www.pexels.com/search/Hikawa%20Shrine,%20Saitama,%20Japan,%20New%20Year's,%20Shrine,%20Festival,%20Food%20stalls,%20Traffic%20control/"
+      }
+    },
     {
       "id": "plan_d842ca59",
       "created_at": "2026-12-23T05:49:05.894977",
@@ -923,160 +1077,6 @@
         "keyword": "Tokyo to Kusatsu Onsen highway bus",
         "unsplash_url": "https://unsplash.com/s/photos/Tokyo-to-Kusatsu-Onsen-highway-bus",
         "pexels_url": "https://www.pexels.com/search/Tokyo%20to%20Kusatsu%20Onsen%20highway%20bus/"
-      }
-    },
-    {
-      "id": "plan_a4d5a940",
-      "created_at": "2026-12-20T04:45:10.109225",
-      "category": "transport",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "JAL、「広げようJALマイルライフキャンペーン」実施　対象サービス利用で追加Life Statusポイント付与",
-        "url": "https://www.traicy.com/posts/20261220395788/",
-        "date": "Sun, 20 Dec 2026 02:45:53 +0000"
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "JAL 마일리지 적립 꿀팁! 최대 10,000마일 추가 적립 기회!"
-      },
-      "content": {
-        "thumbnail_title": "✈️ JAL 추가 마일 찬스! ✈️",
-        "cards": [
-          {
-            "title": "캠페인 기간",
-            "content": "JAL 마일 라이프 캠페인이 2024년 11월 20일부터 2027년 1월 31일까지 진행됩니다. 지금 바로 참여하세요!",
-            "alt_text": "JAL 마일 라이프 캠페인 기간 안내"
-          },
-          {
-            "title": "참여 방법",
-            "content": "캠페인 기간 중 대상 서비스를 3개 이상 이용하고 마일리지를 적립하면 추가 Life Status 포인트를 받을 수 있습니다. JAL 마일리지 혜택을 놓치지 마세요!",
-            "alt_text": "JAL 마일리지 적립 방법 안내"
-          },
-          {
-            "title": "추가 혜택",
-            "content": "캠페인 기간 동안 3개 이상의 대상 서비스를 이용하면 최대 10,000 Life Status 포인트가 추가로 적립됩니다. JAL 마일리지 적립을 더욱 풍성하게 만들어 보세요!",
-            "alt_text": "JAL 추가 마일리지 적립 혜택 안내"
-          },
-          {
-            "title": "대상 서비스",
-            "content": "JAL 국내선/국제선 항공권, JAL 그룹 국내선 항공권, JAL 마일리지 프로그램 제휴 항공사 탑승 등 다양한 서비스가 포함됩니다. 자세한 내용은 JAL 홈페이지를 확인하세요.",
-            "alt_text": "JAL 캠페인 대상 서비스 목록"
-          },
-          {
-            "title": "꿀팁!",
-            "content": "JAL 마일리지는 항공권 구매뿐만 아니라 다양한 제휴사에서도 사용할 수 있습니다. 이번 캠페인을 통해 마일리지를 알차게 모아 일본 여행을 더욱 스마트하게 계획해 보세요!",
-            "alt_text": "JAL 마일리지 활용 꿀팁"
-          }
-        ],
-        "caption": "✈️ JAL 마일리지, 더 많이 쌓을 기회! ✈️\n\n일본 항공사 JAL에서 '마일 라이프 캠페인'을 진행합니다! 2027년 1월 31일까지 대상 서비스 3개 이상 이용 시 추가 Life Status 포인트 적립 혜택을 받을 수 있어요. 최대 10,000 포인트까지! 🤩\n\n일본 여행 계획 중이라면 JAL 이용하고 마일리지 꿀팁도 챙겨가세요! 💯\n\n#일본여행 #플라잉재팬 #JAL #일본항공 #마일리지 #JAL마일리지 #일본여행정보 #여행꿀팁 #항공권 #일본 #여행 #일본생활 #일본자유여행 #여행스타그램 #일본맛집",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#JAL",
-          "#일본항공",
-          "#마일리지",
-          "#JAL마일리지",
-          "#일본여행정보",
-          "#여행꿀팁",
-          "#항공권",
-          "#일본",
-          "#여행",
-          "#일본생활",
-          "#일본자유여행",
-          "#여행스타그램",
-          "#일본맛집"
-        ],
-        "alt_texts": [
-          "JAL 마일 라이프 캠페인 기간 안내",
-          "JAL 마일리지 적립 방법 안내",
-          "JAL 추가 마일리지 적립 혜택 안내",
-          "JAL 캠페인 대상 서비스 목록",
-          "JAL 마일리지 활용 꿀팁"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중인 한국인 여행자 / 최적 게시 시간: 오후 6시 ~ 9시 / 기대 반응: JAL 이용객의 높은 관심, 마일리지 적립 관련 문의 증가 / 이 콘텐츠의 강점: 구체적인 기간, 참여 방법, 혜택 명시로 실질적인 정보 제공",
-      "image": {
-        "keyword": "JAL airplane, boarding pass, Japanese scenery, travel bag, airplane window",
-        "unsplash_url": "https://unsplash.com/s/photos/JAL-airplane,-boarding-pass,-Japanese-scenery,-travel-bag,-airplane-window",
-        "pexels_url": "https://www.pexels.com/search/JAL%20airplane,%20boarding%20pass,%20Japanese%20scenery,%20travel%20bag,%20airplane%20window/"
-      }
-    },
-    {
-      "id": "plan_b3d29b92",
-      "created_at": "2026-12-20T04:45:04.147876",
-      "category": "hotplace",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "ジェラピケ×スヌーピーのコラボ第2弾！　家族みんなで楽しめるルームウェアが新登場",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2166159.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본에서만 만날 수 있는 스누피 콜라보! 귀여운 잠옷으로 여행의 추억을 더하세요."
-      },
-      "content": {
-        "thumbnail_title": "💖스누피X제라피케 한정템💖",
-        "cards": [
-          {
-            "title": "콜라보 출시!",
-            "content": "일본의 인기 홈웨어 브랜드 'gelato pique(제라토 피케)'와 스누피의 두 번째 콜라보 컬렉션이 12월 18일에 발매되었습니다.",
-            "alt_text": "스누피와 제라토 피케 로고가 함께 있는 콜라보레이션 이미지"
-          },
-          {
-            "title": "귀여운 컬렉션",
-            "content": "'PEANUTS meets GELATO PIQUE' 컬렉션은 가족 모두가 즐길 수 있는 귀여운 디자인의 룸웨어로 구성되어 있습니다.",
-            "alt_text": "스누피 캐릭터가 그려진 제라토 피케 룸웨어 착용 모습"
-          },
-          {
-            "title": "구매처 안내",
-            "content": "일본 전국 제라토 피케 매장 및 각 온라인 스토어에서 구매 가능합니다.",
-            "alt_text": "일본 제라토 피케 매장 외관 사진"
-          },
-          {
-            "title": "여행 선물로 딱!",
-            "content": "귀여운 디자인으로 선물용으로도 인기가 많으며, 일본 여행 중 특별한 기념품이 될 수 있습니다.",
-            "alt_text": "선물 포장된 제라토 피케 스누피 룸웨어 세트"
-          },
-          {
-            "title": "놓치지 마세요!",
-            "content": "한정판으로 출시되어 조기 품절될 수 있으니, 관심 있다면 서둘러 확인해 보세요!",
-            "alt_text": "매장 내 제라토 피케 스누피 룸웨어 진열 모습"
-          }
-        ],
-        "caption": "🇯🇵일본 여행 필수템 등장!🇯🇵\n스누피와 제라토 피케의 두 번째 만남!\n'PEANUTS meets GELATO PIQUE' 컬렉션이 12월 18일부터 일본 전역에서 판매 시작했어요.\n귀여운 스누피 룸웨어로 여행의 설렘을 더하고, 소중한 사람들에게 특별한 선물을 해보세요! 🎁\n\n#일본쇼핑 #스누피 #제라토피케 #한정판",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#일본쇼핑",
-          "#스누피",
-          "#제라토피케",
-          "#룸웨어",
-          "#일본한정",
-          "#여행선물",
-          "#귀여운템",
-          "#일본직구",
-          "#여행준비",
-          "#인싸템",
-          "#일본꿀템",
-          "#캐릭터상품",
-          "#여행스타그램"
-        ],
-        "alt_texts": [
-          "스누피와 제라토 피케 로고가 함께 있는 콜라보레이션 이미지",
-          "스누피 캐릭터가 그려진 제라토 피케 룸웨어 착용 모습",
-          "일본 제라토 피케 매장 외관 사진",
-          "선물 포장된 제라토 피케 스누피 룸웨어 세트",
-          "매장 내 제라토 피케 스누피 룸웨어 진열 모습"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중인 20-40대 여성 / 최적 게시 시간: 평일 저녁 7-9시, 주말 오후 1-3시 / 기대 반응: 높은 관심 및 구매 문의, 친구 태그 / 이 콘텐츠의 강점: 귀여운 캐릭터와 인기 브랜드의 콜라보, 실용적인 선물 아이템 제시",
-      "image": {
-        "keyword": "snoopy gelato pique collaboration pajamas japan",
-        "unsplash_url": "https://unsplash.com/s/photos/snoopy-gelato-pique-collaboration-pajamas-japan",
-        "pexels_url": "https://www.pexels.com/search/snoopy%20gelato%20pique%20collaboration%20pajamas%20japan/"
       }
     }
   ]
