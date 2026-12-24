@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-24T03:14:57.665209",
+  "last_updated": "2026-12-24T05:53:06.372047",
   "plans": [
+    {
+      "id": "plan_0d504eb1",
+      "created_at": "2026-12-24T05:53:04.371876",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "新幹線も乗り放題「キュンパス」2027年も発売決定！　9500円の「セレクト」新設で3種類に、2～3月の平日限定",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2167705.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 전국 신칸센 무제한 탑승! 2027년까지 연장되는 '큐온패스' 총정리!"
+      },
+      "content": {
+        "thumbnail_title": "JR 큐온패스 2027년까지! 🚄",
+        "cards": [
+          {
+            "title": "2027년까지 연장!",
+            "content": "JR 동일본의 '여행하라 평일! JR 동일본 타비 큐온♥ 조기 할인 패스'(통칭: 큐온패스)가 2027년까지 계속 발매됩니다. JR 동일본 지역 신칸센 및 열차를 무제한으로 이용할 수 있어요.",
+            "alt_text": "2027년까지 JR 큐온패스 발매 연장 안내"
+          },
+          {
+            "title": "새로운 '셀렉트' 신설",
+            "content": "기존 패스 외에 9,500엔의 '셀렉트' 패스가 신설되어 총 3가지 종류로 출시됩니다. 자신의 여행 스타일에 맞는 패스를 선택하세요.",
+            "alt_text": "JR 큐온패스 3가지 종류 소개"
+          },
+          {
+            "title": "평일 한정",
+            "content": "2월과 3월의 평일에만 사용할 수 있는 한정 상품입니다. 여행 계획 시 평일 일정을 고려해야 합니다.",
+            "alt_text": "JR 큐온패스 평일 이용 제한 안내"
+          },
+          {
+            "title": "전국 신칸센 OK!",
+            "content": "이 패스를 이용하면 JR 동일본 지역 내의 신칸센을 포함한 모든 열차를 자유롭게 탈 수 있습니다. 전국을 누비는 여행에 제격입니다.",
+            "alt_text": "JR 큐온패스로 이용 가능한 신칸센 노선 안내"
+          },
+          {
+            "title": "꿀팁!",
+            "content": "여행 전에 '에키넷' 웹사이트에서 미리 예약하면 더욱 편리하게 이용할 수 있습니다. 2027년까지 발매되니 장기적인 여행 계획에도 활용해보세요.",
+            "alt_text": "JR 큐온패스 예약 및 활용 팁"
+          }
+        ],
+        "caption": "일본 여행 필수템! 🚄 JR 큐온패스가 2027년까지 연장 발매된다는 소식! \n\n✨ 2027년까지 계속 만나요!\n✨ 9,500엔 '셀렉트' 패스 신설, 총 3가지!\n✨ 2월~3월 평일 한정!\n✨ JR 동일본 전 지역 신칸센, 열차 무제한 탑승!\n\n일본 전국을 누비고 싶다면? 큐온패스로 알찬 여행 준비하세요! \n\n#일본여행 #JR패스 #큐온패스 #신칸센 #일본교통 #여행정보 #일본자유여행 #일본가볼만한곳 #일본축제 #일본맛집 #일본쇼핑 #일본숙소 #일본여행팁 #플라잉재팬 #여행에미치다",
+        "hashtags": [
+          "#일본여행",
+          "#JR패스",
+          "#큐온패스",
+          "#신칸센",
+          "#일본교통",
+          "#여행정보",
+          "#일본자유여행",
+          "#일본가볼만한곳",
+          "#일본축제",
+          "#일본맛집",
+          "#일본쇼핑",
+          "#일본숙소",
+          "#일본여행팁",
+          "#플라잉재팬",
+          "#여행에미치다"
+        ],
+        "alt_texts": [
+          "2027년까지 JR 큐온패스 발매 연장 안내",
+          "JR 큐온패스 3가지 종류 소개",
+          "JR 큐온패스 평일 이용 제한 안내",
+          "JR 큐온패스로 이용 가능한 신칸센 노선 안내",
+          "JR 큐온패스 예약 및 활용 팁"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 전국 여행을 계획 중인 한국인 여행자 / 최적 게시 시간: 평일 오전 9시~11시, 오후 1시~3시 / 기대 반응: 패스 구매 의사 증가, 정보 공유 및 질문 댓글 / 이 콘텐츠의 강점: 최신 정보, 구체적인 가격 및 기간 명시, 전국적인 활용 가능성 강조",
+      "image": {
+        "keyword": "JR East Shinkansen pass, Japan bullet train ticket, Japan travel discount pass",
+        "unsplash_url": "https://unsplash.com/s/photos/JR-East-Shinkansen-pass,-Japan-bullet-train-ticket,-Japan-travel-discount-pass",
+        "pexels_url": "https://www.pexels.com/search/JR%20East%20Shinkansen%20pass,%20Japan%20bullet%20train%20ticket,%20Japan%20travel%20discount%20pass/"
+      }
+    },
+    {
+      "id": "plan_950e145e",
+      "created_at": "2026-12-24T05:52:59.399202",
+      "category": "tips",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "伏見稲荷大社の2027年初詣、大晦日～1月5日に交通規制。三が日は授与所21時まで、京阪終夜運転・JR増発も",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2167702.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "2027년 새해, 교토 후시미 이나리 신사 방문 계획이라면 꼭 확인해야 할 교통 정보!"
+      },
+      "content": {
+        "thumbnail_title": "⛩️2027 교토 후시미 이나리 교통 통제 🚨",
+        "cards": [
+          {
+            "title": "교통 통제",
+            "content": "2027년 12월 31일(대만일)부터 1월 5일까지 후시미 이나리 신사 주변 교통이 통제됩니다. 새해 첫 참배를 계획 중이라면 미리 확인하세요.",
+            "alt_text": "교토 후시미 이나리 신사의 붉은 도리이가 늘어선 모습"
+          },
+          {
+            "title": "운영 시간",
+            "content": "1월 1일부터 1월 3일까지(삼가일)은 오전 9시부터 오후 9시까지 옥상 제물소가 운영됩니다. 평소보다 늦게까지 이용 가능합니다.",
+            "alt_text": "후시미 이나리 신사 옥상 제물소 운영 시간 안내"
+          },
+          {
+            "title": "교토 교통",
+            "content": "교토에서는 게이한 전철이 1월 1일 심야까지 운행하며, JR도 증편 운행합니다. 대중교통 이용 시 참고하세요.",
+            "alt_text": "게이한 전철 열차 이미지"
+          },
+          {
+            "title": "JR 증편",
+            "content": "JR 역시 새해 첫 참배객을 위해 열차를 증편 운행할 예정입니다. 상세 운행 시간은 JR 공식 발표를 확인하세요.",
+            "alt_text": "JR 열차 이미지"
+          },
+          {
+            "title": "꿀팁",
+            "content": "교통 통제 및 대중교통 증편 정보를 미리 숙지하고 방문하면 더욱 여유롭고 편안한 새해 참배가 가능합니다. 예상보다 많은 인파가 몰릴 수 있으니 주의하세요.",
+            "alt_text": "후시미 이나리 신사 방문객들이 밀집한 모습"
+          }
+        ],
+        "caption": "⛩️ 2027년 새해, 교토 후시미 이나리 신사 방문 계획 있으신가요? \n\n새해 첫 참배 시즌, 12월 31일부터 1월 5일까지 후시미 이나리 신사 주변 교통이 통제됩니다. 🚨\n\n✨ 1월 1일~3일, 옥상 제물소는 밤 9시까지 운영!\n✨ 게이한 전철 심야 운행, JR 열차 증편으로 더욱 편리하게!\n\n새해 복 많이 받으세요! 🙇‍♀️\n\n#새해여행 #일본여행 #교토여행 #후시미이나리 #교통정보",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#교토",
+          "#후시미이나리",
+          "#일본새해",
+          "#교통정보",
+          "#일본축제",
+          "#여행꿀팁",
+          "#2027년",
+          "#일본대중교통",
+          "#겨울여행",
+          "#교토여행정보",
+          "#일본여행준비",
+          "#새해참배",
+          "#일본관광"
+        ],
+        "alt_texts": [
+          "교토 후시미 이나리 신사의 붉은 도리이가 늘어선 모습",
+          "후시미 이나리 신사 옥상 제물소 운영 시간 안내",
+          "게이한 전철 열차 이미지",
+          "JR 열차 이미지",
+          "후시미 이나리 신사 방문객들이 밀집한 모습"
+        ]
+      },
+      "marketer_analysis": "타겟: 2027년 새해 교토 방문 예정인 한국인 여행자 / 최적 게시 시간: 여행 준비가 활발한 저녁 시간대 (19-21시) / 기대 반응: 정보 유용성에 대한 긍정적인 반응 및 저장, 공유 / 이 콘텐츠의 강점: 구체적인 날짜, 시간, 교통편 정보 제공으로 실질적인 도움",
+      "image": {
+        "keyword": "Fushimi Inari Shrine, Kyoto, New Year's Eve, public transportation, traffic control",
+        "unsplash_url": "https://unsplash.com/s/photos/Fushimi-Inari-Shrine,-Kyoto,-New-Year's-Eve,-public-transportation,-traffic-control",
+        "pexels_url": "https://www.pexels.com/search/Fushimi%20Inari%20Shrine,%20Kyoto,%20New%20Year's%20Eve,%20public%20transportation,%20traffic%20control/"
+      }
+    },
     {
       "id": "plan_ea33b4d8",
       "created_at": "2026-12-24T03:14:55.665041",
@@ -923,160 +1077,6 @@
         "keyword": "MUJI year-end sale, Japanese shopping, travel deals",
         "unsplash_url": "https://unsplash.com/s/photos/MUJI-year-end-sale,-Japanese-shopping,-travel-deals",
         "pexels_url": "https://www.pexels.com/search/MUJI%20year-end%20sale,%20Japanese%20shopping,%20travel%20deals/"
-      }
-    },
-    {
-      "id": "plan_ac39dc1b",
-      "created_at": "2026-12-21T02:03:27.936258",
-      "category": "tips",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "【JALふるさとアンバサダー/応援隊に聞く地域愛】JALふるさとアンバサダー共同開発！　生産者の熱い想いが詰まった「由栗いものMYシュトーレン」",
-        "url": "https://travel.watch.impress.co.jp/docs/series/jal_furusato/2165065.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "JAL 승무원이 직접 개발한, 일본 지역 특산물 담은 특별한 디저트!"
-      },
-      "content": {
-        "thumbnail_title": "✈️JAL 승무원이 만든 특별한 맛!🇯🇵",
-        "cards": [
-          {
-            "title": "JAL 지역 활성화",
-            "content": "JAL은 지역 활성화를 위해 'JALふるさとプロジェクト'를 진행 중입니다. 2020년 8월부터는 객실 승무원이 직접 지역에 이주해 'JALふるさとアンバサダー'로 활동하고 있습니다.",
-            "alt_text": "JAL 비행기 이미지"
-          },
-          {
-            "title": "지역 특산물 디저트",
-            "content": "이러한 노력의 일환으로, JAL 승무원들이 지역 생산자들과 협력하여 '由栗いものMYシュトーレン'이라는 특별한 슈톨렌을 공동 개발했습니다.",
-            "alt_text": "슈톨렌 이미지"
-          },
-          {
-            "title": "생산자의 열정",
-            "content": "이 슈톨렌에는 지역 특산물인 '由栗いも'를 사용하며, 생산자들의 뜨거운 열정과 자부심이 고스란히 담겨 있습니다.",
-            "alt_text": "농부와 함께 찍은 슈톨렌 이미지"
-          },
-          {
-            "title": "지역 경제 기여",
-            "content": "객실 승무원으로서 쌓아온 경험과 지식을 바탕으로 상품 개발 및 지역 문제 해결에 기여하며, 지역 경제 활성화에 힘쓰고 있습니다.",
-            "alt_text": "지역 시장 이미지"
-          },
-          {
-            "title": "여행 중 맛보기",
-            "content": "일본 여행 중 현지 특색을 담은 특별한 디저트를 맛보고 싶다면, JAL 승무원들이 만든 이 슈톨렌을 찾아보는 것도 좋은 경험이 될 것입니다.",
-            "alt_text": "맛있는 슈톨렌 클로즈업 이미지"
-          }
-        ],
-        "caption": "✈️ JAL 승무원들이 직접 지역 활성화를 위해 나섰어요! 🇯🇵\n\n일본 각 지역의 특산물을 활용한 특별한 디저트 '由栗いものMYシュトーレン'을 소개합니다.\n\nJAL의 'ふるさとプロジェクト'의 일환으로, 객실 승무원들이 지역 생산자들과 협력하여 탄생한 이 슈톨렌은\n\n지역의 열정과 맛을 그대로 담고 있다고 해요. 😋\n\n일본 여행 중, 현지의 특별한 맛을 경험하고 싶다면 꼭 주목해주세요!\n\n#플라잉재팬 #일본여행 #JAL #지역활성화 #일본디저트",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#JAL",
-          "#일본디저트",
-          "#일본한정",
-          "#일본맛집",
-          "#일본여행정보",
-          "#지역특산물",
-          "#슈톨렌",
-          "#일본문화",
-          "#여행스타그램",
-          "#일본",
-          "#JAL승무원",
-          "#일본먹거리",
-          "#여행꿀팁"
-        ],
-        "alt_texts": [
-          "JAL 비행기 이미지",
-          "슈톨렌 이미지",
-          "농부와 함께 찍은 슈톨렌 이미지",
-          "지역 시장 이미지",
-          "맛있는 슈톨렌 클로즈업 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중인 20-40대 한국인 / 최적 게시 시간: 오후 6시 - 9시 / 기대 반응: 흥미, 구매 욕구 자극 / 이 콘텐츠의 강점: JAL 승무원이라는 신선한 스토리텔링과 지역 특산물이라는 차별화된 정보",
-      "image": {
-        "keyword": "JAL flight attendant, Japanese local dessert, sweet pastry, regional specialty, collaboration product, travel experience, Japan food",
-        "unsplash_url": "https://unsplash.com/s/photos/JAL-flight-attendant,-Japanese-local-dessert,-sweet-pastry,-regional-specialty,-collaboration-product,-travel-experience,-Japan-food",
-        "pexels_url": "https://www.pexels.com/search/JAL%20flight%20attendant,%20Japanese%20local%20dessert,%20sweet%20pastry,%20regional%20specialty,%20collaboration%20product,%20travel%20experience,%20Japan%20food/"
-      }
-    },
-    {
-      "id": "plan_a6c1aaa8",
-      "created_at": "2026-12-21T02:03:23.206272",
-      "category": "tips",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "東京駅と草津温泉を乗り換えなしで直結する高速バス「グランゆめぐり号」、1月22日～3月31日に期間限定で運行",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2165624.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "도쿄에서 온천 마을까지 환승 없이 한 번에! ♨️"
-      },
-      "content": {
-        "thumbnail_title": "도쿄 ↔️ 초치온센 직통 버스 🚌",
-        "cards": [
-          {
-            "title": "직통 버스 운행!",
-            "content": "도쿄역과 초치온센을 환승 없이 바로 연결하는 고속버스 '그랑 유메구리호'가 운행됩니다. 2027년 1월 22일부터 3월 31일까지 한시적으로 운영되니, 겨울 온천 여행 계획에 참고하세요!",
-            "alt_text": "도쿄역과 초치온센을 연결하는 고속버스 노선도"
-          },
-          {
-            "title": "운행 기간",
-            "content": "2027년 1월 22일 (월) ~ 2027년 3월 31일 (월)까지",
-            "alt_text": "달력에 표시된 운행 기간"
-          },
-          {
-            "title": "예매 시작",
-            "content": "12월 21일 오전 10시부터 '고속버스넷'에서 판매를 시작합니다. 인기 노선이니 서둘러 예매하세요!",
-            "alt_text": "예매 시작 알림 이미지"
-          },
-          {
-            "title": "이동 시간 절약",
-            "content": "총 4시간 30분 소요 예정으로, 도쿄에서 이동하는 시간을 크게 절약할 수 있습니다. 짐이 많거나 이동이 불편하신 분들께 강력 추천해요!",
-            "alt_text": "차량 내부에서 편안하게 이동하는 모습"
-          },
-          {
-            "title": "꿀팁",
-            "content": "겨울철 눈이 많이 오는 날씨에는 운행 상황이 변동될 수 있으니, 출발 전 반드시 운행 정보를 확인하세요. 또한, 버스 예약 시 좌석을 미리 지정하는 것이 좋습니다.",
-            "alt_text": "눈 내리는 초치온센 풍경"
-          }
-        ],
-        "caption": "✨ 도쿄에서 초치온센까지 환승 없이 한 번에! ✨\n\n2027년 1월 22일부터 3월 31일까지, 도쿄역과 초치온센을 잇는 직통 고속버스 '그랑 유메구리호'가 운행됩니다. 🚌\n\n겨울 온천 여행, 편안하고 빠르게 다녀오세요! ♨️\n\n✅ 운행 기간: 2027.01.22 ~ 2027.03.31\n✅ 예매: 12.21 (목) 10시부터 '고속버스넷'에서!\n\n#일본여행 #플라잉재팬 #도쿄여행 #초치온센 #온천여행 #일본교통 #고속버스 #겨울여행 #일본온천 #직통버스 #여행정보 #여행꿀팁 #일본자유여행 #도쿄근교 #일본소식",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#도쿄여행",
-          "#초치온센",
-          "#온천여행",
-          "#일본교통",
-          "#고속버스",
-          "#겨울여행",
-          "#일본온천",
-          "#직통버스",
-          "#여행정보",
-          "#여행꿀팁",
-          "#일본자유여행",
-          "#도쿄근교",
-          "#일본소식"
-        ],
-        "alt_texts": [
-          "도쿄역과 초치온센을 연결하는 고속버스 노선도",
-          "달력에 표시된 운행 기간",
-          "예매 시작 알림 이미지",
-          "차량 내부에서 편안하게 이동하는 모습",
-          "눈 내리는 초치온센 풍경"
-        ]
-      },
-      "marketer_analysis": "타겟: 도쿄 근교 온천 여행을 계획하는 한국인 여행자 / 최적 게시 시간: 평일 저녁 7시~9시 / 기대 반응: 정보 공유 및 저장, 문의 증가 / 이 콘텐츠의 강점: 시기적절한 교통 정보 제공으로 여행 계획에 실질적인 도움 제공",
-      "image": {
-        "keyword": "Tokyo to Kusatsu Onsen highway bus",
-        "unsplash_url": "https://unsplash.com/s/photos/Tokyo-to-Kusatsu-Onsen-highway-bus",
-        "pexels_url": "https://www.pexels.com/search/Tokyo%20to%20Kusatsu%20Onsen%20highway%20bus/"
       }
     }
   ]
