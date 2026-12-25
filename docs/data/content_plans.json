@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-24T05:53:06.372047",
+  "last_updated": "2026-12-25T03:06:31.265175",
   "plans": [
+    {
+      "id": "plan_2e197836",
+      "created_at": "2026-12-25T03:06:29.264871",
+      "category": "tips",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "ユニクロ、「ONE PIECE 熊本復興プロジェクト」コラボTシャツ本日発売。1枚につき500円寄付、熊本9店舗限定",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2167716.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "귀여운 원피스 캐릭터와 함께 熊本 복구 지원에 동참할 수 있는 특별한 기회!"
+      },
+      "content": {
+        "thumbnail_title": "✨원피스X유니클로 熊本 복구 티셔츠 출시!✨",
+        "cards": [
+          {
+            "title": "오늘 출시!",
+            "content": "유니클로가 'ONE PIECE 熊本 복구 프로젝트'와 협업해 특별한 복구 지원 티셔츠를 출시했어요. 일본 전국이 아닌 熊本현 9개 매장에서만 한정 판매됩니다.",
+            "alt_text": "유니클로 매장 앞에서 원피스 캐릭터가 그려진 티셔츠를 들고 있는 모습"
+          },
+          {
+            "title": "티셔츠 구매 시",
+            "content": "티셔츠 한 장당 500엔이 熊本 복구 프로젝트에 기부됩니다. 단순히 옷을 사는 것을 넘어 지역 사회에 기여할 수 있는 의미 있는 소비가 될 거예요.",
+            "alt_text": "티셔츠 구매 영수증과 함께 기부금이 전달되는 일러스트"
+          },
+          {
+            "title": "熊本현 9개점",
+            "content": "이 특별한 티셔츠는 熊本현 내 영업 중인 유니클로 9개 매장에서만 구매 가능해요. 방문 전 가까운 매장을 꼭 확인하세요!",
+            "alt_text": "熊本현 지도에 유니클로 9개 매장 위치 표시"
+          },
+          {
+            "title": "UTme! 서비스",
+            "content": "이번 협업은 유니클로의 커스터마이징 서비스 'UTme!'를 통해 진행됩니다. 나만의 특별한 원피스 티셔츠를 만들어 보세요.",
+            "alt_text": "UTme! 앱 화면에서 원피스 캐릭터를 선택하여 티셔츠 디자인하는 모습"
+          },
+          {
+            "title": "여행 기념품",
+            "content": "일본 여행 중 熊本 지역을 방문할 계획이라면, 이 티셔츠는 잊지 못할 여행 기념품이 될 거예요. 의미와 디자인 모두 잡은 특별한 아이템입니다.",
+            "alt_text": "熊本 여행 중 원피스 티셔츠를 입고 인증샷을 찍는 여행객"
+          }
+        ],
+        "caption": "🇯🇵 오늘, 熊本을 위한 특별한 콜라보가 시작됩니다! 🇯🇵\n\n유니클로와 'ONE PIECE 熊本 복구 프로젝트'가 만나 특별한 복구 지원 티셔츠를 출시했어요. 熊本현 9개 유니클로 매장에서만 한정 판매되며, 티셔츠 한 장당 500엔이 熊本 복구 프로젝트에 기부된다고 해요. 💖\n\n귀여운 원피스 캐릭터와 함께 熊本 지역 사회에 따뜻한 마음을 전할 수 있는 기회! 잊지 못할 여행 기념품으로도 딱이랍니다. ✈️\n\n#일본여행 #플라잉재팬 #원피스 #유니클로 #熊本복구 #여행정보 #일본쇼핑 #한정판 #기부 #여행필수템 #일본여행꿀팁 #여행스타그램 #일본쇼핑리스트 #일본직구 #원피스티셔츠",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#원피스",
+          "#유니클로",
+          "#熊本복구",
+          "#여행정보",
+          "#일본쇼핑",
+          "#한정판",
+          "#기부",
+          "#여행필수템",
+          "#일본여행꿀팁",
+          "#여행스타그램",
+          "#일본쇼핑리스트",
+          "#일본직구",
+          "#원피스티셔츠"
+        ],
+        "alt_texts": [
+          "유니클로 매장 앞에서 원피스 캐릭터가 그려진 티셔츠를 들고 있는 모습",
+          "티셔츠 구매 영수증과 함께 기부금이 전달되는 일러스트",
+          "熊本현 지도에 유니클로 9개 매장 위치 표시",
+          "UTme! 앱 화면에서 원피스 캐릭터를 선택하여 티셔츠 디자인하는 모습",
+          "熊本 여행 중 원피스 티셔츠를 입고 인증샷을 찍는 여행객"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행을 계획 중인 20-40대 한국인 / 최적 게시 시간: 평일 오후 6-8시, 주말 오전 10-12시 / 기대 반응: 정보 공유 및 구매 문의 증가, 긍정적 댓글 / 이 콘텐츠의 강점: 한정판, 기부, 인기 캐릭터 콜라보라는 흥미 요소 결합",
+      "image": {
+        "keyword": "Uniqlo ONE PIECE Kumamoto restoration project collaboration t-shirt launch, limited edition, 9 stores in Kumamoto",
+        "unsplash_url": "https://unsplash.com/s/photos/Uniqlo-ONE-PIECE-Kumamoto-restoration-project-collaboration-t-shirt-launch,-limited-edition,-9-stores-in-Kumamoto",
+        "pexels_url": "https://www.pexels.com/search/Uniqlo%20ONE%20PIECE%20Kumamoto%20restoration%20project%20collaboration%20t-shirt%20launch,%20limited%20edition,%209%20stores%20in%20Kumamoto/"
+      }
+    },
+    {
+      "id": "plan_40d6e923",
+      "created_at": "2026-12-25T03:06:24.403219",
+      "category": "hotplace",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "JR東日本ホテルズ、コード決済「teppay」2000ポイント先着付与。対象56施設の宿泊や食事で",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2167743.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 JR 호텔 숙박 시 최대 2000엔 할인 혜택!"
+      },
+      "content": {
+        "thumbnail_title": "JR호텔 🏨 2000엔 득템찬스!",
+        "cards": [
+          {
+            "title": "캠페인 기간",
+            "content": "JR동일본 호텔즈에서 '테페이'와 함께하는 연말연시 캠페인이 2027년 1월 8일부터 31일까지 진행됩니다.",
+            "alt_text": "연말연시 캠페인 기간 안내"
+          },
+          {
+            "title": "할인 혜택",
+            "content": "선착순 2000명에게 '테페이' 결제 시 최대 2000엔 상당의 포인트가 부여됩니다. JR동일본 호텔즈의 56개 시설에서 사용 가능해요.",
+            "alt_text": "2000엔 포인트 혜택 안내"
+          },
+          {
+            "title": "사용처",
+            "content": "이번 캠페인 포인트는 JR동일본 호텔즈의 숙박은 물론, 레스토랑, 바 등 다양한 식음료 시설에서도 활용할 수 있습니다.",
+            "alt_text": "숙박 및 식음료 시설에서 사용 가능 안내"
+          },
+          {
+            "title": "결제 수단",
+            "content": "'테페이(teppay)'는 모바일 Suica 기반의 코드 결제 서비스입니다. 미리 앱을 설치하고 충전해두세요.",
+            "alt_text": "모바일 Suica 기반 코드 결제 서비스 '테페이' 안내"
+          },
+          {
+            "title": "꿀팁",
+            "content": "연말연시 일본 여행 계획 중이라면, JR동일본 계열 호텔 숙박을 고려해보세요! 선착순 마감이니 서두르는 것이 좋습니다.",
+            "alt_text": "JR 호텔 숙박 시 꿀팁 안내"
+          }
+        ],
+        "caption": "일본 JR 호텔에서 2000엔 할인받는 꿀팁! 🇯🇵\n\n2027년 1월 8일부터 31일까지 JR동일본 호텔즈에서 '테페이' 결제 시 선착순 2000명에게 최대 2000엔 상당의 포인트를 드리는 캠페인이 진행돼요.\n\n숙박뿐만 아니라 호텔 내 레스토랑, 바 등에서도 사용할 수 있으니 알뜰한 일본 여행을 계획해보세요! ✈️\n\n#일본여행 #JR호텔 #테페이 #일본숙박 #일본할인 #일본여행꿀팁 #플라잉재팬",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#JR호텔",
+          "#테페이",
+          "#일본숙박",
+          "#일본할인",
+          "#일본여행정보",
+          "#일본연말",
+          "#일본신년",
+          "#일본숙소",
+          "#일본이벤트",
+          "#코드결제",
+          "#모바일Suica",
+          "#일본여행팁",
+          "#여행스타그램"
+        ],
+        "alt_texts": [
+          "연말연시 캠페인 기간 안내",
+          "2000엔 포인트 혜택 안내",
+          "숙박 및 식음료 시설에서 사용 가능 안내",
+          "모바일 Suica 기반 코드 결제 서비스 '테페이' 안내",
+          "JR 호텔 숙박 시 꿀팁 안내"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 JR 계열 호텔 숙박 예정인 한국인 여행자 / 최적 게시 시간: 저녁 7-9시 / 기대 반응: 높은 관심과 예약 문의 증가 / 이 콘텐츠의 강점: 실질적인 할인 혜택 정보와 구체적인 기간, 사용처 명시",
+      "image": {
+        "keyword": "JR East Hotel, Teppay payment, discount coupon, Japan hotel booking",
+        "unsplash_url": "https://unsplash.com/s/photos/JR-East-Hotel,-Teppay-payment,-discount-coupon,-Japan-hotel-booking",
+        "pexels_url": "https://www.pexels.com/search/JR%20East%20Hotel,%20Teppay%20payment,%20discount%20coupon,%20Japan%20hotel%20booking/"
+      }
+    },
     {
       "id": "plan_0d504eb1",
       "created_at": "2026-12-24T05:53:04.371876",
@@ -923,160 +1077,6 @@
         "keyword": "Kawasaki Daishi temple, New Year's Eve, traffic control, public transportation, Japan travel",
         "unsplash_url": "https://unsplash.com/s/photos/Kawasaki-Daishi-temple,-New-Year's-Eve,-traffic-control,-public-transportation,-Japan-travel",
         "pexels_url": "https://www.pexels.com/search/Kawasaki%20Daishi%20temple,%20New%20Year's%20Eve,%20traffic%20control,%20public%20transportation,%20Japan%20travel/"
-      }
-    },
-    {
-      "id": "plan_361189fd",
-      "created_at": "2026-12-21T05:17:30.841058",
-      "category": "hotplace",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "無印良品「肩の負担を軽くするリュック」がリニューアル。PC収納や仕切り追加、リップストップは新色登場",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2166255.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 여행 필수템, 무인양품 백팩이 더 편하게 리뉴얼 출시!"
-      },
-      "content": {
-        "thumbnail_title": "무인양품 백팩 🎒 리뉴얼!",
-        "cards": [
-          {
-            "title": "신상 출시!",
-            "content": "무인양품 '어깨 부담을 가볍게 하는 립탑스토 널이 12월 중순 출시했어요. 이제 노트북 수납 공간과 내부 분할이 추가되어 더욱 편리해졌답니다.",
-            "alt_text": "무인양품 신형 백팩 이미지"
-          },
-          {
-            "title": "가격 확인!",
-            "content": "새롭게 리뉴얼된 백팩의 가격은 3,990엔입니다. 부담 없는 가격으로 여행 필수템을 득템하세요!",
-            "alt_text": "무인양품 백팩 가격 정보 이미지"
-          },
-          {
-            "title": "기능 UP!",
-            "content": "노트북 수납 공간이 생겨 학업이나 업무 중에도 편리하게 사용할 수 있습니다. 내부 분할 기능으로 소지품 정리도 용이해요.",
-            "alt_text": "백팩 내부 노트북 수납 공간 이미지"
-          },
-          {
-            "title": "새로운 컬러!",
-            "content": "특히 립탑스토 소재는 새로운 컬러로도 출시되어 선택의 폭이 넓어졌어요. 취향에 맞게 골라보세요!",
-            "alt_text": "다양한 색상의 무인양품 백팩 이미지"
-          },
-          {
-            "title": "여행 꿀팁!",
-            "content": "일본 여행 중 무거운 짐 때문에 힘들었다면, 이 백팩으로 어깨 부담을 줄여보세요. 편안한 여행을 위한 최고의 선택이 될 거예요!",
-            "alt_text": "무인양품 백팩을 메고 여행하는 사람 이미지"
-          }
-        ],
-        "caption": "일본 여행 필수템으로 사랑받는 무인양품 백팩이 더욱 업그레이드되어 돌아왔어요! 🎒✨\n\n✨ 어깨 부담을 줄여주는 기능은 그대로!\n✨ 노트북 수납 공간 및 내부 분할 추가!\n✨ 립탑스토 소재에 새로운 컬러 추가!\n\n여행 중에도 편안함을 놓치고 싶지 않다면, 지금 바로 무인양품에서 새로운 백팩을 만나보세요! 🇯🇵\n\n#일본여행 #무인양품 #쇼핑 #여행준비 #필수템 #백팩",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#무인양품",
-          "#무인양품백팩",
-          "#일본쇼핑",
-          "#일본쇼핑리스트",
-          "#여행준비물",
-          "#여행필수템",
-          "#일본자유여행",
-          "#일본여행정보",
-          "#신상",
-          "#리뉴얼",
-          "#백팩추천",
-          "#가벼운백팩",
-          "#일본생활"
-        ],
-        "alt_texts": [
-          "무인양품 신형 백팩 이미지",
-          "무인양품 백팩 가격 정보 이미지",
-          "백팩 내부 노트북 수납 공간 이미지",
-          "다양한 색상의 무인양품 백팩 이미지",
-          "무인양품 백팩을 메고 여행하는 사람 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 준비하는 20-40대 한국인 / 최적 게시 시간: 평일 오후 6-8시, 주말 오후 2-4시 / 기대 반응: 높은 관심과 구매 문의 / 이 콘텐츠의 강점: 실용적인 정보와 최신 트렌드를 반영한 아이템 소개",
-      "image": {
-        "keyword": "MUJI backpack, Japan travel, new model, comfortable, laptop sleeve, new colors, ripstop",
-        "unsplash_url": "https://unsplash.com/s/photos/MUJI-backpack,-Japan-travel,-new-model,-comfortable,-laptop-sleeve,-new-colors,-ripstop",
-        "pexels_url": "https://www.pexels.com/search/MUJI%20backpack,%20Japan%20travel,%20new%20model,%20comfortable,%20laptop%20sleeve,%20new%20colors,%20ripstop/"
-      }
-    },
-    {
-      "id": "plan_0f1cd57f",
-      "created_at": "2026-12-21T05:17:25.899552",
-      "category": "event",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "無印良品、最大15％オフ「年末年始のお買い得市」。あったか綿/食べるスープ/敏感肌用スキンケアなどセール対象に",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2166506.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 여행 중 무인양품 쇼핑 계획 있다면 꼭 확인하세요!"
-      },
-      "content": {
-        "thumbnail_title": "🇯🇵무인양품 연말세일 최대 15% 득템 찬스!",
-        "cards": [
-          {
-            "title": "세일 기간",
-            "content": "무인양품의 '연말연시 알뜰 시장'이 2024년 12월 25일부터 2025년 1월 7일까지 진행됩니다.",
-            "alt_text": "달력에 표시된 12월 25일부터 1월 7일까지의 날짜"
-          },
-          {
-            "title": "할인율",
-            "content": "행사 기간 동안 일부 상품을 최대 15% 할인된 가격으로 만나볼 수 있습니다.",
-            "alt_text": "15% 할인 스티커가 붙은 상품 이미지"
-          },
-          {
-            "title": "세일 품목",
-            "content": "따뜻한 면 의류, 간편하게 즐길 수 있는 '먹는 수프', 민감성 피부를 위한 스킨케어 라인 등이 할인 대상입니다.",
-            "alt_text": "무인양품의 다양한 상품들이 진열된 모습"
-          },
-          {
-            "title": "쇼핑 팁",
-            "content": "여행 중 꼭 필요한 생활용품이나 기념품을 합리적인 가격에 구매할 좋은 기회입니다.",
-            "alt_text": "쇼핑백을 들고 만족스러운 표정을 짓는 사람"
-          },
-          {
-            "title": "주의사항",
-            "content": "할인 품목 및 재고는 매장별로 상이할 수 있으니 방문 전 확인하시는 것이 좋습니다.",
-            "alt_text": "무인양품 매장 입구에 붙은 세일 안내문"
-          }
-        ],
-        "caption": "🇯🇵일본 여행 중 무인양품 쇼핑 계획 있으신가요? \n\n✨12월 25일부터 1월 7일까지!✨\n무인양품에서 '연말연시 알뜰 시장'을 개최합니다.\n\n따뜻한 겨울 의류, 간편식 수프, 스킨케어 제품까지!\n최대 15% 할인된 가격으로 득템할 수 있는 절호의 찬스!\n\n여행 중 필요한 아이템, 일본 한정 상품까지 득템하세요! ✈️",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#무인양품",
-          "#일본쇼핑",
-          "#무인양품세일",
-          "#연말세일",
-          "#일본여행팁",
-          "#일본자유여행",
-          "#일본쇼핑리스트",
-          "#일본생활용품",
-          "#일본직구",
-          "#일본여행준비",
-          "#여행스타그램",
-          "#해외여행",
-          "#쇼핑스타그램"
-        ],
-        "alt_texts": [
-          "달력에 표시된 12월 25일부터 1월 7일까지의 날짜",
-          "15% 할인 스티커가 붙은 상품 이미지",
-          "무인양품의 다양한 상품들이 진열된 모습",
-          "쇼핑백을 들고 만족스러운 표정을 짓는 사람",
-          "무인양품 매장 입구에 붙은 세일 안내문"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중인 20-40대 한국인 / 최적 게시 시간: 오후 6시 - 8시 (퇴근 후 및 저녁 식사 시간) / 기대 반응: 정보 공유 및 저장, 댓글 문의 / 이 콘텐츠의 강점: 실질적인 할인 정보와 구체적인 기간 명시",
-      "image": {
-        "keyword": "MUJI year-end sale, Japanese shopping, travel deals",
-        "unsplash_url": "https://unsplash.com/s/photos/MUJI-year-end-sale,-Japanese-shopping,-travel-deals",
-        "pexels_url": "https://www.pexels.com/search/MUJI%20year-end%20sale,%20Japanese%20shopping,%20travel%20deals/"
       }
     }
   ]
