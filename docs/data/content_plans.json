@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-25T05:44:35.916833",
+  "last_updated": "2026-12-26T03:00:17.859111",
   "plans": [
+    {
+      "id": "plan_a6c1bdea",
+      "created_at": "2026-12-26T03:00:15.858939",
+      "category": "tips",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "ドンキ、アピタ・ピアゴ、Olympic、トイザらスで2027年元日から初売り。100円福袋や日用品・家電・110万円のブランド品まで",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2168070.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 현지에서 놓치면 후회할 2027년 새해 첫 쇼핑 찬스! 🎉"
+      },
+      "content": {
+        "thumbnail_title": "2027 🇯🇵 새해 첫 쇼핑 찬스! 🎁",
+        "cards": [
+          {
+            "title": "새해 첫날부터!",
+            "content": "2027년 1월 1일부터 일본 전역 돈키호테, 아피타, 피아고 등에서 2027년 새해 첫날부터 특별한 복주머니와 새해 맞이 세트 상품을 판매합니다.",
+            "alt_text": "2027년 1월 1일 일본 쇼핑 시작을 알리는 이미지"
+          },
+          {
+            "title": "다양한 상품 구성",
+            "content": "100엔 복주머니부터 일상생활용품, 가전제품, 심지어 110만엔 상당의 명품까지! 정말 다양한 가격대의 상품들을 만나볼 수 있습니다.",
+            "alt_text": "복주머니, 가전제품, 명품 등 다양한 상품 이미지를 조합한 이미지"
+          },
+          {
+            "title": "참여 매장 확인",
+            "content": "전국 돈키호테, 아피타・피아고, 로빈 후드, 올림픽, 토이저러스 매장에서 이번 행사를 진행합니다. 방문 전 가까운 매장을 확인하세요!",
+            "alt_text": "일본 지도 위에 돈키호테, 아피타 등 매장 아이콘이 표시된 이미지"
+          },
+          {
+            "title": "놓치지 마세요!",
+            "content": "2027년 새해, 일본에서 특별한 쇼핑 경험을 하고 싶다면 이번 기회를 절대 놓치지 마세요! 득템 찬스입니다.",
+            "alt_text": "쇼핑백을 들고 환하게 웃는 사람 이미지"
+          },
+          {
+            "title": "꿀팁!",
+            "content": "인기 상품은 조기 품절될 수 있으니, 원하는 상품이 있다면 오픈 시간에 맞춰 방문하는 것을 추천합니다. 늦으면 후회할지도 몰라요!",
+            "alt_text": "시계와 함께 'Early Bird' 문구가 적힌 이미지"
+          }
+        ],
+        "caption": "2027년 새해, 일본에서 역대급 쇼핑 찬스가 찾아옵니다! 🎁\n\n1월 1일부터 돈키호테, 아피타 등에서 100엔 복주머니부터 110만엔 명품까지! 다양한 상품을 만날 수 있어요.\n\n새해 첫날, 일본에서 득템하고 싶다면 절대 놓치지 마세요! ✨\n\n#일본여행 #플라잉재팬 #일본쇼핑 #돈키호테 #복주머니 #새해맞이 #일본직구 #여행정보 #2027년 #쇼핑찬스 #일본생활 #일본마트 #득템 #여행꿀팁 #여행스타그램",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#일본쇼핑",
+          "#돈키호테",
+          "#복주머니",
+          "#새해맞이",
+          "#일본직구",
+          "#여행정보",
+          "#2027년",
+          "#쇼핑찬스",
+          "#일본생활",
+          "#일본마트",
+          "#득템",
+          "#여행꿀팁",
+          "#여행스타그램"
+        ],
+        "alt_texts": [
+          "2027년 1월 1일 일본 쇼핑 시작을 알리는 이미지",
+          "복주머니, 가전제품, 명품 등 다양한 상품 이미지를 조합한 이미지",
+          "일본 지도 위에 돈키호테, 아피타 등 매장 아이콘이 표시된 이미지",
+          "쇼핑백을 들고 환하게 웃는 사람 이미지",
+          "시계와 함께 'Early Bird' 문구가 적힌 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 쇼핑을 즐기는 한국인 여행자 / 최적 게시 시간: 여행 계획이 활발한 저녁 시간 (19시~21시) / 기대 반응: '대박 정보!', '꼭 가야지!' 등 기대감 표현 / 이 콘텐츠의 강점: 구체적인 날짜, 장소, 상품 구성으로 실질적인 쇼핑 정보 제공",
+      "image": {
+        "keyword": "Japan New Year Sale, Don Quijote, Lucky Bag, Shopping, 2027",
+        "unsplash_url": "https://unsplash.com/s/photos/Japan-New-Year-Sale,-Don-Quijote,-Lucky-Bag,-Shopping,-2027",
+        "pexels_url": "https://www.pexels.com/search/Japan%20New%20Year%20Sale,%20Don%20Quijote,%20Lucky%20Bag,%20Shopping,%202027/"
+      }
+    },
+    {
+      "id": "plan_5bb7832b",
+      "created_at": "2026-12-26T03:00:10.905994",
+      "category": "event",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "ホテルメトロポリタン「Suicaのペンギン」苺スイーツビュッフェ。3日間限定、ペンギンとの記念撮影あり",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2168280.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "귀여운 캐릭터와 함께 달콤한 딸기 디저트를 즐길 수 있는 한정 뷔페!"
+      },
+      "content": {
+        "thumbnail_title": "🍓호텔 메트로폴리탄 딸기 뷔페🍓",
+        "cards": [
+          {
+            "title": "한정 딸기 뷔페",
+            "content": "호텔 메트로폴리탄에서 'Suica의 펭귄' 테마의 딸기 디저트 뷔페가 열립니다. 귀여운 펭귄 캐릭터와 함께 달콤한 딸기 디저트를 맛볼 수 있어요.",
+            "alt_text": "딸기 디저트 뷔페 이미지"
+          },
+          {
+            "title": "3일간만 개최",
+            "content": "이번 딸기 디저트 뷔페는 2027년 2월 20일, 21일, 23일 단 3일간만 진행됩니다. 놓치지 마세요!",
+            "alt_text": "달력 이미지"
+          },
+          {
+            "title": "예약 필수!",
+            "content": "예약은 2027년 1월 18일 낮 12시부터 호텔 공식 웹사이트에서 가능합니다. 서둘러 예약하세요!",
+            "alt_text": "예약 화면 이미지"
+          },
+          {
+            "title": "Suica 펭귄 메뉴",
+            "content": "뷔페에서는 'Suica의 펭귄'을 테마로 한 특별 메뉴도 즐길 수 있습니다. 펭귄 캐릭터를 닮은 귀여운 디저트들을 만나보세요.",
+            "alt_text": "Suica 펭귄 캐릭터 디저트 이미지"
+          },
+          {
+            "title": "기념 촬영",
+            "content": "뷔페 기간 동안에는 'Suica의 펭귄'과 함께 기념 촬영할 수 있는 기회도 제공됩니다. 특별한 추억을 만들어보세요!",
+            "alt_text": "펭귄 캐릭터와 함께 기념 촬영하는 모습"
+          }
+        ],
+        "caption": "일본 여행 중 특별한 경험을 원한다면? 🍓호텔 메트로폴리탄에서 'Suica의 펭귄'과 함께하는 딸기 디저트 뷔페를 놓치지 마세요! 🐧 2027년 2월 20일, 21일, 23일 단 3일간만 진행되니, 1월 18일 낮 12시부터 공식 웹사이트에서 서둘러 예약하세요! 📸 #호텔메트로폴리탄 #Suica펭귄 #딸기뷔페 #일본디저트 #도쿄여행 #한정메뉴 #디저트천국 #여행스타그램 #플라잉재팬",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#도쿄여행",
+          "#호텔메트로폴리탄",
+          "#Suica펭귄",
+          "#딸기뷔페",
+          "#일본디저트",
+          "#한정메뉴",
+          "#디저트맛집",
+          "#여행정보",
+          "#일본축제",
+          "#2027년여행",
+          "#일본호텔",
+          "#가볼만한곳",
+          "#먹스타그램"
+        ],
+        "alt_texts": [
+          "딸기 디저트 뷔페 이미지",
+          "달력 이미지",
+          "예약 화면 이미지",
+          "Suica 펭귄 캐릭터 디저트 이미지",
+          "펭귄 캐릭터와 함께 기념 촬영하는 모습"
+        ]
+      },
+      "marketer_analysis": "타겟: 2040 여성 여행객, 캐릭터/디저트 덕후 / 최적 게시 시간: 오후 7시~9시 / 기대 반응: 높은 관심, 예약 문의 증가 / 이 콘텐츠의 강점: 귀여운 캐릭터와 시즌성(딸기)을 결합한 매력적인 한정 이벤트 정보",
+      "image": {
+        "keyword": "strawberry dessert buffet, Suica penguin, Hotel Metropolitan Tokyo, limited time event, Japanese sweets, cute character",
+        "unsplash_url": "https://unsplash.com/s/photos/strawberry-dessert-buffet,-Suica-penguin,-Hotel-Metropolitan-Tokyo,-limited-time-event,-Japanese-sweets,-cute-character",
+        "pexels_url": "https://www.pexels.com/search/strawberry%20dessert%20buffet,%20Suica%20penguin,%20Hotel%20Metropolitan%20Tokyo,%20limited%20time%20event,%20Japanese%20sweets,%20cute%20character/"
+      }
+    },
     {
       "id": "plan_a5934fab",
       "created_at": "2026-12-25T05:44:33.916633",
@@ -923,160 +1077,6 @@
         "keyword": "Japanese Ryokan Buffet Unlimited Drinks Winter Sale",
         "unsplash_url": "https://unsplash.com/s/photos/Japanese-Ryokan-Buffet-Unlimited-Drinks-Winter-Sale",
         "pexels_url": "https://www.pexels.com/search/Japanese%20Ryokan%20Buffet%20Unlimited%20Drinks%20Winter%20Sale/"
-      }
-    },
-    {
-      "id": "plan_0684e466",
-      "created_at": "2026-12-22T06:32:34.045162",
-      "category": "breaking",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "鎌倉・鶴岡八幡宮周辺で2027年初詣の交通規制。12月31日23時～1月3日、小田急は元日朝に臨時列車",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2166556.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 최대 명절, 새해 첫 참배 시 교통 통제 정보 미리 확인!"
-      },
-      "content": {
-        "thumbnail_title": "⛩️2027년 새해 첫 참배 교통 통제",
-        "cards": [
-          {
-            "title": "교통 통제 구간",
-            "content": "2027년 1월 1일, 가마쿠라 츠루오카 하치만궁 주변 도심에서 교통 통제가 실시됩니다. 특히 12월 31일 23시부터 1월 1일 17시까지 집중됩니다.",
-            "alt_text": "가마쿠라 츠루오카 하치만궁 전경"
-          },
-          {
-            "title": "추가 통제일",
-            "content": "1월 2일과 3일에도 각각 오전 9시부터 오후 5시까지 해당 구간의 교통 통제가 이어집니다. 방문 계획이 있다면 반드시 확인하세요.",
-            "alt_text": "일본 전통 건축물 이미지"
-          },
-          {
-            "title": "대중교통",
-            "content": "오다큐선은 1월 1일 이른 아침에 임시 열차를 운행할 예정입니다. 교통 통제 시간과 겹치지 않도록 열차 시간표를 미리 확인하는 것이 좋습니다.",
-            "alt_text": "일본 기차 승강장 이미지"
-          },
-          {
-            "title": "대안 교통",
-            "content": "교통 통제 구간을 피해서 이동해야 하므로, 대중교통 이용 시 평소보다 시간이 더 소요될 수 있습니다. 도보 이동 또는 다른 교통수단 이용을 고려하세요.",
-            "alt_text": "일본 거리 풍경 이미지"
-          },
-          {
-            "title": "주의사항",
-            "content": "새해 첫 참배 기간에는 많은 인파가 몰릴 것으로 예상됩니다. 소지품 관리에 유의하시고, 현지 교통 안내에 따라 안전하게 여행하시길 바랍니다.",
-            "alt_text": "사람들이 붐비는 일본 축제 현장"
-          }
-        ],
-        "caption": "🇯🇵 2027년 새해, 가마쿠라 츠루오카 하치만궁 방문 예정이라면 주목! ⛩️\n\n새해 첫 참배 기간, 츠루오카 하치만궁 주변 도심에서 교통 통제가 실시됩니다.\n\n✅ 통제 기간: 12월 31일 23시 ~ 1월 1일 17시, 1월 2일·3일 각 9시 ~ 17시\n\n여행 계획에 차질 없도록 미리 확인하시고 안전하고 즐거운 일본 여행 되세요! ✈️",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#가마쿠라",
-          "#츠루오카하치만궁",
-          "#일본교통",
-          "#새해여행",
-          "#일본명소",
-          "#2027년",
-          "#여행정보",
-          "#일본가볼만한곳",
-          "#일본축제",
-          "#일본새해",
-          "#교통통제",
-          "#여행꿀팁",
-          "#해외여행"
-        ],
-        "alt_texts": [
-          "가마쿠라 츠루오카 하치만궁 전경",
-          "일본 전통 건축물 이미지",
-          "일본 기차 승강장 이미지",
-          "일본 거리 풍경 이미지",
-          "사람들이 붐비는 일본 축제 현장"
-        ]
-      },
-      "marketer_analysis": "타겟: 2027년 새해 일본 가마쿠라 지역 방문 예정인 한국인 여행자 / 최적 게시 시간: 오후 6시 ~ 9시 / 기대 반응: 정보 습득 및 여행 계획 반영 / 이 콘텐츠의 강점: 실질적인 교통 통제 정보 제공으로 여행 중 발생할 수 있는 불편함 사전 예방",
-      "image": {
-        "keyword": "Kamakura, Tsurugaoka Hachimangu Shrine, Japanese New Year, traffic control, public transportation, shrine, travel information",
-        "unsplash_url": "https://unsplash.com/s/photos/Kamakura,-Tsurugaoka-Hachimangu-Shrine,-Japanese-New-Year,-traffic-control,-public-transportation,-shrine,-travel-information",
-        "pexels_url": "https://www.pexels.com/search/Kamakura,%20Tsurugaoka%20Hachimangu%20Shrine,%20Japanese%20New%20Year,%20traffic%20control,%20public%20transportation,%20shrine,%20travel%20information/"
-      }
-    },
-    {
-      "id": "plan_299e8fbf",
-      "created_at": "2026-12-22T06:32:25.624680",
-      "category": "transport",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "成田山新勝寺、2027年初詣の混雑ピークは三が日11時～13時。1月中は成田駅付近から交通規制、京成は終夜運転も",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2166889.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "2027년 새해 첫날, 나리타산 신쇼지 방문 계획이라면 꼭 알아야 할 교통 정보!"
-      },
-      "content": {
-        "thumbnail_title": "⛩️2027년 나리타산 신쇼지 새해 첫날 교통 안내",
-        "cards": [
-          {
-            "title": "교통 규제",
-            "content": "2027년 1월 1일부터 1월 31일까지 JR 나리타역과 게이세이 나리타역 주변 도로에서 교통 규제가 실시됩니다. 특히 참배길 중심으로 차량 통행이 제한될 예정입니다.",
-            "alt_text": "나리타산 신쇼지 입구 도로 통제 안내 표지판"
-          },
-          {
-            "title": "혼잡 예상 시간",
-            "content": "2027년 새해 첫날(1월 1일) 가장 혼잡할 것으로 예상되는 시간은 오전 11시부터 오후 1시 사이입니다.",
-            "alt_text": "새해 첫날 신쇼지 인파 예상 그래픽"
-          },
-          {
-            "title": "게이세이 전철",
-            "content": "혼잡에 대비하여 게이세이 전철에서는 1월 1일 새벽부터 종야 운전을 실시할 예정입니다. 막차 시간에 구애받지 않고 방문 가능합니다.",
-            "alt_text": "게이세이 전철 종야 운전 안내 이미지"
-          },
-          {
-            "title": "교통 규제 변동",
-            "content": "실제 교통 상황에 따라 통제 시간은 변동될 수 있습니다. 방문 전 최신 정보를 확인하는 것이 중요합니다.",
-            "alt_text": "교통 상황 변동 가능성 안내 아이콘"
-          },
-          {
-            "title": "꿀팁",
-            "content": "혼잡을 피하고 싶다면 1월 1일 오전 11시 이전 또는 오후 1시 이후 방문을 추천합니다. 대중교통 이용 시에는 게이세이 전철 종야 운전을 활용해 보세요.",
-            "alt_text": "새해 첫날 나리타산 신쇼지 방문 꿀팁"
-          }
-        ],
-        "caption": "✈️ 2027년 새해, 나리타산 신쇼지 방문 계획 중이신가요? 1월 1일부터 31일까지 나리타역 주변 도로에서 교통 규제가 실시되니 꼭 참고하세요! 특히 1월 1일은 오전 11시부터 오후 1시까지 혼잡이 예상됩니다. 게이세이 전철은 종야 운전을 실시하니 편하게 다녀오세요! 💖\n\n✨ 나리타산 신쇼지 방문 예정이라면 이 정보 꼭 저장하세요!",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#나리타산신쇼지",
-          "#일본교통",
-          "#새해여행",
-          "#2027년",
-          "#일본새해",
-          "#나리타",
-          "#일본축제",
-          "#일본정보",
-          "#여행정보",
-          "#해외여행",
-          "#자유여행",
-          "#여행스타그램",
-          "#일본"
-        ],
-        "alt_texts": [
-          "나리타산 신쇼지 입구 도로 통제 안내 표지판",
-          "새해 첫날 신쇼지 인파 예상 그래픽",
-          "게이세이 전철 종야 운전 안내 이미지",
-          "교통 상황 변동 가능성 안내 아이콘",
-          "새해 첫날 나리타산 신쇼지 방문 꿀팁"
-        ]
-      },
-      "marketer_analysis": "타겟: 2026년 말~2027년 초 일본 여행 예정인 한국인 / 최적 게시 시간: 여행 계획 시즌인 11월~12월, 오후 6시~9시 / 기대 반응: 정보 저장, 공유, 댓글 문의 / 이 콘텐츠의 강점: 새해 첫날 특정 관광지의 상세한 교통 정보를 제공하여 실질적인 도움 제공",
-      "image": {
-        "keyword": "Naritasan Shinsho-ji temple, New Year's Day, traffic control, Keisei train, crowd forecast",
-        "unsplash_url": "https://unsplash.com/s/photos/Naritasan-Shinsho-ji-temple,-New-Year's-Day,-traffic-control,-Keisei-train,-crowd-forecast",
-        "pexels_url": "https://www.pexels.com/search/Naritasan%20Shinsho-ji%20temple,%20New%20Year's%20Day,%20traffic%20control,%20Keisei%20train,%20crowd%20forecast/"
       }
     }
   ]
