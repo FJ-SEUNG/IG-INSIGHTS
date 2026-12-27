@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-27T02:34:12.399644",
+  "last_updated": "2026-12-27T05:29:39.912638",
   "plans": [
+    {
+      "id": "plan_7a257808",
+      "created_at": "2026-12-27T05:29:37.912415",
+      "category": "hotplace",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "ディズニーシーで「新春くじ」初日に引いてみた。25周年仕様の正月飾りや限定フリーきっぷも、新年に向け準備万端",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2168391.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "2027년 새해, 디즈니 씨에서만 즐길 수 있는 특별한 설날 이벤트!"
+      },
+      "content": {
+        "thumbnail_title": "✨2027 디즈니 씨 설날 한정✨",
+        "cards": [
+          {
+            "title": "설날 이벤트",
+            "content": "도쿄 디즈니리조트에서 2027년 1월 1일부터 11일까지 새해 한정 프로그램을 실시합니다. 12월 26일부터는 설날 장식과 스페셜 메뉴도 미리 만나볼 수 있어요.",
+            "alt_text": "도쿄 디즈니랜드의 새해 장식이 된 모습"
+          },
+          {
+            "title": "신춘 쿠지",
+            "content": "특히 '2027 신춘 쿠지' 등 설날을 테마로 한 특별한 콘텐츠를 즐길 수 있다고 하니, 새해의 행운을 기대해 보세요!",
+            "alt_text": "새해 기념 쿠지 뽑기 이벤트 모습"
+          },
+          {
+            "title": "한정 굿즈",
+            "content": "25주년 기념 설날 장식과 한정 디자인의 프리 티켓도 준비되어 있습니다. 특별한 기념품을 놓치지 마세요!",
+            "alt_text": "25주년 기념 설날 테마 굿즈 전시"
+          },
+          {
+            "title": "스페셜 메뉴",
+            "content": "새해 분위기를 물씬 풍기는 스페셜 메뉴도 제공될 예정입니다. 맛있는 음식과 함께 즐거운 새해를 맞이하세요.",
+            "alt_text": "새해 테마의 디즈니랜드 스페셜 메뉴"
+          },
+          {
+            "title": "꿀팁",
+            "content": "이벤트 기간과 내용은 변동될 수 있으니, 방문 전 공식 홈페이지에서 최신 정보를 꼭 확인하세요. 2027년 새해, 디즈니 씨에서 잊지 못할 추억을 만들어 보세요!",
+            "alt_text": "디즈니 씨 입구에 새해 인사와 함께 장식이 된 모습"
+          }
+        ],
+        "caption": "🎌 2027년 새해, 도쿄 디즈니 씨에서 특별한 설날을 맞이하세요! 🎉\n\n1월 1일부터 11일까지 진행되는 설날 한정 프로그램과 함께 25주년 기념 장식, 특별 메뉴, 그리고 '2027 신춘 쿠지'까지! \n\n새해의 행운과 특별한 추억을 디즈니 씨에서 만들어보세요! ✨\n\n#일본여행 #도쿄디즈니씨 #디즈니랜드 #새해이벤트 #2027년 #신춘 #한정메뉴 #여행정보 #플라잉재팬",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#도쿄디즈니씨",
+          "#디즈니랜드",
+          "#새해이벤트",
+          "#2027년",
+          "#신춘",
+          "#한정메뉴",
+          "#여행정보",
+          "#일본축제",
+          "#디즈니",
+          "#도쿄여행",
+          "#설날",
+          "#일본관광",
+          "#여행스타그램"
+        ],
+        "alt_texts": [
+          "도쿄 디즈니랜드의 새해 장식이 된 모습",
+          "새해 기념 쿠지 뽑기 이벤트 모습",
+          "25주년 기념 설날 테마 굿즈 전시",
+          "새해 테마의 디즈니랜드 스페셜 메뉴",
+          "디즈니 씨 입구에 새해 인사와 함께 장식이 된 모습"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행을 계획 중인 2030 한국인 / 최적 게시 시간: 오후 6시 - 9시 / 기대 반응: 디즈니랜드 방문 계획 촉진, 이벤트 정보 공유 / 이 콘텐츠의 강점: 구체적인 날짜와 이벤트 내용 명시, 새해 시즌성 활용",
+      "image": {
+        "keyword": "Tokyo DisneySea New Year event 2027",
+        "unsplash_url": "https://unsplash.com/s/photos/Tokyo-DisneySea-New-Year-event-2027",
+        "pexels_url": "https://www.pexels.com/search/Tokyo%20DisneySea%20New%20Year%20event%202027/"
+      }
+    },
+    {
+      "id": "plan_6ec803cf",
+      "created_at": "2026-12-27T05:29:33.457028",
+      "category": "tips",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "ディズニーシーで、お正月限定スーベニア付き和スイーツを味わってきた。こひつじのダニーもいるぞ",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2168392.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "디즈니 씨에서만 맛볼 수 있는 귀여운 새해 한정 디저트!"
+      },
+      "content": {
+        "thumbnail_title": "💖디즈니 새해 스페셜 디저트💖",
+        "cards": [
+          {
+            "title": "새해 맞이",
+            "content": "도쿄 디즈니 리조트에서 2027년 1월 1일부터 11일까지 새해 한정 프로그램을 진행해요. 12월 26일부터는 새해 장식과 스페셜 메뉴도 제공 중입니다.",
+            "alt_text": "도쿄 디즈니 리조트 새해 장식 이미지"
+          },
+          {
+            "title": "한정 디저트",
+            "content": "이번에 소개할 메뉴는 귀여운 '코히츠지노 대니' 캐릭터가 그려진 새해 한정 와(和) 디저트입니다. パーク에서 간편하게 구매 가능해요.",
+            "alt_text": "새해 한정 와 디저트 클로즈업 이미지"
+          },
+          {
+            "title": "놓치지 마세요",
+            "content": "새해 분위기를 물씬 느낄 수 있는 특별한 디저트로 즐거운 추억을 만들어 보세요. 시즌 한정으로 판매될 예정입니다.",
+            "alt_text": "캐릭터가 그려진 디저트 이미지"
+          },
+          {
+            "title": "구매 팁",
+            "content": "혼잡한 시간대를 피해 이른 시간에 방문하거나, 모바일 앱을 활용하여 주문하면 기다리는 시간을 줄일 수 있어요.",
+            "alt_text": "디즈니 스토어 내부 이미지"
+          },
+          {
+            "title": "이런 점은?",
+            "content": "새해 시즌에는 많은 인파가 몰릴 수 있으니, 방문 전 운영 시간 및 메뉴 재고를 미리 확인하는 것이 좋습니다.",
+            "alt_text": "디즈니 씨 입구 이미지"
+          }
+        ],
+        "caption": "🐭새해 복 많이 받으세요!🐭 2027년 도쿄 디즈니 리조트에서만 만날 수 있는 귀여운 새해 한정 디저트 소식! '코히츠지노 대니'와 함께 달콤한 새해를 맞이해 보세요. 💖\n\n📍기간: 2027년 1월 1일 ~ 1월 11일\n📍메뉴: 새해 한정 와 디저트\n\n#일본여행 #도쿄디즈니랜드 #도쿄디즈니씨 #디즈니랜드 #디즈니씨 #새해 #한정판 #디저트 #여행꿀팁 #플라잉재팬 #일본디저트 #캐릭터굿즈 #새해맞이 #도쿄여행 #일본축제",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#도쿄디즈니랜드",
+          "#도쿄디즈니씨",
+          "#디즈니랜드",
+          "#디즈니씨",
+          "#새해",
+          "#한정판",
+          "#디저트",
+          "#여행꿀팁",
+          "#일본디저트",
+          "#캐릭터굿즈",
+          "#새해맞이",
+          "#도쿄여행",
+          "#일본축제"
+        ],
+        "alt_texts": [
+          "도쿄 디즈니 리조트 새해 장식 이미지",
+          "새해 한정 와 디저트 클로즈업 이미지",
+          "캐릭터가 그려진 디저트 이미지",
+          "디즈니 스토어 내부 이미지",
+          "디즈니 씨 입구 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 디즈니랜드/디즈니씨 방문 예정인 20-30대 여성 / 최적 게시 시간: 평일 오후 5-7시 / 기대 반응: 높은 관심과 공유, 디즈니 방문 계획에 긍정적 영향 / 이 콘텐츠의 강점: 시기적절한 한정판 정보, 귀여운 캐릭터 활용으로 인한 시각적 매력",
+      "image": {
+        "keyword": "Tokyo DisneySea New Year limited dessert, Danny the Lamb souvenir sweets",
+        "unsplash_url": "https://unsplash.com/s/photos/Tokyo-DisneySea-New-Year-limited-dessert,-Danny-the-Lamb-souvenir-sweets",
+        "pexels_url": "https://www.pexels.com/search/Tokyo%20DisneySea%20New%20Year%20limited%20dessert,%20Danny%20the%20Lamb%20souvenir%20sweets/"
+      }
+    },
     {
       "id": "plan_b0b2458f",
       "created_at": "2026-12-27T02:34:10.399484",
@@ -923,160 +1077,6 @@
         "keyword": "Fushimi Inari Shrine, Kyoto, New Year's Eve, public transportation, traffic control",
         "unsplash_url": "https://unsplash.com/s/photos/Fushimi-Inari-Shrine,-Kyoto,-New-Year's-Eve,-public-transportation,-traffic-control",
         "pexels_url": "https://www.pexels.com/search/Fushimi%20Inari%20Shrine,%20Kyoto,%20New%20Year's%20Eve,%20public%20transportation,%20traffic%20control/"
-      }
-    },
-    {
-      "id": "plan_ea33b4d8",
-      "created_at": "2026-12-24T03:14:55.665041",
-      "category": "event",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "都営バス、コミケ当日に東京駅発の臨時直通バス。東京BRTも新橋発着のノンストップ臨時便を運行",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2167442.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "도쿄 코믹마켓 방문 시 교통 체증 걱정 끝! 도쿄역, 신바시에서 빅사이트까지 직통 버스 운행 정보!"
-      },
-      "content": {
-        "thumbnail_title": "코믹마켓 OK! 🚌 도쿄 직통버스!",
-        "cards": [
-          {
-            "title": "코믹마켓 109",
-            "content": "12월 29일부터 31일까지 도쿄 빅사이트에서 개최되는 '코믹마켓 109'에 맞춰 특별 운행됩니다.",
-            "alt_text": "코믹마켓 109 행사 포스터"
-          },
-          {
-            "title": "도쿄역 출발",
-            "content": "도쿄역 마루노우치 남쪽 출구에서 도쿄 빅사이트까지 가는 임시 직통 버스가 운행됩니다. 꽉 막히는 일반 교통편 대신 편리하게 이동하세요!",
-            "alt_text": "도쿄역 마루노우치 남쪽 출구 전경"
-          },
-          {
-            "title": "신바시역 출발",
-            "content": "도쿄 BRT도 신바시 발착 논스톱 임시편을 운행합니다. 신바시에서 빅사이트까지 더욱 빠르게 이동 가능해요.",
-            "alt_text": "신바시역 전경"
-          },
-          {
-            "title": "운행 기간",
-            "content": "행사 기간인 12월 29일, 30일, 31일 3일간 운행됩니다. 방문 계획이 있다면 꼭 확인하세요!",
-            "alt_text": "캘린더 아이콘에 12월 29-31일 표시"
-          },
-          {
-            "title": "꿀팁",
-            "content": "코믹마켓 방문 시 대중교통 혼잡이 예상되니, 이 임시 버스를 이용하면 시간을 절약하고 편안하게 이동할 수 있습니다. 정확한 시간표는 추후 공지될 예정이니 수시로 확인해주세요!",
-            "alt_text": "버스 아이콘과 시계 아이콘"
-          }
-        ],
-        "caption": "도쿄 빅사이트에서 열리는 코믹마켓 109 방문 예정이신가요? 🤩\n12월 29일부터 31일까지, 도쿄역과 신바시역에서 도쿄 빅사이트까지 가는 임시 직통 버스가 운행됩니다! \n\n교통 체증 걱정 없이 행사장을 편하게 오가세요! 🚌💨\n\n#일본여행 #도쿄여행 #코믹마켓 #도쿄빅사이트 #교통정보 #플라잉재팬",
-        "hashtags": [
-          "#일본여행",
-          "#도쿄여행",
-          "#코믹마켓",
-          "#코믹마켓109",
-          "#도쿄빅사이트",
-          "#도쿄교통",
-          "#임시버스",
-          "#일본교통",
-          "#도쿄",
-          "#여행정보",
-          "#일본축제",
-          "#플라잉재팬",
-          "#도쿄여행꿀팁",
-          "#일본뉴스",
-          "#여행스타그램"
-        ],
-        "alt_texts": [
-          "코믹마켓 109 행사 포스터",
-          "도쿄역 마루노우치 남쪽 출구 전경",
-          "신바시역 전경",
-          "캘린더 아이콘에 12월 29-31일 표시",
-          "버스 아이콘과 시계 아이콘"
-        ]
-      },
-      "marketer_analysis": "타겟: 코믹마켓 109 방문 예정인 한국인 여행자 / 최적 게시 시간: 이벤트 시작 1~2주 전, 또는 이벤트 당일 오전 / 기대 반응: 정보 습득 및 공유, 편리한 이동 수단 확보에 대한 만족도 / 이 콘텐츠의 강점: 특정 이벤트 방문객에게 매우 실용적이고 구체적인 교통 정보를 제공함",
-      "image": {
-        "keyword": "Tokyo Big Sight bus, Comiket bus, Tokyo station bus, Shimbashi bus, Japan event transportation",
-        "unsplash_url": "https://unsplash.com/s/photos/Tokyo-Big-Sight-bus,-Comiket-bus,-Tokyo-station-bus,-Shimbashi-bus,-Japan-event-transportation",
-        "pexels_url": "https://www.pexels.com/search/Tokyo%20Big%20Sight%20bus,%20Comiket%20bus,%20Tokyo%20station%20bus,%20Shimbashi%20bus,%20Japan%20event%20transportation/"
-      }
-    },
-    {
-      "id": "plan_e1c9b66b",
-      "created_at": "2026-12-24T03:14:50.648896",
-      "category": "tips",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "氷川神社の2027年初詣、大晦日～三が日は大宮駅付近から交通規制。元日0時から授与所など開設、露店170店も",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2167481.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "2027년 새해, 일본 최대 규모 신사 중 한 곳인 히카와 신사의 연말연시 특별 정보!"
-      },
-      "content": {
-        "thumbnail_title": "⛩️2027 히카와 신사 연말연시 정보",
-        "cards": [
-          {
-            "title": "교통 통제",
-            "content": "2027년 12월 31일(대만일)부터 1월 3일(삼가일)까지 오미야역 주변에서 교통 통제가 실시됩니다. 대중교통 이용 시 참고하세요.",
-            "alt_text": "교통 통제 안내 표지판 이미지"
-          },
-          {
-            "title": "개장 시간",
-            "content": "1월 1일(원일) 0시부터 영접소 등이 개설됩니다. 새해 첫날 참배를 계획하신다면 이 시간을 맞춰 방문하세요.",
-            "alt_text": "신사 영접소 개장 안내 이미지"
-          },
-          {
-            "title": "노점 170곳",
-            "content": "연말연시 기간 동안 약 170개의 노점이 운영될 예정입니다. 다양한 먹거리와 기념품을 즐길 수 있습니다.",
-            "alt_text": "신사 앞 노점 거리 이미지"
-          },
-          {
-            "title": "신사 정보",
-            "content": "무사시이치노미야 히카와 신사는 사이타마현 사이타마시 오미야구에 위치하며, 일본 신사 중 규모가 큰 곳으로 알려져 있습니다.",
-            "alt_text": "히카와 신사 본전 전경 이미지"
-          },
-          {
-            "title": "주의사항",
-            "content": "연말연시에는 많은 인파가 몰릴 것으로 예상되니, 안전에 유의하고 소지품 관리에 신경 써 주세요. 대중교통 이용을 권장합니다.",
-            "alt_text": "인파가 많은 신사 참배길 이미지"
-          }
-        ],
-        "caption": "✨2027년 새해, 일본 최대 규모 신사 중 한 곳인 히카와 신사 방문 예정이라면 꼭 확인하세요!✨\n\n⛩️ 12/31~1/3 오미야역 주변 교통 통제\n⏰ 1/1 0시부터 영접소 개설\n🎉 170여 개의 노점 운영\n\n새해 첫날, 히카와 신사에서 특별한 경험을 만들어 보세요! 💖\n\n#일본여행 #플라잉재팬 #히카와신사 #새해맞이 #일본축제 #연말정산 #일본신사 #사이타마 #오미야",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#히카와신사",
-          "#새해맞이",
-          "#일본축제",
-          "#연말정산",
-          "#일본신사",
-          "#사이타마",
-          "#오미야",
-          "#2027년",
-          "#해피뉴이어",
-          "#일본정보",
-          "#여행꿀팁",
-          "#일본가볼만한곳",
-          "#새해복많이받으세요"
-        ],
-        "alt_texts": [
-          "교통 통제 안내 표지판 이미지",
-          "신사 영접소 개장 안내 이미지",
-          "신사 앞 노점 거리 이미지",
-          "히카와 신사 본전 전경 이미지",
-          "인파가 많은 신사 참배길 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 2027년 새해 일본 여행을 계획 중인 한국인 여행자 / 최적 게시 시간: 여행 계획 시즌인 11월~12월 중순, 오후 6시~9시 / 기대 반응: 정보의 실용성으로 인한 저장 및 공유 증가 / 이 콘텐츠의 강점: 구체적인 날짜, 시간, 장소 정보를 포함하여 즉시 활용 가능한 정보 제공",
-      "image": {
-        "keyword": "Hikawa Shrine, Saitama, Japan, New Year's, Shrine, Festival, Food stalls, Traffic control",
-        "unsplash_url": "https://unsplash.com/s/photos/Hikawa-Shrine,-Saitama,-Japan,-New-Year's,-Shrine,-Festival,-Food-stalls,-Traffic-control",
-        "pexels_url": "https://www.pexels.com/search/Hikawa%20Shrine,%20Saitama,%20Japan,%20New%20Year's,%20Shrine,%20Festival,%20Food%20stalls,%20Traffic%20control/"
       }
     }
   ]
