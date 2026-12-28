@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-28T02:51:53.079240",
+  "last_updated": "2026-12-28T05:59:21.621482",
   "plans": [
+    {
+      "id": "plan_d59ab2a6",
+      "created_at": "2026-12-28T05:59:19.621303",
+      "category": "event",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "「ユニクロ年末祭」号外チラシ。明日からニットフリースTが特価1290円、シームレスダウンは4910円引きの9990円に",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2168420.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 유니클로 연말 세일, 역대급 할인율로 득템 찬스!"
+      },
+      "content": {
+        "thumbnail_title": "🇯🇵유니클로 연말세일 역대급 할인!",
+        "cards": [
+          {
+            "title": "연말 대규모 세일",
+            "content": "일본 전역 유니클로 매장 및 온라인 스토어에서 12월 18일부터 31일까지 14일간 '유니클로 연말제' 개최!",
+            "alt_text": "유니클로 연말 세일 기간 안내"
+          },
+          {
+            "title": "니트 플리스 T",
+            "content": "인기 상품인 니트 플리스 T가 특별 할인가 1,290엔으로 판매됩니다. 겨울철 필수템 득템 기회!",
+            "alt_text": "유니클로 니트 플리스 T 특별 할인가"
+          },
+          {
+            "title": "심리스 다운",
+            "content": "따뜻하고 가벼운 심리스 다운 재킷이 무려 4,910엔 할인된 9,990엔에 판매됩니다. 파격적인 가격으로 만나보세요!",
+            "alt_text": "유니클로 심리스 다운 할인 가격"
+          },
+          {
+            "title": "기간 한정 세일",
+            "content": "이번 연말제는 12월 31일까지 진행되니, 일본 여행 중이라면 꼭 방문하여 할인 혜택을 누리세요!",
+            "alt_text": "유니클로 연말 세일 종료일 안내"
+          },
+          {
+            "title": "쇼핑 꿀팁",
+            "content": "인기 상품은 조기 품절될 수 있으니, 세일 시작일에 맞춰 방문하거나 온라인 스토어를 활용하는 것을 추천합니다.",
+            "alt_text": "유니클로 쇼핑 팁"
+          }
+        ],
+        "caption": "일본 유니클로에서 역대급 연말 세일이 시작됩니다! 🇯🇵✨\n\n✨ 니트 플리스 T: 1,290엔\n✨ 심리스 다운: 9,990엔 (4,910엔 할인)\n\n12월 18일부터 31일까지 전국 매장 & 온라인에서 진행되니, 일본 여행 계획 중이라면 놓치지 마세요! 득템 찬스! 🛍️\n\n#일본여행 #유니클로 #유니클로세일 #연말세일 #일본쇼핑 #플라잉재팬 #쇼핑리스트 #일본득템",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#유니클로",
+          "#유니클로세일",
+          "#일본유니클로",
+          "#연말세일",
+          "#일본쇼핑",
+          "#겨울세일",
+          "#쇼핑",
+          "#일본쇼핑리스트",
+          "#득템",
+          "#여행필수템",
+          "#일본여행정보",
+          "#일본생활",
+          "#할인정보"
+        ],
+        "alt_texts": [
+          "유니클로 연말 세일 기간 안내",
+          "유니클로 니트 플리스 T 특별 할인가",
+          "유니클로 심리스 다운 할인 가격",
+          "유니클로 연말 세일 종료일 안내",
+          "유니클로 쇼핑 팁"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행을 계획 중인 20-40대 한국인 / 최적 게시 시간: 평일 오후 6-8시, 주말 오후 2-4시 / 기대 반응: 높은 관심과 정보 공유, 실제 구매 의사 증대 / 이 콘텐츠의 강점: 구체적인 할인율과 상품 정보 제공으로 실질적인 구매 욕구 자극",
+      "image": {
+        "keyword": "Uniqlo Japan year-end sale, knit fleece T, seamless down jacket, Japanese shopping, discount",
+        "unsplash_url": "https://unsplash.com/s/photos/Uniqlo-Japan-year-end-sale,-knit-fleece-T,-seamless-down-jacket,-Japanese-shopping,-discount",
+        "pexels_url": "https://www.pexels.com/search/Uniqlo%20Japan%20year-end%20sale,%20knit%20fleece%20T,%20seamless%20down%20jacket,%20Japanese%20shopping,%20discount/"
+      }
+    },
+    {
+      "id": "plan_bdbf560a",
+      "created_at": "2026-12-28T05:59:15.180515",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "ペット同伴で電車に乗るときは「手回り品きっぷ」購入を。年末年始の帰省に備えよう",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2166996.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "연말연시, 반려동물과 함께하는 일본 기차 여행 시 꼭 필요한 정보!"
+      },
+      "content": {
+        "thumbnail_title": "🐾반려동물 동반 일본 기차 여행 필수템!",
+        "cards": [
+          {
+            "title": "반려동물 동반",
+            "content": "연말연시, 반려동물과 함께 일본 기차 여행을 계획하고 있다면 '수하물 티켓' 구매가 필수입니다. 신칸센뿐만 아니라 일반 열차에도 적용됩니다.",
+            "alt_text": "캐리어를 든 강아지 이미지"
+          },
+          {
+            "title": "수하물 티켓",
+            "content": "반려동물을 열차에 동반할 경우, 별도의 '수하물 티켓(手回り品きっぷ)'을 구매해야 합니다. 이는 JR 그룹 모든 노선에 적용됩니다.",
+            "alt_text": "열차 티켓 이미지"
+          },
+          {
+            "title": "규정 확인",
+            "content": "반려동물 동반 규정은 열차 종류 및 JR 지역별로 다를 수 있으니, 미리 해당 JR 웹사이트에서 정확한 정보를 확인하는 것이 좋습니다.",
+            "alt_text": "일본 열차 노선도 이미지"
+          },
+          {
+            "title": "귀성 시즌",
+            "content": "연말연시 귀성객 및 여행객 증가로 열차 이용이 많아질 예정이니, 미리 준비하여 즐거운 여행이 되도록 하세요.",
+            "alt_text": "기차역 풍경 이미지"
+          },
+          {
+            "title": "주의사항",
+            "content": "티켓 미구매 시 탑승이 거부될 수 있으며, 반려동물 안전을 위해 이동장 규격 및 반입 가능한 동물의 종류도 미리 확인해야 합니다.",
+            "alt_text": "경고 표시 이미지"
+          }
+        ],
+        "caption": "✨연말연시, 사랑하는 반려동물과 함께 일본 기차 여행을 떠나시나요? 🚄 JR 열차 이용 시 '수하물 티켓' 구매 규정을 꼭 확인하세요! 신칸센부터 일반 열차까지 모두 해당됩니다. 잊지 말고 미리 준비하셔서 즐겁고 안전한 여행 되세요! 😊\n\n#일본여행 #반려동물동반여행 #일본기차여행 #JR패스 #수하물티켓 #일본교통 #연말여행 #새해여행 #여행꿀팁 #플라잉재팬 #일본어플 #여행정보 #일본가볼만한곳 #여행준비 #반려동물",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#반려동물동반여행",
+          "#일본기차여행",
+          "#JR",
+          "#수하물티켓",
+          "#일본교통",
+          "#여행꿀팁",
+          "#연말여행",
+          "#새해여행",
+          "#일본정보",
+          "#여행준비",
+          "#기차여행",
+          "#일본규정",
+          "#반려동물"
+        ],
+        "alt_texts": [
+          "캐리어를 든 강아지 이미지",
+          "열차 티켓 이미지",
+          "일본 열차 노선도 이미지",
+          "기차역 풍경 이미지",
+          "경고 표시 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 반려동물과 함께 일본 여행을 계획하는 20-40대 한국인 / 최적 게시 시간: 평일 저녁 7-9시, 주말 오후 2-4시 / 기대 반응: 정보 공유 및 댓글 문의 / 이 콘텐츠의 강점: 시기적절한 정보와 구체적인 규정 안내로 실질적인 도움 제공",
+      "image": {
+        "keyword": "dog train japan",
+        "unsplash_url": "https://unsplash.com/s/photos/dog-train-japan",
+        "pexels_url": "https://www.pexels.com/search/dog%20train%20japan/"
+      }
+    },
     {
       "id": "plan_589a28ec",
       "created_at": "2026-12-28T02:51:51.079072",
@@ -923,160 +1077,6 @@
         "keyword": "ANA domestic flight, airplane cabin, in-flight magazine, airplane seat pocket, Japan travel",
         "unsplash_url": "https://unsplash.com/s/photos/ANA-domestic-flight,-airplane-cabin,-in-flight-magazine,-airplane-seat-pocket,-Japan-travel",
         "pexels_url": "https://www.pexels.com/search/ANA%20domestic%20flight,%20airplane%20cabin,%20in-flight%20magazine,%20airplane%20seat%20pocket,%20Japan%20travel/"
-      }
-    },
-    {
-      "id": "plan_2e197836",
-      "created_at": "2026-12-25T03:06:29.264871",
-      "category": "tips",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "ユニクロ、「ONE PIECE 熊本復興プロジェクト」コラボTシャツ本日発売。1枚につき500円寄付、熊本9店舗限定",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2167716.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "귀여운 원피스 캐릭터와 함께 熊本 복구 지원에 동참할 수 있는 특별한 기회!"
-      },
-      "content": {
-        "thumbnail_title": "✨원피스X유니클로 熊本 복구 티셔츠 출시!✨",
-        "cards": [
-          {
-            "title": "오늘 출시!",
-            "content": "유니클로가 'ONE PIECE 熊本 복구 프로젝트'와 협업해 특별한 복구 지원 티셔츠를 출시했어요. 일본 전국이 아닌 熊本현 9개 매장에서만 한정 판매됩니다.",
-            "alt_text": "유니클로 매장 앞에서 원피스 캐릭터가 그려진 티셔츠를 들고 있는 모습"
-          },
-          {
-            "title": "티셔츠 구매 시",
-            "content": "티셔츠 한 장당 500엔이 熊本 복구 프로젝트에 기부됩니다. 단순히 옷을 사는 것을 넘어 지역 사회에 기여할 수 있는 의미 있는 소비가 될 거예요.",
-            "alt_text": "티셔츠 구매 영수증과 함께 기부금이 전달되는 일러스트"
-          },
-          {
-            "title": "熊本현 9개점",
-            "content": "이 특별한 티셔츠는 熊本현 내 영업 중인 유니클로 9개 매장에서만 구매 가능해요. 방문 전 가까운 매장을 꼭 확인하세요!",
-            "alt_text": "熊本현 지도에 유니클로 9개 매장 위치 표시"
-          },
-          {
-            "title": "UTme! 서비스",
-            "content": "이번 협업은 유니클로의 커스터마이징 서비스 'UTme!'를 통해 진행됩니다. 나만의 특별한 원피스 티셔츠를 만들어 보세요.",
-            "alt_text": "UTme! 앱 화면에서 원피스 캐릭터를 선택하여 티셔츠 디자인하는 모습"
-          },
-          {
-            "title": "여행 기념품",
-            "content": "일본 여행 중 熊本 지역을 방문할 계획이라면, 이 티셔츠는 잊지 못할 여행 기념품이 될 거예요. 의미와 디자인 모두 잡은 특별한 아이템입니다.",
-            "alt_text": "熊本 여행 중 원피스 티셔츠를 입고 인증샷을 찍는 여행객"
-          }
-        ],
-        "caption": "🇯🇵 오늘, 熊本을 위한 특별한 콜라보가 시작됩니다! 🇯🇵\n\n유니클로와 'ONE PIECE 熊本 복구 프로젝트'가 만나 특별한 복구 지원 티셔츠를 출시했어요. 熊本현 9개 유니클로 매장에서만 한정 판매되며, 티셔츠 한 장당 500엔이 熊本 복구 프로젝트에 기부된다고 해요. 💖\n\n귀여운 원피스 캐릭터와 함께 熊本 지역 사회에 따뜻한 마음을 전할 수 있는 기회! 잊지 못할 여행 기념품으로도 딱이랍니다. ✈️\n\n#일본여행 #플라잉재팬 #원피스 #유니클로 #熊本복구 #여행정보 #일본쇼핑 #한정판 #기부 #여행필수템 #일본여행꿀팁 #여행스타그램 #일본쇼핑리스트 #일본직구 #원피스티셔츠",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#원피스",
-          "#유니클로",
-          "#熊本복구",
-          "#여행정보",
-          "#일본쇼핑",
-          "#한정판",
-          "#기부",
-          "#여행필수템",
-          "#일본여행꿀팁",
-          "#여행스타그램",
-          "#일본쇼핑리스트",
-          "#일본직구",
-          "#원피스티셔츠"
-        ],
-        "alt_texts": [
-          "유니클로 매장 앞에서 원피스 캐릭터가 그려진 티셔츠를 들고 있는 모습",
-          "티셔츠 구매 영수증과 함께 기부금이 전달되는 일러스트",
-          "熊本현 지도에 유니클로 9개 매장 위치 표시",
-          "UTme! 앱 화면에서 원피스 캐릭터를 선택하여 티셔츠 디자인하는 모습",
-          "熊本 여행 중 원피스 티셔츠를 입고 인증샷을 찍는 여행객"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중인 20-40대 한국인 / 최적 게시 시간: 평일 오후 6-8시, 주말 오전 10-12시 / 기대 반응: 정보 공유 및 구매 문의 증가, 긍정적 댓글 / 이 콘텐츠의 강점: 한정판, 기부, 인기 캐릭터 콜라보라는 흥미 요소 결합",
-      "image": {
-        "keyword": "Uniqlo ONE PIECE Kumamoto restoration project collaboration t-shirt launch, limited edition, 9 stores in Kumamoto",
-        "unsplash_url": "https://unsplash.com/s/photos/Uniqlo-ONE-PIECE-Kumamoto-restoration-project-collaboration-t-shirt-launch,-limited-edition,-9-stores-in-Kumamoto",
-        "pexels_url": "https://www.pexels.com/search/Uniqlo%20ONE%20PIECE%20Kumamoto%20restoration%20project%20collaboration%20t-shirt%20launch,%20limited%20edition,%209%20stores%20in%20Kumamoto/"
-      }
-    },
-    {
-      "id": "plan_40d6e923",
-      "created_at": "2026-12-25T03:06:24.403219",
-      "category": "hotplace",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "JR東日本ホテルズ、コード決済「teppay」2000ポイント先着付与。対象56施設の宿泊や食事で",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2167743.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 JR 호텔 숙박 시 최대 2000엔 할인 혜택!"
-      },
-      "content": {
-        "thumbnail_title": "JR호텔 🏨 2000엔 득템찬스!",
-        "cards": [
-          {
-            "title": "캠페인 기간",
-            "content": "JR동일본 호텔즈에서 '테페이'와 함께하는 연말연시 캠페인이 2027년 1월 8일부터 31일까지 진행됩니다.",
-            "alt_text": "연말연시 캠페인 기간 안내"
-          },
-          {
-            "title": "할인 혜택",
-            "content": "선착순 2000명에게 '테페이' 결제 시 최대 2000엔 상당의 포인트가 부여됩니다. JR동일본 호텔즈의 56개 시설에서 사용 가능해요.",
-            "alt_text": "2000엔 포인트 혜택 안내"
-          },
-          {
-            "title": "사용처",
-            "content": "이번 캠페인 포인트는 JR동일본 호텔즈의 숙박은 물론, 레스토랑, 바 등 다양한 식음료 시설에서도 활용할 수 있습니다.",
-            "alt_text": "숙박 및 식음료 시설에서 사용 가능 안내"
-          },
-          {
-            "title": "결제 수단",
-            "content": "'테페이(teppay)'는 모바일 Suica 기반의 코드 결제 서비스입니다. 미리 앱을 설치하고 충전해두세요.",
-            "alt_text": "모바일 Suica 기반 코드 결제 서비스 '테페이' 안내"
-          },
-          {
-            "title": "꿀팁",
-            "content": "연말연시 일본 여행 계획 중이라면, JR동일본 계열 호텔 숙박을 고려해보세요! 선착순 마감이니 서두르는 것이 좋습니다.",
-            "alt_text": "JR 호텔 숙박 시 꿀팁 안내"
-          }
-        ],
-        "caption": "일본 JR 호텔에서 2000엔 할인받는 꿀팁! 🇯🇵\n\n2027년 1월 8일부터 31일까지 JR동일본 호텔즈에서 '테페이' 결제 시 선착순 2000명에게 최대 2000엔 상당의 포인트를 드리는 캠페인이 진행돼요.\n\n숙박뿐만 아니라 호텔 내 레스토랑, 바 등에서도 사용할 수 있으니 알뜰한 일본 여행을 계획해보세요! ✈️\n\n#일본여행 #JR호텔 #테페이 #일본숙박 #일본할인 #일본여행꿀팁 #플라잉재팬",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#JR호텔",
-          "#테페이",
-          "#일본숙박",
-          "#일본할인",
-          "#일본여행정보",
-          "#일본연말",
-          "#일본신년",
-          "#일본숙소",
-          "#일본이벤트",
-          "#코드결제",
-          "#모바일Suica",
-          "#일본여행팁",
-          "#여행스타그램"
-        ],
-        "alt_texts": [
-          "연말연시 캠페인 기간 안내",
-          "2000엔 포인트 혜택 안내",
-          "숙박 및 식음료 시설에서 사용 가능 안내",
-          "모바일 Suica 기반 코드 결제 서비스 '테페이' 안내",
-          "JR 호텔 숙박 시 꿀팁 안내"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 JR 계열 호텔 숙박 예정인 한국인 여행자 / 최적 게시 시간: 저녁 7-9시 / 기대 반응: 높은 관심과 예약 문의 증가 / 이 콘텐츠의 강점: 실질적인 할인 혜택 정보와 구체적인 기간, 사용처 명시",
-      "image": {
-        "keyword": "JR East Hotel, Teppay payment, discount coupon, Japan hotel booking",
-        "unsplash_url": "https://unsplash.com/s/photos/JR-East-Hotel,-Teppay-payment,-discount-coupon,-Japan-hotel-booking",
-        "pexels_url": "https://www.pexels.com/search/JR%20East%20Hotel,%20Teppay%20payment,%20discount%20coupon,%20Japan%20hotel%20booking/"
       }
     }
   ]
