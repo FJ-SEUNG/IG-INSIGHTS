@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-27T05:29:39.912638",
+  "last_updated": "2026-12-28T02:51:53.079240",
   "plans": [
+    {
+      "id": "plan_589a28ec",
+      "created_at": "2026-12-28T02:51:51.079072",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "そのスーツケース大丈夫？　新幹線の「特大荷物」持ち込みは専用スペースつき座席の予約必須",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2167046.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "연말연시 일본 신칸센 이용 시 꼭 알아야 할 수하물 규정!"
+      },
+      "content": {
+        "thumbnail_title": "🚄신칸센 특대형 캐리어 규정!",
+        "cards": [
+          {
+            "title": "특대형 짐 규정",
+            "content": "연말연시 일본 신칸센 이용 시, 3변의 합이 160cm 초과하는 '특대형 짐'은 반드시 '특대형 짐 공간 부착 좌석'을 사전 예약해야 합니다. 예약 없이 탑승 시, 짐은 별도 보관 장소에 맡겨야 할 수 있습니다.",
+            "alt_text": "신칸센 좌석 옆에 마련된 특대형 짐 보관 공간 이미지"
+          },
+          {
+            "title": "대상 노선",
+            "content": "도카이도, 산요, 큐슈, 니시큐슈 신칸센 구간에 해당됩니다. 이용하려는 신칸센 노선을 미리 확인하세요.",
+            "alt_text": "일본 신칸센 노선도 이미지"
+          },
+          {
+            "title": "예약 방법",
+            "content": "JR 온라인 예약 사이트 또는 역 창구에서 '특대형 짐 공간 부착 좌석'을 선택하여 예약할 수 있습니다. 예약 없이 탑승 시 추가 요금이 발생하거나 탑승이 거부될 수 있습니다.",
+            "alt_text": "JR 온라인 예약 화면 캡처 이미지"
+          },
+          {
+            "title": "예약 필수",
+            "content": "특히 연말연시 등 성수기에는 좌석이 조기 마감될 수 있으니, 최소 1~2주 전 사전 예약은 필수입니다. 짐을 위한 공간이 마련되어 있어 더욱 편안한 여행이 가능합니다.",
+            "alt_text": "만석이 된 신칸센 좌석 이미지"
+          },
+          {
+            "title": "주의사항",
+            "content": "규정을 미리 확인하지 않고 탑승하면 예상치 못한 상황에 당황할 수 있습니다. 160cm 초과하는 큰 캐리어는 반드시 사전 예약하고, 짐칸에 안전하게 보관하세요.",
+            "alt_text": "캐리어를 옮기는 여행객 이미지"
+          }
+        ],
+        "caption": "연말연시 일본 신칸센 탑승 예정이신가요? 🚄\n이제 '특대형 짐'은 무조건 예약 필수입니다! 🚨\n\n✅ 도카이도, 산요, 큐슈, 니시큐슈 신칸센\n✅ 3변의 합 160cm 초과 시 '특대형 짐 공간 부착 좌석' 예약 필수\n✅ 성수기에는 조기 마감될 수 있으니 미리 예약하세요!\n\n편안하고 안전한 신칸센 여행을 위해 꼭 확인하세요! ✨",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#신칸센",
+          "#일본교통",
+          "#일본여행준비",
+          "#일본자유여행",
+          "#연말여행",
+          "#새해여행",
+          "#일본",
+          "#여행꿀팁",
+          "#캐리어",
+          "#일본가족여행",
+          "#일본커플여행",
+          "#일본혼자여행",
+          "#여행정보"
+        ],
+        "alt_texts": [
+          "신칸센 좌석 옆에 마련된 특대형 짐 보관 공간 이미지",
+          "일본 신칸센 노선도 이미지",
+          "JR 온라인 예약 화면 캡처 이미지",
+          "만석이 된 신칸센 좌석 이미지",
+          "캐리어를 옮기는 여행객 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 신칸센 이용 예정인 한국인 여행객 / 최적 게시 시간: 오후 6시~9시 / 기대 반응: 정보 습득 및 공유, 예약 관련 문의 / 이 콘텐츠의 강점: 시의성 높은 규정 정보, 구체적인 안내로 실질적 도움 제공",
+      "image": {
+        "keyword": "Shinkansen luggage space reservation",
+        "unsplash_url": "https://unsplash.com/s/photos/Shinkansen-luggage-space-reservation",
+        "pexels_url": "https://www.pexels.com/search/Shinkansen%20luggage%20space%20reservation/"
+      }
+    },
+    {
+      "id": "plan_fe52d4ee",
+      "created_at": "2026-12-28T02:51:46.503969",
+      "category": "tips",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "クロックス、好きなシューズを3足選べる40％オフ福袋。アウトレットやブランドストアで",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2167098.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 여행 중 득템 찬스! 좋아하는 크록스 3켤레를 40% 할인된 가격으로 만날 기회!"
+      },
+      "content": {
+        "thumbnail_title": "크록스 3켤레 40% OFF! 🛍️",
+        "cards": [
+          {
+            "title": "✨福袋 득템!",
+            "content": "일본 크록스 매장에서 좋아하는 신발 3켤레를 직접 골라 40% 할인된 가격으로 구매할 수 있는 '선택 가능한 복주머니'가 한정 판매됩니다.",
+            "alt_text": "크록스 신발이 진열된 매장 모습"
+          },
+          {
+            "title": "놓치지 마세요!",
+            "content": "이 특별한 혜택은 일본 내 크록스 아울렛 및 브랜드 스토어에서만 만나볼 수 있습니다.",
+            "alt_text": "크록스 매장 외관"
+          },
+          {
+            "title": "쇼핑 찬스!",
+            "content": "인기 모델부터 베이직 라인까지, 취향에 맞는 3가지 신발을 합리적인 가격으로 득템할 수 있는 절호의 기회입니다.",
+            "alt_text": "다양한 디자인의 크록스 신발"
+          },
+          {
+            "title": "알뜰 쇼핑 팁!",
+            "content": "여행 중 필요한 편한 신발이나 기념품으로도 좋은 크록스를 저렴하게 구매하세요.",
+            "alt_text": "크록스 신발을 신은 발"
+          },
+          {
+            "title": "꼭 확인하세요!",
+            "content": "행사 기간 및 대상 매장에 대한 자세한 정보는 방문 전 일본 크록스 공식 채널을 통해 확인하는 것이 좋습니다.",
+            "alt_text": "크록스 로고"
+          }
+        ],
+        "caption": "일본 여행 중 득템 찬스! 🤩\n크록스에서 좋아하는 신발 3켤레를 직접 골라 40% 할인된 가격으로 구매할 수 있는 '선택 가능한 복주머니' 행사가 시작됩니다! 🛍️\n일본 내 크록스 아울렛 및 브랜드 스토어에서만 진행되니, 여행 계획 중이라면 꼭 놓치지 마세요!\n#크록스 #일본쇼핑 #득템찬스",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#일본쇼핑",
+          "#크록스",
+          "#일본직구",
+          "#일본아울렛",
+          "#쇼핑스타그램",
+          "#여행꿀팁",
+          "#일본여행준비",
+          "#일본쇼핑리스트",
+          "#여행에미치다",
+          "#일본자유여행",
+          "#해외여행",
+          "#할인정보",
+          "#득템"
+        ],
+        "alt_texts": [
+          "크록스 신발이 진열된 매장 모습",
+          "크록스 매장 외관",
+          "다양한 디자인의 크록스 신발",
+          "크록스 신발을 신은 발",
+          "크록스 로고"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행 예정인 20-40대 한국인 / 최적 게시 시간: 오후 6-8시 / 기대 반응: 정보 공유 및 문의 증가, 쇼핑 계획 업데이트 / 이 콘텐츠의 강점: 구체적인 할인율과 '선택'이라는 매력적인 조건 제시, 즉각적인 쇼핑 욕구 자극",
+      "image": {
+        "keyword": "Crocs store Japan, Crocs shoes sale, Japanese shopping mall, Discount shoes",
+        "unsplash_url": "https://unsplash.com/s/photos/Crocs-store-Japan,-Crocs-shoes-sale,-Japanese-shopping-mall,-Discount-shoes",
+        "pexels_url": "https://www.pexels.com/search/Crocs%20store%20Japan,%20Crocs%20shoes%20sale,%20Japanese%20shopping%20mall,%20Discount%20shoes/"
+      }
+    },
     {
       "id": "plan_7a257808",
       "created_at": "2026-12-27T05:29:37.912415",
@@ -923,160 +1077,6 @@
         "keyword": "JR East Hotel, Teppay payment, discount coupon, Japan hotel booking",
         "unsplash_url": "https://unsplash.com/s/photos/JR-East-Hotel,-Teppay-payment,-discount-coupon,-Japan-hotel-booking",
         "pexels_url": "https://www.pexels.com/search/JR%20East%20Hotel,%20Teppay%20payment,%20discount%20coupon,%20Japan%20hotel%20booking/"
-      }
-    },
-    {
-      "id": "plan_0d504eb1",
-      "created_at": "2026-12-24T05:53:04.371876",
-      "category": "transport",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "新幹線も乗り放題「キュンパス」2027年も発売決定！　9500円の「セレクト」新設で3種類に、2～3月の平日限定",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2167705.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 전국 신칸센 무제한 탑승! 2027년까지 연장되는 '큐온패스' 총정리!"
-      },
-      "content": {
-        "thumbnail_title": "JR 큐온패스 2027년까지! 🚄",
-        "cards": [
-          {
-            "title": "2027년까지 연장!",
-            "content": "JR 동일본의 '여행하라 평일! JR 동일본 타비 큐온♥ 조기 할인 패스'(통칭: 큐온패스)가 2027년까지 계속 발매됩니다. JR 동일본 지역 신칸센 및 열차를 무제한으로 이용할 수 있어요.",
-            "alt_text": "2027년까지 JR 큐온패스 발매 연장 안내"
-          },
-          {
-            "title": "새로운 '셀렉트' 신설",
-            "content": "기존 패스 외에 9,500엔의 '셀렉트' 패스가 신설되어 총 3가지 종류로 출시됩니다. 자신의 여행 스타일에 맞는 패스를 선택하세요.",
-            "alt_text": "JR 큐온패스 3가지 종류 소개"
-          },
-          {
-            "title": "평일 한정",
-            "content": "2월과 3월의 평일에만 사용할 수 있는 한정 상품입니다. 여행 계획 시 평일 일정을 고려해야 합니다.",
-            "alt_text": "JR 큐온패스 평일 이용 제한 안내"
-          },
-          {
-            "title": "전국 신칸센 OK!",
-            "content": "이 패스를 이용하면 JR 동일본 지역 내의 신칸센을 포함한 모든 열차를 자유롭게 탈 수 있습니다. 전국을 누비는 여행에 제격입니다.",
-            "alt_text": "JR 큐온패스로 이용 가능한 신칸센 노선 안내"
-          },
-          {
-            "title": "꿀팁!",
-            "content": "여행 전에 '에키넷' 웹사이트에서 미리 예약하면 더욱 편리하게 이용할 수 있습니다. 2027년까지 발매되니 장기적인 여행 계획에도 활용해보세요.",
-            "alt_text": "JR 큐온패스 예약 및 활용 팁"
-          }
-        ],
-        "caption": "일본 여행 필수템! 🚄 JR 큐온패스가 2027년까지 연장 발매된다는 소식! \n\n✨ 2027년까지 계속 만나요!\n✨ 9,500엔 '셀렉트' 패스 신설, 총 3가지!\n✨ 2월~3월 평일 한정!\n✨ JR 동일본 전 지역 신칸센, 열차 무제한 탑승!\n\n일본 전국을 누비고 싶다면? 큐온패스로 알찬 여행 준비하세요! \n\n#일본여행 #JR패스 #큐온패스 #신칸센 #일본교통 #여행정보 #일본자유여행 #일본가볼만한곳 #일본축제 #일본맛집 #일본쇼핑 #일본숙소 #일본여행팁 #플라잉재팬 #여행에미치다",
-        "hashtags": [
-          "#일본여행",
-          "#JR패스",
-          "#큐온패스",
-          "#신칸센",
-          "#일본교통",
-          "#여행정보",
-          "#일본자유여행",
-          "#일본가볼만한곳",
-          "#일본축제",
-          "#일본맛집",
-          "#일본쇼핑",
-          "#일본숙소",
-          "#일본여행팁",
-          "#플라잉재팬",
-          "#여행에미치다"
-        ],
-        "alt_texts": [
-          "2027년까지 JR 큐온패스 발매 연장 안내",
-          "JR 큐온패스 3가지 종류 소개",
-          "JR 큐온패스 평일 이용 제한 안내",
-          "JR 큐온패스로 이용 가능한 신칸센 노선 안내",
-          "JR 큐온패스 예약 및 활용 팁"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 전국 여행을 계획 중인 한국인 여행자 / 최적 게시 시간: 평일 오전 9시~11시, 오후 1시~3시 / 기대 반응: 패스 구매 의사 증가, 정보 공유 및 질문 댓글 / 이 콘텐츠의 강점: 최신 정보, 구체적인 가격 및 기간 명시, 전국적인 활용 가능성 강조",
-      "image": {
-        "keyword": "JR East Shinkansen pass, Japan bullet train ticket, Japan travel discount pass",
-        "unsplash_url": "https://unsplash.com/s/photos/JR-East-Shinkansen-pass,-Japan-bullet-train-ticket,-Japan-travel-discount-pass",
-        "pexels_url": "https://www.pexels.com/search/JR%20East%20Shinkansen%20pass,%20Japan%20bullet%20train%20ticket,%20Japan%20travel%20discount%20pass/"
-      }
-    },
-    {
-      "id": "plan_950e145e",
-      "created_at": "2026-12-24T05:52:59.399202",
-      "category": "tips",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "伏見稲荷大社の2027年初詣、大晦日～1月5日に交通規制。三が日は授与所21時まで、京阪終夜運転・JR増発も",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2167702.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "2027년 새해, 교토 후시미 이나리 신사 방문 계획이라면 꼭 확인해야 할 교통 정보!"
-      },
-      "content": {
-        "thumbnail_title": "⛩️2027 교토 후시미 이나리 교통 통제 🚨",
-        "cards": [
-          {
-            "title": "교통 통제",
-            "content": "2027년 12월 31일(대만일)부터 1월 5일까지 후시미 이나리 신사 주변 교통이 통제됩니다. 새해 첫 참배를 계획 중이라면 미리 확인하세요.",
-            "alt_text": "교토 후시미 이나리 신사의 붉은 도리이가 늘어선 모습"
-          },
-          {
-            "title": "운영 시간",
-            "content": "1월 1일부터 1월 3일까지(삼가일)은 오전 9시부터 오후 9시까지 옥상 제물소가 운영됩니다. 평소보다 늦게까지 이용 가능합니다.",
-            "alt_text": "후시미 이나리 신사 옥상 제물소 운영 시간 안내"
-          },
-          {
-            "title": "교토 교통",
-            "content": "교토에서는 게이한 전철이 1월 1일 심야까지 운행하며, JR도 증편 운행합니다. 대중교통 이용 시 참고하세요.",
-            "alt_text": "게이한 전철 열차 이미지"
-          },
-          {
-            "title": "JR 증편",
-            "content": "JR 역시 새해 첫 참배객을 위해 열차를 증편 운행할 예정입니다. 상세 운행 시간은 JR 공식 발표를 확인하세요.",
-            "alt_text": "JR 열차 이미지"
-          },
-          {
-            "title": "꿀팁",
-            "content": "교통 통제 및 대중교통 증편 정보를 미리 숙지하고 방문하면 더욱 여유롭고 편안한 새해 참배가 가능합니다. 예상보다 많은 인파가 몰릴 수 있으니 주의하세요.",
-            "alt_text": "후시미 이나리 신사 방문객들이 밀집한 모습"
-          }
-        ],
-        "caption": "⛩️ 2027년 새해, 교토 후시미 이나리 신사 방문 계획 있으신가요? \n\n새해 첫 참배 시즌, 12월 31일부터 1월 5일까지 후시미 이나리 신사 주변 교통이 통제됩니다. 🚨\n\n✨ 1월 1일~3일, 옥상 제물소는 밤 9시까지 운영!\n✨ 게이한 전철 심야 운행, JR 열차 증편으로 더욱 편리하게!\n\n새해 복 많이 받으세요! 🙇‍♀️\n\n#새해여행 #일본여행 #교토여행 #후시미이나리 #교통정보",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#교토",
-          "#후시미이나리",
-          "#일본새해",
-          "#교통정보",
-          "#일본축제",
-          "#여행꿀팁",
-          "#2027년",
-          "#일본대중교통",
-          "#겨울여행",
-          "#교토여행정보",
-          "#일본여행준비",
-          "#새해참배",
-          "#일본관광"
-        ],
-        "alt_texts": [
-          "교토 후시미 이나리 신사의 붉은 도리이가 늘어선 모습",
-          "후시미 이나리 신사 옥상 제물소 운영 시간 안내",
-          "게이한 전철 열차 이미지",
-          "JR 열차 이미지",
-          "후시미 이나리 신사 방문객들이 밀집한 모습"
-        ]
-      },
-      "marketer_analysis": "타겟: 2027년 새해 교토 방문 예정인 한국인 여행자 / 최적 게시 시간: 여행 준비가 활발한 저녁 시간대 (19-21시) / 기대 반응: 정보 유용성에 대한 긍정적인 반응 및 저장, 공유 / 이 콘텐츠의 강점: 구체적인 날짜, 시간, 교통편 정보 제공으로 실질적인 도움",
-      "image": {
-        "keyword": "Fushimi Inari Shrine, Kyoto, New Year's Eve, public transportation, traffic control",
-        "unsplash_url": "https://unsplash.com/s/photos/Fushimi-Inari-Shrine,-Kyoto,-New-Year's-Eve,-public-transportation,-traffic-control",
-        "pexels_url": "https://www.pexels.com/search/Fushimi%20Inari%20Shrine,%20Kyoto,%20New%20Year's%20Eve,%20public%20transportation,%20traffic%20control/"
       }
     }
   ]
