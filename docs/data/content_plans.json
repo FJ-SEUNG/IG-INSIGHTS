@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-30T05:59:34.730099",
+  "last_updated": "2026-12-31T03:42:51.273747",
   "plans": [
+    {
+      "id": "plan_20c4a05b",
+      "created_at": "2026-12-31T03:42:49.273567",
+      "category": "hotplace",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "ANA MallとANAのふるさと納税、新規登録で最大200マイル　2027年1月15日まで",
+        "url": "https://www.traicy.com/posts/20261231402726/",
+        "date": "Wed, 30 Dec 2026 22:15:16 +0000"
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "ANA 마일리지 적립으로 일본 여행 경비 절약 꿀팁!"
+      },
+      "content": {
+        "thumbnail_title": "ANA 마일리지 200점 득템찬스!✈️",
+        "cards": [
+          {
+            "title": "ANA 마일리지 혜택",
+            "content": "ANA X와 ANAあきんど가 'ANA Mall'과 'ANA의 고향세' 신규 등록 고객에게 최대 200마일리지 제공하는 특별 캠페인을 진행해요. 2027년 1월 15일까지 진행되니 서두르세요!",
+            "alt_text": "ANA 마일리지 적립 혜택 안내"
+          },
+          {
+            "title": "캠페인 기간",
+            "content": "캠페인은 2023년 12월 1일 오전 10시부터 2027년 1월 15일까지 진행됩니다. 넉넉한 기간이지만, 미리 혜택을 챙기는 것이 좋아요.",
+            "alt_text": "ANA 마일리지 캠페인 기간"
+          },
+          {
+            "title": "참여 방법",
+            "content": "아직 ANA Mall 또는 ANA의 고향세 서비스를 이용하지 않은 분이라면, 신규 이용 등록과 메일 매거진 구독으로 마일리지를 받을 수 있어요.",
+            "alt_text": "ANA 마일리지 캠페인 참여 방법 안내"
+          },
+          {
+            "title": "마일리지 사용처",
+            "content": "적립된 ANA 마일리지는 ANA 항공권 구매, 좌석 업그레이드, 제휴사 상품 구매 등 다양하게 활용 가능해요. 일본 여행 계획 시 유용하게 쓰일 거예요.",
+            "alt_text": "ANA 마일리지 활용처 안내"
+          },
+          {
+            "title": "꿀팁 & 주의사항",
+            "content": "ANA 항공권 구매 시 마일리지 사용을 고려해보세요. 캠페인 대상 서비스가 무엇인지 정확히 확인하고, 2027년 1월 15일 마감일을 놓치지 않도록 알림 설정은 필수!",
+            "alt_text": "ANA 마일리지 꿀팁 및 주의사항"
+          }
+        ],
+        "caption": "일본 여행 준비 중이라면 놓칠 수 없는 ANA 마일리지 꿀팁!✈️\n\nANA Mall과 ANA의 고향세 신규 등록 시 최대 200마일리지 적립 기회를 잡으세요!\n\n✅ 기간: 2023.12.01 ~ 2027.01.15\n✅ 혜택: 최대 200마일리지 제공\n✅ 참여: 신규 등록 + 메일 구독\n\n일본 여행 경비를 절약할 절호의 찬스, 지금 바로 확인해보세요! 👇",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#ANAMall",
+          "#ANA마일리지",
+          "#항공권할인",
+          "#일본항공권",
+          "#마일리지적립",
+          "#여행꿀팁",
+          "#200마일리지",
+          "#ANA",
+          "#일본자유여행",
+          "#여행정보",
+          "#여행스타그램",
+          "#일본",
+          "#ANAX"
+        ],
+        "alt_texts": [
+          "ANA 마일리지 적립 혜택 안내",
+          "ANA 마일리지 캠페인 기간",
+          "ANA 마일리지 캠페인 참여 방법 안내",
+          "ANA 마일리지 활용처 안내",
+          "ANA 마일리지 꿀팁 및 주의사항"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행을 계획 중이며 항공권 및 여행 경비 절약에 관심 있는 20-40대 한국인 여행자 / 최적 게시 시간: 평일 저녁 7-9시, 주말 오후 2-4시 / 기대 반응: 높은 참여율 (마일리지 적립 정보 공유 및 문의), 관심도 상승 / 이 콘텐츠의 강점: 구체적인 혜택 내용과 기간 명시, 실질적인 경비 절감 효과 강조",
+      "image": {
+        "keyword": "ANA mileage, Japan travel, airline miles, travel deals, ANA Mall, ANA Furusato Nozei",
+        "unsplash_url": "https://unsplash.com/s/photos/ANA-mileage,-Japan-travel,-airline-miles,-travel-deals,-ANA-Mall,-ANA-Furusato-Nozei",
+        "pexels_url": "https://www.pexels.com/search/ANA%20mileage,%20Japan%20travel,%20airline%20miles,%20travel%20deals,%20ANA%20Mall,%20ANA%20Furusato%20Nozei/"
+      }
+    },
+    {
+      "id": "plan_a7829393",
+      "created_at": "2026-12-31T03:42:40.250972",
+      "category": "tips",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "2027年初詣、参拝者数の多い「全国の寺社10か所」まとめ。交通規制＆臨時ダイヤも要チェック！",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2168774.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "2027년 새해, 일본에서 가장 붐빌 절과 신사 10곳 총정리! 교통 통제 정보까지 미리 확인하세요."
+      },
+      "content": {
+        "thumbnail_title": "2027년 새해, 일본 핫플 절/신사 ⛩️",
+        "cards": [
+          {
+            "title": "주목해야 할 10곳",
+            "content": "2027년 새해, 일본 전역에서 참배객이 가장 많을 것으로 예상되는 절과 신사 10곳을 엄선했어요. 새해 첫날, 특별한 경험을 하고 싶다면 주목하세요!",
+            "alt_text": "일본의 유명한 절과 신사들의 모습"
+          },
+          {
+            "title": "교통 통제 주의",
+            "content": "참배객이 몰리는 곳은 교통 통제가 실시될 수 있습니다. 자가용 이용 시 해당 지역의 교통 규제 정보를 반드시 확인하고, 대중교통 이용 계획을 세우는 것이 좋습니다.",
+            "alt_text": "교통 통제 표지판과 차량 정체 모습"
+          },
+          {
+            "title": "임시 다이아 확인",
+            "content": "교통 통제와 함께 대중교통의 임시 운행 시간표(다이아)가 변경될 수 있습니다. 특히 연말연시 기간에는 평소와 다른 운행 정보를 꼭 확인하세요.",
+            "alt_text": "기차 시간표와 대중교통 노선도"
+          },
+          {
+            "title": "안전하고 즐겁게",
+            "content": "인파가 많은 곳에서는 소지품 관리에 각별히 주의하고, 안내 요원의 지시에 따라 안전하게 참배를 즐기시기 바랍니다.",
+            "alt_text": "안전하게 참배하는 사람들의 모습"
+          },
+          {
+            "title": "새해맞이 꿀팁",
+            "content": "가장 붐비는 곳 외에도 숨겨진 명소들이 많으니, 여행 계획 시 다양한 정보를 미리 찾아보고 여유로운 새해맞이를 준비해 보세요!",
+            "alt_text": "일본 전통 새해 장식과 음식"
+          }
+        ],
+        "caption": "2027년 새해, 일본 여행 계획 중이신가요? 🎌\n어디로 가야 할지 고민이라면, 전국에서 가장 많은 사람이 찾는 절과 신사 TOP 10을 확인하세요! \n특히 연말연시에는 교통 통제와 임시 다이아 변경이 잦으니, 미리 정보를 파악해서 안전하고 즐거운 여행 되시길 바랍니다. \n@flyingjapan 에서 더 많은 일본 여행 정보를 만나보세요! ✨",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#2027년",
+          "#새해여행",
+          "#일본절",
+          "#일본신사",
+          "#교통정보",
+          "#일본축제",
+          "#여행꿀팁",
+          "#연말연시",
+          "#일본관광",
+          "#여행스타그램",
+          "#일본새해",
+          "#겨울여행",
+          "#해외여행"
+        ],
+        "alt_texts": [
+          "일본의 유명한 절과 신사들의 모습",
+          "교통 통제 표지판과 차량 정체 모습",
+          "기차 시간표와 대중교통 노선도",
+          "안전하게 참배하는 사람들의 모습",
+          "일본 전통 새해 장식과 음식"
+        ]
+      },
+      "marketer_analysis": "타겟: 2027년 새해 일본 방문 예정인 한국인 여행자 / 최적 게시 시간: 평일 오후 6시 ~ 8시 / 기대 반응: 정보 습득, 여행 계획 도움, 공유 / 이 콘텐츠의 강점: 새해 시즌에 특화된 실질적 정보 제공, 교통 통제 등 주의사항 포함",
+      "image": {
+        "keyword": "japan new year shrine temple traffic control",
+        "unsplash_url": "https://unsplash.com/s/photos/japan-new-year-shrine-temple-traffic-control",
+        "pexels_url": "https://www.pexels.com/search/japan%20new%20year%20shrine%20temple%20traffic%20control/"
+      }
+    },
     {
       "id": "plan_4f600813",
       "created_at": "2026-12-30T05:59:32.729930",
@@ -923,160 +1077,6 @@
         "keyword": "Crocs store Japan, Crocs shoes sale, Japanese shopping mall, Discount shoes",
         "unsplash_url": "https://unsplash.com/s/photos/Crocs-store-Japan,-Crocs-shoes-sale,-Japanese-shopping-mall,-Discount-shoes",
         "pexels_url": "https://www.pexels.com/search/Crocs%20store%20Japan,%20Crocs%20shoes%20sale,%20Japanese%20shopping%20mall,%20Discount%20shoes/"
-      }
-    },
-    {
-      "id": "plan_7a257808",
-      "created_at": "2026-12-27T05:29:37.912415",
-      "category": "hotplace",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "ディズニーシーで「新春くじ」初日に引いてみた。25周年仕様の正月飾りや限定フリーきっぷも、新年に向け準備万端",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2168391.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "2027년 새해, 디즈니 씨에서만 즐길 수 있는 특별한 설날 이벤트!"
-      },
-      "content": {
-        "thumbnail_title": "✨2027 디즈니 씨 설날 한정✨",
-        "cards": [
-          {
-            "title": "설날 이벤트",
-            "content": "도쿄 디즈니리조트에서 2027년 1월 1일부터 11일까지 새해 한정 프로그램을 실시합니다. 12월 26일부터는 설날 장식과 스페셜 메뉴도 미리 만나볼 수 있어요.",
-            "alt_text": "도쿄 디즈니랜드의 새해 장식이 된 모습"
-          },
-          {
-            "title": "신춘 쿠지",
-            "content": "특히 '2027 신춘 쿠지' 등 설날을 테마로 한 특별한 콘텐츠를 즐길 수 있다고 하니, 새해의 행운을 기대해 보세요!",
-            "alt_text": "새해 기념 쿠지 뽑기 이벤트 모습"
-          },
-          {
-            "title": "한정 굿즈",
-            "content": "25주년 기념 설날 장식과 한정 디자인의 프리 티켓도 준비되어 있습니다. 특별한 기념품을 놓치지 마세요!",
-            "alt_text": "25주년 기념 설날 테마 굿즈 전시"
-          },
-          {
-            "title": "스페셜 메뉴",
-            "content": "새해 분위기를 물씬 풍기는 스페셜 메뉴도 제공될 예정입니다. 맛있는 음식과 함께 즐거운 새해를 맞이하세요.",
-            "alt_text": "새해 테마의 디즈니랜드 스페셜 메뉴"
-          },
-          {
-            "title": "꿀팁",
-            "content": "이벤트 기간과 내용은 변동될 수 있으니, 방문 전 공식 홈페이지에서 최신 정보를 꼭 확인하세요. 2027년 새해, 디즈니 씨에서 잊지 못할 추억을 만들어 보세요!",
-            "alt_text": "디즈니 씨 입구에 새해 인사와 함께 장식이 된 모습"
-          }
-        ],
-        "caption": "🎌 2027년 새해, 도쿄 디즈니 씨에서 특별한 설날을 맞이하세요! 🎉\n\n1월 1일부터 11일까지 진행되는 설날 한정 프로그램과 함께 25주년 기념 장식, 특별 메뉴, 그리고 '2027 신춘 쿠지'까지! \n\n새해의 행운과 특별한 추억을 디즈니 씨에서 만들어보세요! ✨\n\n#일본여행 #도쿄디즈니씨 #디즈니랜드 #새해이벤트 #2027년 #신춘 #한정메뉴 #여행정보 #플라잉재팬",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#도쿄디즈니씨",
-          "#디즈니랜드",
-          "#새해이벤트",
-          "#2027년",
-          "#신춘",
-          "#한정메뉴",
-          "#여행정보",
-          "#일본축제",
-          "#디즈니",
-          "#도쿄여행",
-          "#설날",
-          "#일본관광",
-          "#여행스타그램"
-        ],
-        "alt_texts": [
-          "도쿄 디즈니랜드의 새해 장식이 된 모습",
-          "새해 기념 쿠지 뽑기 이벤트 모습",
-          "25주년 기념 설날 테마 굿즈 전시",
-          "새해 테마의 디즈니랜드 스페셜 메뉴",
-          "디즈니 씨 입구에 새해 인사와 함께 장식이 된 모습"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중인 2030 한국인 / 최적 게시 시간: 오후 6시 - 9시 / 기대 반응: 디즈니랜드 방문 계획 촉진, 이벤트 정보 공유 / 이 콘텐츠의 강점: 구체적인 날짜와 이벤트 내용 명시, 새해 시즌성 활용",
-      "image": {
-        "keyword": "Tokyo DisneySea New Year event 2027",
-        "unsplash_url": "https://unsplash.com/s/photos/Tokyo-DisneySea-New-Year-event-2027",
-        "pexels_url": "https://www.pexels.com/search/Tokyo%20DisneySea%20New%20Year%20event%202027/"
-      }
-    },
-    {
-      "id": "plan_6ec803cf",
-      "created_at": "2026-12-27T05:29:33.457028",
-      "category": "tips",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "ディズニーシーで、お正月限定スーベニア付き和スイーツを味わってきた。こひつじのダニーもいるぞ",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2168392.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "디즈니 씨에서만 맛볼 수 있는 귀여운 새해 한정 디저트!"
-      },
-      "content": {
-        "thumbnail_title": "💖디즈니 새해 스페셜 디저트💖",
-        "cards": [
-          {
-            "title": "새해 맞이",
-            "content": "도쿄 디즈니 리조트에서 2027년 1월 1일부터 11일까지 새해 한정 프로그램을 진행해요. 12월 26일부터는 새해 장식과 스페셜 메뉴도 제공 중입니다.",
-            "alt_text": "도쿄 디즈니 리조트 새해 장식 이미지"
-          },
-          {
-            "title": "한정 디저트",
-            "content": "이번에 소개할 메뉴는 귀여운 '코히츠지노 대니' 캐릭터가 그려진 새해 한정 와(和) 디저트입니다. パーク에서 간편하게 구매 가능해요.",
-            "alt_text": "새해 한정 와 디저트 클로즈업 이미지"
-          },
-          {
-            "title": "놓치지 마세요",
-            "content": "새해 분위기를 물씬 느낄 수 있는 특별한 디저트로 즐거운 추억을 만들어 보세요. 시즌 한정으로 판매될 예정입니다.",
-            "alt_text": "캐릭터가 그려진 디저트 이미지"
-          },
-          {
-            "title": "구매 팁",
-            "content": "혼잡한 시간대를 피해 이른 시간에 방문하거나, 모바일 앱을 활용하여 주문하면 기다리는 시간을 줄일 수 있어요.",
-            "alt_text": "디즈니 스토어 내부 이미지"
-          },
-          {
-            "title": "이런 점은?",
-            "content": "새해 시즌에는 많은 인파가 몰릴 수 있으니, 방문 전 운영 시간 및 메뉴 재고를 미리 확인하는 것이 좋습니다.",
-            "alt_text": "디즈니 씨 입구 이미지"
-          }
-        ],
-        "caption": "🐭새해 복 많이 받으세요!🐭 2027년 도쿄 디즈니 리조트에서만 만날 수 있는 귀여운 새해 한정 디저트 소식! '코히츠지노 대니'와 함께 달콤한 새해를 맞이해 보세요. 💖\n\n📍기간: 2027년 1월 1일 ~ 1월 11일\n📍메뉴: 새해 한정 와 디저트\n\n#일본여행 #도쿄디즈니랜드 #도쿄디즈니씨 #디즈니랜드 #디즈니씨 #새해 #한정판 #디저트 #여행꿀팁 #플라잉재팬 #일본디저트 #캐릭터굿즈 #새해맞이 #도쿄여행 #일본축제",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#도쿄디즈니랜드",
-          "#도쿄디즈니씨",
-          "#디즈니랜드",
-          "#디즈니씨",
-          "#새해",
-          "#한정판",
-          "#디저트",
-          "#여행꿀팁",
-          "#일본디저트",
-          "#캐릭터굿즈",
-          "#새해맞이",
-          "#도쿄여행",
-          "#일본축제"
-        ],
-        "alt_texts": [
-          "도쿄 디즈니 리조트 새해 장식 이미지",
-          "새해 한정 와 디저트 클로즈업 이미지",
-          "캐릭터가 그려진 디저트 이미지",
-          "디즈니 스토어 내부 이미지",
-          "디즈니 씨 입구 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 디즈니랜드/디즈니씨 방문 예정인 20-30대 여성 / 최적 게시 시간: 평일 오후 5-7시 / 기대 반응: 높은 관심과 공유, 디즈니 방문 계획에 긍정적 영향 / 이 콘텐츠의 강점: 시기적절한 한정판 정보, 귀여운 캐릭터 활용으로 인한 시각적 매력",
-      "image": {
-        "keyword": "Tokyo DisneySea New Year limited dessert, Danny the Lamb souvenir sweets",
-        "unsplash_url": "https://unsplash.com/s/photos/Tokyo-DisneySea-New-Year-limited-dessert,-Danny-the-Lamb-souvenir-sweets",
-        "pexels_url": "https://www.pexels.com/search/Tokyo%20DisneySea%20New%20Year%20limited%20dessert,%20Danny%20the%20Lamb%20souvenir%20sweets/"
       }
     }
   ]
