@@ -1,6 +1,83 @@
 {
-  "last_updated": "2026-12-31T03:42:51.273747",
+  "last_updated": "2026-12-31T06:00:30.469855",
   "plans": [
+    {
+      "id": "plan_e0b7f2a4",
+      "created_at": "2026-12-31T06:00:27.400449",
+      "category": "hotplace",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "神戸風月堂、バレンタイン限定の「メゾン・ゴーフル」を発売",
+        "url": "https://gourmet.watch.impress.co.jp/docs/news/2168778.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "발렌타인데이 한정! 고베풍월당 특별 고프레 맛보기 💖"
+      },
+      "content": {
+        "thumbnail_title": "💖발렌타인데이 한정 고프레💖",
+        "cards": [
+          {
+            "title": "고베풍월당",
+            "content": "고베풍월당에서 발렌타인데이 한정 '메종 고프레'를 2027년 1월 5일에 출시합니다.",
+            "alt_text": "고베풍월당 로고 이미지"
+          },
+          {
+            "title": "7가지 신메뉴",
+            "content": "이번 한정판은 총 7가지 종류의 '메종 고프레'로 구성되어 있습니다.",
+            "alt_text": "다양한 고프레 이미지"
+          },
+          {
+            "title": "구매처",
+            "content": "전국 고베풍월당 매장 (백화점, 직영점) 및 공식 온라인 쇼핑몰에서 구매 가능합니다.",
+            "alt_text": "일본 백화점 내부 이미지"
+          },
+          {
+            "title": "가격",
+            "content": "가격은 594엔부터 2160엔까지 다양하게 준비되어 있습니다.",
+            "alt_text": "고프레 가격표 이미지"
+          },
+          {
+            "title": "꿀팁",
+            "content": "발렌타인데이 선물로 특별한 디저트를 찾는다면 놓치지 마세요! 온라인 주문은 미리 확인하는 것이 좋습니다.",
+            "alt_text": "선물 포장된 고프레 이미지"
+          }
+        ],
+        "caption": "일본 여행 중 특별한 디저트 선물을 찾고 있다면 주목! 🇯🇵\n고베풍월당에서 발렌타인데이를 맞아 한정판 '메종 고프레'를 2027년 1월 5일부터 판매해요. 💖\n총 7가지 종류와 594엔부터 2160엔까지 다양한 가격대로 준비되어 있으니, 전국 매장이나 온라인에서 꼭 만나보세요!\n\n#일본여행 #고베풍월당 #발렌타인데이 #한정판 #디저트 #고프레 #일본디저트 #여행선물 #일본쇼핑 #플라잉재팬",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#고베풍월당",
+          "#발렌타인데이",
+          "#메종고프레",
+          "#일본한정",
+          "#일본디저트",
+          "#고프레",
+          "#일본선물",
+          "#여행스타그램",
+          "#일본쇼핑",
+          "#2027년",
+          "#신상품",
+          "#기간한정",
+          "#꼭사야해"
+        ],
+        "alt_texts": [
+          "고베풍월당 로고 이미지",
+          "다양한 고프레 이미지",
+          "일본 백화점 내부 이미지",
+          "고프레 가격표 이미지",
+          "선물 포장된 고프레 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 발렌타인데이 시즌에 일본 여행을 계획 중이거나, 특별한 일본 디저트를 찾는 20-30대 여성 여행객 / 최적 게시 시간: 오후 6-8시 (퇴근 후 인스타그램 이용률 증가) / 기대 반응: 정보 공유 및 구매 문의 증가 / 이 콘텐츠의 강점: 명확한 출시일, 가격, 구매처 등 실질적인 정보 제공과 시즌성 강조",
+      "image": {
+        "keyword": "Kobe Fugetsudo, Maison Gaufre, Valentine's Day limited, Japanese sweets, dessert, gaufre",
+        "unsplash_url": "https://unsplash.com/s/photos/Kobe-Fugetsudo,-Maison-Gaufre,-Valentine's-Day-limited,-Japanese-sweets,-dessert,-gaufre",
+        "pexels_url": "https://www.pexels.com/search/Kobe%20Fugetsudo,%20Maison%20Gaufre,%20Valentine's%20Day%20limited,%20Japanese%20sweets,%20dessert,%20gaufre/"
+      }
+    },
     {
       "id": "plan_20c4a05b",
       "created_at": "2026-12-31T03:42:49.273567",
@@ -1000,83 +1077,6 @@
         "keyword": "Shinkansen luggage space reservation",
         "unsplash_url": "https://unsplash.com/s/photos/Shinkansen-luggage-space-reservation",
         "pexels_url": "https://www.pexels.com/search/Shinkansen%20luggage%20space%20reservation/"
-      }
-    },
-    {
-      "id": "plan_fe52d4ee",
-      "created_at": "2026-12-28T02:51:46.503969",
-      "category": "tips",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "クロックス、好きなシューズを3足選べる40％オフ福袋。アウトレットやブランドストアで",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2167098.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 여행 중 득템 찬스! 좋아하는 크록스 3켤레를 40% 할인된 가격으로 만날 기회!"
-      },
-      "content": {
-        "thumbnail_title": "크록스 3켤레 40% OFF! 🛍️",
-        "cards": [
-          {
-            "title": "✨福袋 득템!",
-            "content": "일본 크록스 매장에서 좋아하는 신발 3켤레를 직접 골라 40% 할인된 가격으로 구매할 수 있는 '선택 가능한 복주머니'가 한정 판매됩니다.",
-            "alt_text": "크록스 신발이 진열된 매장 모습"
-          },
-          {
-            "title": "놓치지 마세요!",
-            "content": "이 특별한 혜택은 일본 내 크록스 아울렛 및 브랜드 스토어에서만 만나볼 수 있습니다.",
-            "alt_text": "크록스 매장 외관"
-          },
-          {
-            "title": "쇼핑 찬스!",
-            "content": "인기 모델부터 베이직 라인까지, 취향에 맞는 3가지 신발을 합리적인 가격으로 득템할 수 있는 절호의 기회입니다.",
-            "alt_text": "다양한 디자인의 크록스 신발"
-          },
-          {
-            "title": "알뜰 쇼핑 팁!",
-            "content": "여행 중 필요한 편한 신발이나 기념품으로도 좋은 크록스를 저렴하게 구매하세요.",
-            "alt_text": "크록스 신발을 신은 발"
-          },
-          {
-            "title": "꼭 확인하세요!",
-            "content": "행사 기간 및 대상 매장에 대한 자세한 정보는 방문 전 일본 크록스 공식 채널을 통해 확인하는 것이 좋습니다.",
-            "alt_text": "크록스 로고"
-          }
-        ],
-        "caption": "일본 여행 중 득템 찬스! 🤩\n크록스에서 좋아하는 신발 3켤레를 직접 골라 40% 할인된 가격으로 구매할 수 있는 '선택 가능한 복주머니' 행사가 시작됩니다! 🛍️\n일본 내 크록스 아울렛 및 브랜드 스토어에서만 진행되니, 여행 계획 중이라면 꼭 놓치지 마세요!\n#크록스 #일본쇼핑 #득템찬스",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#일본쇼핑",
-          "#크록스",
-          "#일본직구",
-          "#일본아울렛",
-          "#쇼핑스타그램",
-          "#여행꿀팁",
-          "#일본여행준비",
-          "#일본쇼핑리스트",
-          "#여행에미치다",
-          "#일본자유여행",
-          "#해외여행",
-          "#할인정보",
-          "#득템"
-        ],
-        "alt_texts": [
-          "크록스 신발이 진열된 매장 모습",
-          "크록스 매장 외관",
-          "다양한 디자인의 크록스 신발",
-          "크록스 신발을 신은 발",
-          "크록스 로고"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행 예정인 20-40대 한국인 / 최적 게시 시간: 오후 6-8시 / 기대 반응: 정보 공유 및 문의 증가, 쇼핑 계획 업데이트 / 이 콘텐츠의 강점: 구체적인 할인율과 '선택'이라는 매력적인 조건 제시, 즉각적인 쇼핑 욕구 자극",
-      "image": {
-        "keyword": "Crocs store Japan, Crocs shoes sale, Japanese shopping mall, Discount shoes",
-        "unsplash_url": "https://unsplash.com/s/photos/Crocs-store-Japan,-Crocs-shoes-sale,-Japanese-shopping-mall,-Discount-shoes",
-        "pexels_url": "https://www.pexels.com/search/Crocs%20store%20Japan,%20Crocs%20shoes%20sale,%20Japanese%20shopping%20mall,%20Discount%20shoes/"
       }
     }
   ]
