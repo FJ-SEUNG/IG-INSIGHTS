@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-31T06:00:30.469855",
+  "last_updated": "2027-01-01T03:48:48.550162",
   "plans": [
+    {
+      "id": "plan_f056dc2e",
+      "created_at": "2027-01-01T03:48:46.549964",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "キャノピー大阪梅田、いちごアフタヌーンティーを提供",
+        "url": "https://www.traicy.com/posts/20270101402320/",
+        "date": "Fri, 01 Jan 2027 03:35:05 +0000"
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "달콤한 딸기 디저트 천국! 오사카에서 특별한 애프터눈 티를 즐겨보세요🍓"
+      },
+      "content": {
+        "thumbnail_title": "🍓오사카 딸기 애프터눈 티🍓",
+        "cards": [
+          {
+            "title": "기간 한정!",
+            "content": "캐노피 오사카 우메다에서 '스트로베리 핑크 레오파드' 애프터눈 티를 2024년 12월 16일부터 2025년 2월 28일까지 선보입니다.",
+            "alt_text": "기간 한정 딸기 애프터눈 티 팝업 안내 이미지"
+          },
+          {
+            "title": "메뉴 구성",
+            "content": "히ョウ柄 플레이트에 담긴 스트로베리 핑크 파블로바, 스트로베리와 로즈 쇼트케이크, 딸기 타르트 등 다채로운 딸기 디저트를 맛볼 수 있습니다.",
+            "alt_text": "다양한 딸기 디저트가 플레이트에 예쁘게 담겨있는 모습"
+          },
+          {
+            "title": "특별한 경험",
+            "content": "눈으로도 즐겁고 입으로도 행복한, 특별한 딸기 테마의 애프터눈 티 세트로 오사카 여행에 달콤함을 더해보세요.",
+            "alt_text": "고급스러운 테이블 세팅과 함께 제공되는 애프터눈 티 세트"
+          },
+          {
+            "title": "위치 정보",
+            "content": "오사카 우메다 지역에 위치한 캐노피 오사카 우메다에서 즐길 수 있으며, 정확한 위치는 호텔에 문의해 보세요.",
+            "alt_text": "오사카 우메다 지역의 랜드마크 빌딩 이미지"
+          },
+          {
+            "title": "꿀팁",
+            "content": "인기가 많으니 방문 전 예약은 필수! 특히 주말이나 공휴일은 서둘러 예약하는 것이 좋습니다.",
+            "alt_text": "예약 필수 문구와 함께 달콤한 딸기 디저트 이미지"
+          }
+        ],
+        "caption": "오사카 여행 중 특별한 디저트를 찾는다면 주목! 💖\n캐노피 오사카 우메다에서 2024년 12월 16일부터 2025년 2월 28일까지 기간 한정으로 '스트로베리 핑크 레오파드' 애프터눈 티를 선보입니다. 🍓\n히ョ우柄 플레이트 위에 올려진 핑크빛 파블로바, 로즈 쇼트케이크 등 비주얼도 맛도 최고인 딸기 디저트들을 즐겨보세요!\n달콤한 오사카 추억을 만들고 싶다면 지금 바로 예약하세요! ✨\n\n#일본여행 #오사카여행 #캐노피오사카우메다 #애프터눈티 #딸기디저트 #기간한정 #오사카맛집 #디저트카페 #여행스타그램 #플라잉재팬 #일본디저트 #오사카카페 #우메다맛집 #여행정보 #달콤한시간",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#오사카여행",
+          "#캐노피오사카우메다",
+          "#애프터눈티",
+          "#딸기디저트",
+          "#기간한정",
+          "#오사카맛집",
+          "#디저트카페",
+          "#여행스타그램",
+          "#일본디저트",
+          "#오사카카페",
+          "#우메다맛집",
+          "#여행정보",
+          "#달콤한시간"
+        ],
+        "alt_texts": [
+          "기간 한정 딸기 애프터눈 티 팝업 안내 이미지",
+          "다양한 딸기 디저트가 플레이트에 예쁘게 담겨있는 모습",
+          "고급스러운 테이블 세팅과 함께 제공되는 애프터눈 티 세트",
+          "오사카 우메다 지역의 랜드마크 빌딩 이미지",
+          "예약 필수 문구와 함께 달콤한 딸기 디저트 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 오사카 여행 예정인 2040 여성 여행객 / 최적 게시 시간: 평일 오후 6시 ~ 8시 / 기대 반응: 좋아요, 저장, 댓글 문의 / 이 콘텐츠의 강점: 기간 한정, 비주얼, 시즌성",
+      "image": {
+        "keyword": "strawberry afternoon tea osaka, canopy osaka umeda, limited time offer, pink dessert, leopard print plate",
+        "unsplash_url": "https://unsplash.com/s/photos/strawberry-afternoon-tea-osaka,-canopy-osaka-umeda,-limited-time-offer,-pink-dessert,-leopard-print-plate",
+        "pexels_url": "https://www.pexels.com/search/strawberry%20afternoon%20tea%20osaka,%20canopy%20osaka%20umeda,%20limited%20time%20offer,%20pink%20dessert,%20leopard%20print%20plate/"
+      }
+    },
+    {
+      "id": "plan_a6ecf91c",
+      "created_at": "2027-01-01T03:48:39.657662",
+      "category": "event",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "ユニクロ、初売りセール「新年祭」チラシ公開。ニットフリースTが半額以下の990円、カシミヤセーターは特価7990円に！",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2168825.html",
+        "date": ""
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "일본 유니클로 신년 세일! 놓치면 후회할 역대급 할인 정보를 알려드려요!"
+      },
+      "content": {
+        "thumbnail_title": "🔥유니클로 신년 세일🔥",
+        "cards": [
+          {
+            "title": "신년 세일 시작!",
+            "content": "유니클로 '신년제'가 1월 1일부터 7일간 진행됩니다. 새해를 맞아 역대급 할인 혜택을 만나보세요!",
+            "alt_text": "유니클로 신년 세일 배너 이미지"
+          },
+          {
+            "title": "니트 플리스 T",
+            "content": "인기 만점 니트 플리스 T가 반값 이하인 990엔에 판매됩니다. 올겨울 필수템을 놀라운 가격에 득템하세요!",
+            "alt_text": "유니클로 니트 플리스 T 상품 이미지"
+          },
+          {
+            "title": "캐시미어 스웨터",
+            "content": "고품질 캐시미어 스웨터를 특별 할인가 7,990엔에 구매할 수 있습니다. 부드러운 촉감을 저렴하게 경험해보세요.",
+            "alt_text": "유니클로 캐시미어 스웨터 상품 이미지"
+          },
+          {
+            "title": "기간 한정 혜택",
+            "content": "이번 신년 세일은 1월 7일까지 딱 7일간만 진행됩니다. 서둘러 가까운 유니클로 매장을 방문하세요!",
+            "alt_text": "달력에 표시된 1월 7일 이미지"
+          },
+          {
+            "title": "쇼핑 꿀팁",
+            "content": "세일 기간 동안 인기 상품은 조기 품절될 수 있습니다. 방문 전 원하는 상품의 재고를 확인하는 것이 좋습니다. 면세 혜택도 잊지 마세요!",
+            "alt_text": "쇼핑백을 들고 즐거워하는 사람 이미지"
+          }
+        ],
+        "caption": "🇯🇵일본 여행 필수코스! 유니클로 신년 세일 '신년제'가 시작되었어요! 🎉\n\n✨니트 플리스 T 990엔 이하!\n✨캐시미어 스웨터 7,990엔!\n\n1월 1일부터 7일간 ONLY! 놓치면 후회할 역대급 할인 찬스, 지금 바로 가까운 유니클로 매장으로 달려가세요! 🏃‍♀️💨\n\n#일본여행 #유니클로 #신년세일 #쇼핑찬스",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#유니클로",
+          "#일본쇼핑",
+          "#일본할인",
+          "#유니클로신년제",
+          "#니트플리스",
+          "#캐시미어",
+          "#여행꿀팁",
+          "#일본여행정보",
+          "#가성비쇼핑",
+          "#득템찬스",
+          "#일본생활",
+          "#여행준비",
+          "#일본자유여행"
+        ],
+        "alt_texts": [
+          "유니클로 신년 세일 배너 이미지",
+          "유니클로 니트 플리스 T 상품 이미지",
+          "유니클로 캐시미어 스웨터 상품 이미지",
+          "달력에 표시된 1월 7일 이미지",
+          "쇼핑백을 들고 즐거워하는 사람 이미지"
+        ]
+      },
+      "marketer_analysis": "타겟: 일본 여행을 계획 중이거나 현재 일본에 체류 중인 20-40대 한국인 / 최적 게시 시간: 평일 오후 6-9시, 주말 오후 2-5시 / 기대 반응: 높은 관심과 공유, 실제 구매 의사로 이어질 가능성 높음 / 이 콘텐츠의 강점: 구체적인 할인율과 상품 정보를 담아 실질적인 도움을 제공하며, 시의성 있는 정보로 즉각적인 반응 유도",
+      "image": {
+        "keyword": "Uniqlo Japan New Year Sale, Japanese fashion discount, Travel shopping Japan, Uniqlo deals",
+        "unsplash_url": "https://unsplash.com/s/photos/Uniqlo-Japan-New-Year-Sale,-Japanese-fashion-discount,-Travel-shopping-Japan,-Uniqlo-deals",
+        "pexels_url": "https://www.pexels.com/search/Uniqlo%20Japan%20New%20Year%20Sale,%20Japanese%20fashion%20discount,%20Travel%20shopping%20Japan,%20Uniqlo%20deals/"
+      }
+    },
     {
       "id": "plan_e0b7f2a4",
       "created_at": "2026-12-31T06:00:27.400449",
@@ -923,160 +1077,6 @@
         "keyword": "Uniqlo Japan year-end sale, knit fleece T, seamless down jacket, Japanese shopping, discount",
         "unsplash_url": "https://unsplash.com/s/photos/Uniqlo-Japan-year-end-sale,-knit-fleece-T,-seamless-down-jacket,-Japanese-shopping,-discount",
         "pexels_url": "https://www.pexels.com/search/Uniqlo%20Japan%20year-end%20sale,%20knit%20fleece%20T,%20seamless%20down%20jacket,%20Japanese%20shopping,%20discount/"
-      }
-    },
-    {
-      "id": "plan_bdbf560a",
-      "created_at": "2026-12-28T05:59:15.180515",
-      "category": "transport",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "ペット同伴で電車に乗るときは「手回り品きっぷ」購入を。年末年始の帰省に備えよう",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2166996.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "연말연시, 반려동물과 함께하는 일본 기차 여행 시 꼭 필요한 정보!"
-      },
-      "content": {
-        "thumbnail_title": "🐾반려동물 동반 일본 기차 여행 필수템!",
-        "cards": [
-          {
-            "title": "반려동물 동반",
-            "content": "연말연시, 반려동물과 함께 일본 기차 여행을 계획하고 있다면 '수하물 티켓' 구매가 필수입니다. 신칸센뿐만 아니라 일반 열차에도 적용됩니다.",
-            "alt_text": "캐리어를 든 강아지 이미지"
-          },
-          {
-            "title": "수하물 티켓",
-            "content": "반려동물을 열차에 동반할 경우, 별도의 '수하물 티켓(手回り品きっぷ)'을 구매해야 합니다. 이는 JR 그룹 모든 노선에 적용됩니다.",
-            "alt_text": "열차 티켓 이미지"
-          },
-          {
-            "title": "규정 확인",
-            "content": "반려동물 동반 규정은 열차 종류 및 JR 지역별로 다를 수 있으니, 미리 해당 JR 웹사이트에서 정확한 정보를 확인하는 것이 좋습니다.",
-            "alt_text": "일본 열차 노선도 이미지"
-          },
-          {
-            "title": "귀성 시즌",
-            "content": "연말연시 귀성객 및 여행객 증가로 열차 이용이 많아질 예정이니, 미리 준비하여 즐거운 여행이 되도록 하세요.",
-            "alt_text": "기차역 풍경 이미지"
-          },
-          {
-            "title": "주의사항",
-            "content": "티켓 미구매 시 탑승이 거부될 수 있으며, 반려동물 안전을 위해 이동장 규격 및 반입 가능한 동물의 종류도 미리 확인해야 합니다.",
-            "alt_text": "경고 표시 이미지"
-          }
-        ],
-        "caption": "✨연말연시, 사랑하는 반려동물과 함께 일본 기차 여행을 떠나시나요? 🚄 JR 열차 이용 시 '수하물 티켓' 구매 규정을 꼭 확인하세요! 신칸센부터 일반 열차까지 모두 해당됩니다. 잊지 말고 미리 준비하셔서 즐겁고 안전한 여행 되세요! 😊\n\n#일본여행 #반려동물동반여행 #일본기차여행 #JR패스 #수하물티켓 #일본교통 #연말여행 #새해여행 #여행꿀팁 #플라잉재팬 #일본어플 #여행정보 #일본가볼만한곳 #여행준비 #반려동물",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#반려동물동반여행",
-          "#일본기차여행",
-          "#JR",
-          "#수하물티켓",
-          "#일본교통",
-          "#여행꿀팁",
-          "#연말여행",
-          "#새해여행",
-          "#일본정보",
-          "#여행준비",
-          "#기차여행",
-          "#일본규정",
-          "#반려동물"
-        ],
-        "alt_texts": [
-          "캐리어를 든 강아지 이미지",
-          "열차 티켓 이미지",
-          "일본 열차 노선도 이미지",
-          "기차역 풍경 이미지",
-          "경고 표시 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 반려동물과 함께 일본 여행을 계획하는 20-40대 한국인 / 최적 게시 시간: 평일 저녁 7-9시, 주말 오후 2-4시 / 기대 반응: 정보 공유 및 댓글 문의 / 이 콘텐츠의 강점: 시기적절한 정보와 구체적인 규정 안내로 실질적인 도움 제공",
-      "image": {
-        "keyword": "dog train japan",
-        "unsplash_url": "https://unsplash.com/s/photos/dog-train-japan",
-        "pexels_url": "https://www.pexels.com/search/dog%20train%20japan/"
-      }
-    },
-    {
-      "id": "plan_589a28ec",
-      "created_at": "2026-12-28T02:51:51.079072",
-      "category": "transport",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "そのスーツケース大丈夫？　新幹線の「特大荷物」持ち込みは専用スペースつき座席の予約必須",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2167046.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "연말연시 일본 신칸센 이용 시 꼭 알아야 할 수하물 규정!"
-      },
-      "content": {
-        "thumbnail_title": "🚄신칸센 특대형 캐리어 규정!",
-        "cards": [
-          {
-            "title": "특대형 짐 규정",
-            "content": "연말연시 일본 신칸센 이용 시, 3변의 합이 160cm 초과하는 '특대형 짐'은 반드시 '특대형 짐 공간 부착 좌석'을 사전 예약해야 합니다. 예약 없이 탑승 시, 짐은 별도 보관 장소에 맡겨야 할 수 있습니다.",
-            "alt_text": "신칸센 좌석 옆에 마련된 특대형 짐 보관 공간 이미지"
-          },
-          {
-            "title": "대상 노선",
-            "content": "도카이도, 산요, 큐슈, 니시큐슈 신칸센 구간에 해당됩니다. 이용하려는 신칸센 노선을 미리 확인하세요.",
-            "alt_text": "일본 신칸센 노선도 이미지"
-          },
-          {
-            "title": "예약 방법",
-            "content": "JR 온라인 예약 사이트 또는 역 창구에서 '특대형 짐 공간 부착 좌석'을 선택하여 예약할 수 있습니다. 예약 없이 탑승 시 추가 요금이 발생하거나 탑승이 거부될 수 있습니다.",
-            "alt_text": "JR 온라인 예약 화면 캡처 이미지"
-          },
-          {
-            "title": "예약 필수",
-            "content": "특히 연말연시 등 성수기에는 좌석이 조기 마감될 수 있으니, 최소 1~2주 전 사전 예약은 필수입니다. 짐을 위한 공간이 마련되어 있어 더욱 편안한 여행이 가능합니다.",
-            "alt_text": "만석이 된 신칸센 좌석 이미지"
-          },
-          {
-            "title": "주의사항",
-            "content": "규정을 미리 확인하지 않고 탑승하면 예상치 못한 상황에 당황할 수 있습니다. 160cm 초과하는 큰 캐리어는 반드시 사전 예약하고, 짐칸에 안전하게 보관하세요.",
-            "alt_text": "캐리어를 옮기는 여행객 이미지"
-          }
-        ],
-        "caption": "연말연시 일본 신칸센 탑승 예정이신가요? 🚄\n이제 '특대형 짐'은 무조건 예약 필수입니다! 🚨\n\n✅ 도카이도, 산요, 큐슈, 니시큐슈 신칸센\n✅ 3변의 합 160cm 초과 시 '특대형 짐 공간 부착 좌석' 예약 필수\n✅ 성수기에는 조기 마감될 수 있으니 미리 예약하세요!\n\n편안하고 안전한 신칸센 여행을 위해 꼭 확인하세요! ✨",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#신칸센",
-          "#일본교통",
-          "#일본여행준비",
-          "#일본자유여행",
-          "#연말여행",
-          "#새해여행",
-          "#일본",
-          "#여행꿀팁",
-          "#캐리어",
-          "#일본가족여행",
-          "#일본커플여행",
-          "#일본혼자여행",
-          "#여행정보"
-        ],
-        "alt_texts": [
-          "신칸센 좌석 옆에 마련된 특대형 짐 보관 공간 이미지",
-          "일본 신칸센 노선도 이미지",
-          "JR 온라인 예약 화면 캡처 이미지",
-          "만석이 된 신칸센 좌석 이미지",
-          "캐리어를 옮기는 여행객 이미지"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 신칸센 이용 예정인 한국인 여행객 / 최적 게시 시간: 오후 6시~9시 / 기대 반응: 정보 습득 및 공유, 예약 관련 문의 / 이 콘텐츠의 강점: 시의성 높은 규정 정보, 구체적인 안내로 실질적 도움 제공",
-      "image": {
-        "keyword": "Shinkansen luggage space reservation",
-        "unsplash_url": "https://unsplash.com/s/photos/Shinkansen-luggage-space-reservation",
-        "pexels_url": "https://www.pexels.com/search/Shinkansen%20luggage%20space%20reservation/"
       }
     }
   ]
