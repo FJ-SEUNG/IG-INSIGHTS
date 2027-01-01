@@ -1,6 +1,160 @@
 {
-  "last_updated": "2027-01-01T03:48:48.550162",
+  "last_updated": "2027-01-01T06:33:51.833972",
   "plans": [
+    {
+      "id": "plan_c3a4bb51",
+      "created_at": "2027-01-01T06:33:49.833810",
+      "category": "event",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "コンラッド東京、北陸ランチビュッフェを開催　1月7日から",
+        "url": "https://www.traicy.com/posts/20270101402535/",
+        "date": "Fri, 01 Jan 2027 02:35:09 +0000"
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "도쿄에서 즐기는 북해도 미식의 향연! 특별한 런치를 놓치지 마세요."
+      },
+      "content": {
+        "thumbnail_title": "🍣 도쿄 콘래드, 북해도 런치 뷔페 OPEN!",
+        "cards": [
+          {
+            "title": "북해도 런치 뷔페",
+            "content": "콘래드 도쿄에서 2024년 1월 7일부터 3월 12일까지 평일 한정으로 '셰프스 트리트 북해도 런치 뷔페'를 개최합니다.",
+            "alt_text": "콘래드 도쿄 호텔 외관"
+          },
+          {
+            "title": "스페셜 메인 메뉴",
+            "content": "추가 1,000엔으로 '니이가타현산 등심 스테이크와 게 카넬로니' 또는 '도야마 포크 슈니첼'을 맛볼 수 있습니다.",
+            "alt_text": "고급스러운 스테이크 사진"
+          },
+          {
+            "title": "뷔페 메뉴",
+            "content": "신선한 해산물과 북해도 지역의 제철 식재료를 활용한 다양한 뷔페 메뉴가 준비됩니다.",
+            "alt_text": "뷔페에 차려진 다양한 음식 사진"
+          },
+          {
+            "title": "기간 및 시간",
+            "content": "2024년 1월 7일 (일) ~ 3월 12일 (화)까지, 평일에만 이용 가능합니다.",
+            "alt_text": "달력 이미지"
+          },
+          {
+            "title": "방문 꿀팁",
+            "content": "인기 메뉴는 조기에 소진될 수 있으니, 방문 전 호텔에 문의하거나 오픈 시간에 맞춰 방문하는 것을 추천합니다.",
+            "alt_text": "활짝 웃는 사람의 모습"
+          }
+        ],
+        "caption": "🍣 도쿄 여행 중이라면 주목! 콘래드 도쿄에서 2024년 1월 7일부터 3월 12일까지 평일에만 즐길 수 있는 '북해도 런치 뷔페'가 열립니다. 🦀 니이가타현산 스테이크와 게 카넬로니 등 특별한 메인 메뉴를 추가 금액으로 맛볼 수 있어요! 북해도의 신선한 식재료로 가득한 뷔페도 놓치지 마세요. ✈️\n\n✨ 지금 바로 방문 계획 세우고 잊지 못할 미식 경험을 만들어보세요!",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#도쿄여행",
+          "#콘래드도쿄",
+          "#북해도",
+          "#런치뷔페",
+          "#미식여행",
+          "#도쿄맛집",
+          "#호텔뷔페",
+          "#겨울여행",
+          "#도쿄호텔",
+          "#일본음식",
+          "#한정메뉴",
+          "#2024년",
+          "#지금가야해"
+        ],
+        "alt_texts": [
+          "콘래드 도쿄 호텔 외관",
+          "고급스러운 스테이크 사진",
+          "뷔페에 차려진 다양한 음식 사진",
+          "달력 이미지",
+          "활짝 웃는 사람의 모습"
+        ]
+      },
+      "marketer_analysis": "타겟: 도쿄 여행 예정인 미식가 한국인 여행자 / 최적 게시 시간: 오후 6시~8시 (저녁 식사 계획 시점) / 기대 반응: 예약 문의 증가, 긍정적인 후기 댓글 / 이 콘텐츠의 강점: 구체적인 기간, 메뉴, 가격 정보 제공으로 즉각적인 여행 계획 반영 가능",
+      "image": {
+        "keyword": "Conrad Tokyo, Hokkaido lunch buffet, Japanese fine dining, seasonal ingredients, limited time offer",
+        "unsplash_url": "https://unsplash.com/s/photos/Conrad-Tokyo,-Hokkaido-lunch-buffet,-Japanese-fine-dining,-seasonal-ingredients,-limited-time-offer",
+        "pexels_url": "https://www.pexels.com/search/Conrad%20Tokyo,%20Hokkaido%20lunch%20buffet,%20Japanese%20fine%20dining,%20seasonal%20ingredients,%20limited%20time%20offer/"
+      }
+    },
+    {
+      "id": "plan_3d6171f9",
+      "created_at": "2027-01-01T06:33:45.208787",
+      "category": "transport",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "リーガロイヤルホテル東京、苺アフタヌーンティー提供　1月6日から",
+        "url": "https://www.traicy.com/posts/20270101402530/",
+        "date": "Fri, 01 Jan 2027 02:55:11 +0000"
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "딸기 시즌 도쿄 호텔 애프터눈 티, 놓치면 후회할 한정 메뉴!"
+      },
+      "content": {
+        "thumbnail_title": "🍓도쿄 딸기 애프터눈 티☕️",
+        "cards": [
+          {
+            "title": "기간 한정!",
+            "content": "리갈 로열 호텔 도쿄에서 1월 6일부터 3월 31일까지 딸기 애프터눈 티 '프레즈 앙 파르푈'을 제공합니다. 🍓",
+            "alt_text": "리갈 로열 호텔 도쿄 외부 전경"
+          },
+          {
+            "title": "특별한 딸기",
+            "content": "이번 애프터눈 티에는 일본 도치기현산 '토치아이카' 품종의 딸기가 사용됩니다. 신선한 딸기와 꿀을 더한 치즈, 시벅손 소스의 조화가 일품입니다.",
+            "alt_text": "플레이팅된 딸기 애프터눈 티 세트"
+          },
+          {
+            "title": "호텔 정보",
+            "content": "장소: 리갈 로열 호텔 도쿄 (RIHGA Royal Hotel Tokyo). 도쿄 여행 중 특별한 디저트 경험을 원한다면 주목하세요!",
+            "alt_text": "리갈 로열 호텔 도쿄 내부 라운지 모습"
+          },
+          {
+            "title": "날짜 확인 필수",
+            "content": "이용 가능 기간은 2024년 1월 6일부터 3월 31일까지입니다. 방문 전 호텔 예약은 필수입니다.",
+            "alt_text": "달력에 표시된 1월 6일과 3월 31일"
+          },
+          {
+            "title": "꿀팁!",
+            "content": "딸기 시즌은 매우 짧으니, 여행 계획에 맞춰 미리 예약하세요! 📸 인생샷은 덤입니다.",
+            "alt_text": "딸기 디저트를 들고 있는 손"
+          }
+        ],
+        "caption": "🍓도쿄에서 딸기 시즌을 만끽하세요!🍓\n리갈 로열 호텔 도쿄에서 1월 6일부터 3월 31일까지 기간 한정으로 특별한 딸기 애프터눈 티를 선보입니다.\n일본 최고 품종 '토치아이카' 딸기와 호텔 셰프의 섬세한 손길이 더해진 환상적인 디저트 타임을 경험해보세요.\n도쿄 여행 중 잊지 못할 추억을 만들고 싶다면, 지금 바로 예약하세요!\n\n#딸기애프터눈티 #도쿄호텔 #리갈로열호텔 #일본딸기 #도치기현 #기간한정 #여행스타그램 #먹스타그램 #디저트맛집 #도쿄여행 #플라잉재팬 #일본여행정보 #여행꿀팁 #겨울여행",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#도쿄여행",
+          "#딸기애프터눈티",
+          "#리갈로열호텔",
+          "#기간한정",
+          "#도쿄호텔",
+          "#겨울여행",
+          "#디저트맛집",
+          "#일본디저트",
+          "#여행정보",
+          "#일본축제",
+          "#나마딸기",
+          "#토치아이카",
+          "#여행필수템"
+        ],
+        "alt_texts": [
+          "리갈 로열 호텔 도쿄 외부 전경",
+          "플레이팅된 딸기 애프터눈 티 세트",
+          "리갈 로열 호텔 도쿄 내부 라운지 모습",
+          "달력에 표시된 1월 6일과 3월 31일",
+          "딸기 디저트를 들고 있는 손"
+        ]
+      },
+      "marketer_analysis": "타겟: 도쿄 여행 예정인 2040 여성 / 최적 게시 시간: 오후 8~10시 / 기대 반응: 예약 문의, 정보 공유 / 이 콘텐츠의 강점: 시즌성, 희소성, 고급 호텔 정보",
+      "image": {
+        "keyword": "strawberry afternoon tea, RIHGA Royal Hotel Tokyo, Japanese strawberries, luxury dessert, limited time offer",
+        "unsplash_url": "https://unsplash.com/s/photos/strawberry-afternoon-tea,-RIHGA-Royal-Hotel-Tokyo,-Japanese-strawberries,-luxury-dessert,-limited-time-offer",
+        "pexels_url": "https://www.pexels.com/search/strawberry%20afternoon%20tea,%20RIHGA%20Royal%20Hotel%20Tokyo,%20Japanese%20strawberries,%20luxury%20dessert,%20limited%20time%20offer/"
+      }
+    },
     {
       "id": "plan_f056dc2e",
       "created_at": "2027-01-01T03:48:46.549964",
@@ -923,160 +1077,6 @@
         "keyword": "Atsuta Shrine, Nagoya, Japan, New Year's visit, traffic control, shuttle bus, transportation information, Japanese shrine",
         "unsplash_url": "https://unsplash.com/s/photos/Atsuta-Shrine,-Nagoya,-Japan,-New-Year's-visit,-traffic-control,-shuttle-bus,-transportation-information,-Japanese-shrine",
         "pexels_url": "https://www.pexels.com/search/Atsuta%20Shrine,%20Nagoya,%20Japan,%20New%20Year's%20visit,%20traffic%20control,%20shuttle%20bus,%20transportation%20information,%20Japanese%20shrine/"
-      }
-    },
-    {
-      "id": "plan_14f284a6",
-      "created_at": "2026-12-29T04:39:06.667937",
-      "category": "tips",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "フェアモント東京でラグジュアリー極まる1泊。東京タワーの絶景と美食、充実のエグゼクティブラウンジを満喫してきた",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2167858.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "도쿄의 랜드마크, 도쿄 타워 뷰와 미식, 럭셔리 라운지를 즐길 수 있는 호텔 정보!"
-      },
-      "content": {
-        "thumbnail_title": "🗼페어몬트 도쿄 1주년!",
-        "cards": [
-          {
-            "title": "럭셔리 오픈!",
-            "content": "일본 첫 진출! '페어몬트 도쿄'가 2026년 7월, 개업 1주년을 맞이합니다. 럭셔리 브랜드의 명성에 걸맞는 특별한 경험을 선사합니다.",
-            "alt_text": "페어몬트 도쿄 외관 전경"
-          },
-          {
-            "title": "도쿄 타워 뷰",
-            "content": "객실에서는 도쿄 타워의 아름다운 야경을 감상할 수 있습니다. 럭셔리한 공간에서 펼쳐지는 환상적인 뷰를 만끽하세요.",
-            "alt_text": "도쿄 타워가 보이는 객실 창문 뷰"
-          },
-          {
-            "title": "미식의 향연",
-            "content": "최고급 레스토랑에서 선보이는 다채로운 미식 경험을 즐길 수 있습니다. 특별한 날, 잊지 못할 맛의 향연을 펼쳐보세요.",
-            "alt_text": "고급 레스토랑의 플레이팅된 요리"
-          },
-          {
-            "title": "프라이빗 라운지",
-            "content": "에그제큐티브 라운지에서는 세계 각국의 호텔 총지배인들이 모였던 글로벌 미팅이 열릴 정도로 특별한 서비스를 경험할 수 있습니다. 편안하고 프라이빗한 시간을 보내세요.",
-            "alt_text": "페어몬트 도쿄 에그제큐티브 라운지 내부"
-          },
-          {
-            "title": "예약 팁!",
-            "content": "개업 1주년 기념 프로모션이나 특별 패키지가 출시될 가능성이 높으니, 호텔 공식 홈페이지를 예의주시하는 것이 좋습니다. 2026년 7월 이후 방문 예정이라면 미리 확인해보세요!",
-            "alt_text": "달력에 2026년 7월 표시"
-          }
-        ],
-        "caption": "✨ 2026년 7월, 도쿄의 랜드마크 호텔 '페어몬트 도쿄'가 개업 1주년을 맞이합니다! 🗼 도쿄 타워가 보이는 환상적인 뷰와 함께 럭셔리한 미식, 그리고 프라이빗한 라운지까지! 잊지 못할 도쿄 여행을 계획하고 있다면 주목해주세요! ✈️\n\n#페어몬트도쿄 #도쿄호텔 #일본여행 #도쿄타워 #럭셔리호텔 #플라잉재팬",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#페어몬트도쿄",
-          "#도쿄여행",
-          "#도쿄호텔",
-          "#럭셔리호텔",
-          "#도쿄타워",
-          "#호텔추천",
-          "#일본숙소",
-          "#해외여행",
-          "#여행정보",
-          "#여행스타그램",
-          "#일본",
-          "#도쿄",
-          "#2026년여행"
-        ],
-        "alt_texts": [
-          "페어몬트 도쿄 외관 전경",
-          "도쿄 타워가 보이는 객실 창문 뷰",
-          "고급 레스토랑의 플레이팅된 요리",
-          "페어몬트 도쿄 에그제큐티브 라운지 내부",
-          "달력에 2026년 7월 표시"
-        ]
-      },
-      "marketer_analysis": "타겟: 럭셔리 숙소를 선호하는 20-40대 한국인 여행객 / 최적 게시 시간: 평일 저녁 7-9시 / 기대 반응: 높은 관심과 예약 문의, 호텔 정보 공유 / 이 콘텐츠의 강점: 최신 호텔 정보와 럭셔리한 경험을 강조하여 여행 계획에 실질적인 도움 제공",
-      "image": {
-        "keyword": "Fairmont Tokyo, Tokyo Tower view, luxury hotel lounge, fine dining Tokyo",
-        "unsplash_url": "https://unsplash.com/s/photos/Fairmont-Tokyo,-Tokyo-Tower-view,-luxury-hotel-lounge,-fine-dining-Tokyo",
-        "pexels_url": "https://www.pexels.com/search/Fairmont%20Tokyo,%20Tokyo%20Tower%20view,%20luxury%20hotel%20lounge,%20fine%20dining%20Tokyo/"
-      }
-    },
-    {
-      "id": "plan_d59ab2a6",
-      "created_at": "2026-12-28T05:59:19.621303",
-      "category": "event",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "「ユニクロ年末祭」号外チラシ。明日からニットフリースTが特価1290円、シームレスダウンは4910円引きの9990円に",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2168420.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "일본 유니클로 연말 세일, 역대급 할인율로 득템 찬스!"
-      },
-      "content": {
-        "thumbnail_title": "🇯🇵유니클로 연말세일 역대급 할인!",
-        "cards": [
-          {
-            "title": "연말 대규모 세일",
-            "content": "일본 전역 유니클로 매장 및 온라인 스토어에서 12월 18일부터 31일까지 14일간 '유니클로 연말제' 개최!",
-            "alt_text": "유니클로 연말 세일 기간 안내"
-          },
-          {
-            "title": "니트 플리스 T",
-            "content": "인기 상품인 니트 플리스 T가 특별 할인가 1,290엔으로 판매됩니다. 겨울철 필수템 득템 기회!",
-            "alt_text": "유니클로 니트 플리스 T 특별 할인가"
-          },
-          {
-            "title": "심리스 다운",
-            "content": "따뜻하고 가벼운 심리스 다운 재킷이 무려 4,910엔 할인된 9,990엔에 판매됩니다. 파격적인 가격으로 만나보세요!",
-            "alt_text": "유니클로 심리스 다운 할인 가격"
-          },
-          {
-            "title": "기간 한정 세일",
-            "content": "이번 연말제는 12월 31일까지 진행되니, 일본 여행 중이라면 꼭 방문하여 할인 혜택을 누리세요!",
-            "alt_text": "유니클로 연말 세일 종료일 안내"
-          },
-          {
-            "title": "쇼핑 꿀팁",
-            "content": "인기 상품은 조기 품절될 수 있으니, 세일 시작일에 맞춰 방문하거나 온라인 스토어를 활용하는 것을 추천합니다.",
-            "alt_text": "유니클로 쇼핑 팁"
-          }
-        ],
-        "caption": "일본 유니클로에서 역대급 연말 세일이 시작됩니다! 🇯🇵✨\n\n✨ 니트 플리스 T: 1,290엔\n✨ 심리스 다운: 9,990엔 (4,910엔 할인)\n\n12월 18일부터 31일까지 전국 매장 & 온라인에서 진행되니, 일본 여행 계획 중이라면 놓치지 마세요! 득템 찬스! 🛍️\n\n#일본여행 #유니클로 #유니클로세일 #연말세일 #일본쇼핑 #플라잉재팬 #쇼핑리스트 #일본득템",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#유니클로",
-          "#유니클로세일",
-          "#일본유니클로",
-          "#연말세일",
-          "#일본쇼핑",
-          "#겨울세일",
-          "#쇼핑",
-          "#일본쇼핑리스트",
-          "#득템",
-          "#여행필수템",
-          "#일본여행정보",
-          "#일본생활",
-          "#할인정보"
-        ],
-        "alt_texts": [
-          "유니클로 연말 세일 기간 안내",
-          "유니클로 니트 플리스 T 특별 할인가",
-          "유니클로 심리스 다운 할인 가격",
-          "유니클로 연말 세일 종료일 안내",
-          "유니클로 쇼핑 팁"
-        ]
-      },
-      "marketer_analysis": "타겟: 일본 여행을 계획 중인 20-40대 한국인 / 최적 게시 시간: 평일 오후 6-8시, 주말 오후 2-4시 / 기대 반응: 높은 관심과 정보 공유, 실제 구매 의사 증대 / 이 콘텐츠의 강점: 구체적인 할인율과 상품 정보 제공으로 실질적인 구매 욕구 자극",
-      "image": {
-        "keyword": "Uniqlo Japan year-end sale, knit fleece T, seamless down jacket, Japanese shopping, discount",
-        "unsplash_url": "https://unsplash.com/s/photos/Uniqlo-Japan-year-end-sale,-knit-fleece-T,-seamless-down-jacket,-Japanese-shopping,-discount",
-        "pexels_url": "https://www.pexels.com/search/Uniqlo%20Japan%20year-end%20sale,%20knit%20fleece%20T,%20seamless%20down%20jacket,%20Japanese%20shopping,%20discount/"
       }
     }
   ]
