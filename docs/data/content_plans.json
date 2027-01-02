@@ -1,6 +1,160 @@
 {
-  "last_updated": "2027-01-02T03:29:35.669272",
+  "last_updated": "2027-01-02T05:52:32.873896",
   "plans": [
+    {
+      "id": "plan_6d27bb81",
+      "created_at": "2027-01-02T05:52:30.873699",
+      "category": "hotplace",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "「ノーガ新宿御苑」、7月15日開業",
+        "url": "https://www.traicy.com/posts/20270102386098/",
+        "date": "Sat, 02 Jan 2027 00:15:53 +0000"
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "신상 호텔 오픈! 도쿄 신주쿠 여행 시 눈여겨볼 만한 곳!"
+      },
+      "content": {
+        "thumbnail_title": "✨도쿄 신상 호텔 오픈!✨",
+        "cards": [
+          {
+            "title": "신상 호텔 오픈",
+            "content": "도쿄 신주쿠에 '노가 신주쿠 교엔'이 7월 15일 오픈합니다. 14층 규모의 호텔로 총 72개의 객실을 보유하고 있습니다.",
+            "alt_text": "신주쿠 신상 호텔 '노가 신주쿠 교엔' 외관 이미지"
+          },
+          {
+            "title": "객실 타입",
+            "content": "가든 사이드, 파노라마, 교엔 스위트 등 9가지 타입의 객실이 마련되어 있으며, 모든 객실은 30제곱미터 이상으로 넓은 공간을 자랑합니다.",
+            "alt_text": "호텔 객실 내부 이미지 (넓은 공간과 발코니)"
+          },
+          {
+            "title": "신주쿠 교엔 뷰",
+            "content": "모든 객실에 발코니가 설치되어 있어 아름다운 신주쿠 교엔의 풍경을 감상하며 휴식을 취할 수 있습니다.",
+            "alt_text": "발코니에서 보이는 신주쿠 교엔 풍경 이미지"
+          },
+          {
+            "title": "위치",
+            "content": "신주쿠 교엔 인근에 위치하여 도쿄의 주요 관광지로의 접근성이 뛰어납니다. 쇼핑과 관광을 즐기기에 최적의 장소입니다.",
+            "alt_text": "신주쿠 교엔 지도 이미지와 호텔 위치 표시"
+          },
+          {
+            "title": "여행 팁",
+            "content": "새롭게 오픈하는 호텔인 만큼, 얼리버드 프로모션이나 오픈 기념 특별 요금 확인은 필수! 예약 시 객실 타입과 전망을 꼼꼼히 비교해보세요.",
+            "alt_text": "여행 팁 아이콘과 함께 예약 팁 안내"
+          }
+        ],
+        "caption": "🇯🇵 도쿄 신주쿠에 새로운 랜드마크 등장! 7월 15일, '노가 신주쿠 교엔' 호텔이 드디어 문을 엽니다. 🌸 신주쿠 교엔을 바라보며 여유로운 시간을 보낼 수 있는 넓은 객실과 편리한 위치까지! 도쿄 여행 계획 중이라면 주목해보세요! ✨\n\n#일본여행 #플라잉재팬 #도쿄여행 #신주쿠 #신상호텔 #노가신주쿠교엔 #도쿄숙소 #여행정보 #일본숙소 #호텔추천 #도쿄신주쿠 #여행스타그램 #일본어디까지가봤니 #도쿄신상 #7월여행",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#도쿄여행",
+          "#신주쿠",
+          "#신상호텔",
+          "#노가신주쿠교엔",
+          "#도쿄숙소",
+          "#일본숙소",
+          "#호텔추천",
+          "#도쿄신주쿠",
+          "#여행정보",
+          "#여행스타그램",
+          "#일본어디까지가봤니",
+          "#도쿄신상",
+          "#7월여행"
+        ],
+        "alt_texts": [
+          "신주쿠 신상 호텔 '노가 신주쿠 교엔' 외관 이미지",
+          "호텔 객실 내부 이미지 (넓은 공간과 발코니)",
+          "발코니에서 보이는 신주쿠 교엔 풍경 이미지",
+          "신주쿠 교엔 지도 이미지와 호텔 위치 표시",
+          "여행 팁 아이콘과 함께 예약 팁 안내"
+        ]
+      },
+      "marketer_analysis": "타겟: 도쿄 근교 또는 신주쿠 지역 숙박을 고려하는 한국인 여행자 / 최적 게시 시간: 오후 2시~4시 (점심 식사 후 휴식 시간) / 기대 반응: 호텔 정보에 대한 높은 관심과 예약 문의 / 이 콘텐츠의 강점: 신상 정보와 구체적인 객실 정보, 위치적 이점을 명확히 제시하여 여행 계획에 실질적인 도움 제공",
+      "image": {
+        "keyword": "Noga Shinjuku Garden hotel, Tokyo, Japan, new hotel opening, Shinjuku Gyoen view, hotel room with balcony, luxury hotel Tokyo",
+        "unsplash_url": "https://unsplash.com/s/photos/Noga-Shinjuku-Garden-hotel,-Tokyo,-Japan,-new-hotel-opening,-Shinjuku-Gyoen-view,-hotel-room-with-balcony,-luxury-hotel-Tokyo",
+        "pexels_url": "https://www.pexels.com/search/Noga%20Shinjuku%20Garden%20hotel,%20Tokyo,%20Japan,%20new%20hotel%20opening,%20Shinjuku%20Gyoen%20view,%20hotel%20room%20with%20balcony,%20luxury%20hotel%20Tokyo/"
+      }
+    },
+    {
+      "id": "plan_3ccfffd2",
+      "created_at": "2027-01-02T05:52:25.740829",
+      "category": "event",
+      "priority": "high",
+      "status": "new",
+      "source": {
+        "title": "一休、「スイート＆クラブ」を開催中　1月9日正午まで",
+        "url": "https://www.traicy.com/posts/20270102402828/",
+        "date": "Sat, 02 Jan 2027 03:35:12 +0000"
+      },
+      "relevance": {
+        "interest": "상",
+        "appeal": "연말연초, 스위트룸/클럽룸 특가 찬스!"
+      },
+      "content": {
+        "thumbnail_title": "✨연말 스위트룸 특가✨",
+        "cards": [
+          {
+            "title": "특별한 숙박",
+            "content": "일본 호텔/숙소 예약 사이트 '일큐닷컴'에서 특별한 '스위트&클럽' 프로모션을 진행 중이에요. 스위트룸이나 클럽 라운지 이용 가능한 객실을 합리적인 가격으로 만날 수 있습니다.",
+            "alt_text": "고급스러운 호텔 스위트룸 침실"
+          },
+          {
+            "title": "프로모션 기간",
+            "content": "이 특별한 혜택은 1월 1일 정오부터 1월 9일 정오까지 진행됩니다. 놓치지 마세요!",
+            "alt_text": "달력에 표시된 1월 1일부터 1월 9일까지"
+          },
+          {
+            "title": "가격 예시",
+            "content": "예를 들어, '더 게이트 호텔 후쿠오카 by ...'의 경우 2인 1실 요금이 특별 할인가로 제공됩니다. (정확한 금액은 사이트 확인 필수)",
+            "alt_text": "호텔 예약 페이지의 가격 정보"
+          },
+          {
+            "title": "어떤 혜택?",
+            "content": "스위트룸 또는 클럽 라운지 이용이 가능한 객실을 예약할 수 있어 더욱 편안하고 특별한 일본 여행을 즐길 수 있습니다.",
+            "alt_text": "클럽 라운지에서 제공되는 음료와 다과"
+          },
+          {
+            "title": "예약 팁",
+            "content": "원하는 날짜와 지역의 객실은 빠르게 마감될 수 있으니, 여행 계획이 있다면 지금 바로 '일큐닷컴'에서 확인하고 예약하는 것을 추천합니다!",
+            "alt_text": "스마트폰으로 호텔 예약하는 모습"
+          }
+        ],
+        "caption": "일본 여행, 특별한 숙소에서 더욱 완벽하게! 💖\n1월 9일 정오까지 '일큐닷컴'에서 진행되는 '스위트&클럽' 프로모션으로 고급 스위트룸이나 클럽 라운지 이용 가능한 객실을 특별한 가격에 예약하세요!\n연말연초, 잊지 못할 추억을 만들어보세요! ✨\n#일본숙소 #일큐닷컴 #스위트룸 #클럽라운지 #여행특가",
+        "hashtags": [
+          "#일본여행",
+          "#플라잉재팬",
+          "#일본숙소",
+          "#일큐닷컴",
+          "#일본호텔",
+          "#스위트룸",
+          "#클럽라운지",
+          "#일본여행준비",
+          "#연말여행",
+          "#새해여행",
+          "#가성비숙소",
+          "#프로모션",
+          "#일본여행정보",
+          "#여행꿀팁",
+          "#일본자유여행"
+        ],
+        "alt_texts": [
+          "고급스러운 호텔 스위트룸 침실",
+          "달력에 표시된 1월 1일부터 1월 9일까지",
+          "호텔 예약 페이지의 가격 정보",
+          "클럽 라운지에서 제공되는 음료와 다과",
+          "스마트폰으로 호텔 예약하는 모습"
+        ]
+      },
+      "marketer_analysis": "타겟: 연말연초 일본 여행을 계획 중인 203040 한국인 여행객 / 최적 게시 시간: 평일 저녁 7~9시, 주말 오후 2~5시 / 기대 반응: 프로모션 정보에 대한 높은 관심, 예약 문의 증가 / 이 콘텐츠의 강점: 시기적절한 프로모션 정보 제공, 구체적인 기간 명시로 긴급성 부여",
+      "image": {
+        "keyword": "Japan hotel suite, luxury hotel lounge, travel promotion, booking website, holiday travel deal",
+        "unsplash_url": "https://unsplash.com/s/photos/Japan-hotel-suite,-luxury-hotel-lounge,-travel-promotion,-booking-website,-holiday-travel-deal",
+        "pexels_url": "https://www.pexels.com/search/Japan%20hotel%20suite,%20luxury%20hotel%20lounge,%20travel%20promotion,%20booking%20website,%20holiday%20travel%20deal/"
+      }
+    },
     {
       "id": "plan_30592325",
       "created_at": "2027-01-02T03:29:33.668997",
@@ -923,160 +1077,6 @@
         "keyword": "japanese train luggage rules, new year travel japan, shinkansen baggage, pet on train japan",
         "unsplash_url": "https://unsplash.com/s/photos/japanese-train-luggage-rules,-new-year-travel-japan,-shinkansen-baggage,-pet-on-train-japan",
         "pexels_url": "https://www.pexels.com/search/japanese%20train%20luggage%20rules,%20new%20year%20travel%20japan,%20shinkansen%20baggage,%20pet%20on%20train%20japan/"
-      }
-    },
-    {
-      "id": "plan_24a937c3",
-      "created_at": "2026-12-30T03:31:09.751741",
-      "category": "event",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "プレミアム・アウトレット、2027年初売り「NEW YEAR SALE」＆福袋販売。御殿場で10万円分買い物券の抽選会も",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2167371.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "2027년 새해, 일본 아울렛에서 놓치면 후회할 역대급 세일 찬스!"
-      },
-      "content": {
-        "thumbnail_title": "🎌 2027년 일본 아울렛 득템 찬스!",
-        "cards": [
-          {
-            "title": "새해 첫 세일",
-            "content": "2027년 1월 1일부터 3일까지, 일본 전국 10곳의 프리미엄 아울렛에서 'NEW YEAR SALE'이 열립니다. 득템 기회를 놓치지 마세요!",
-            "alt_text": "새해 첫날 아울렛에서 쇼핑하는 사람들"
-          },
-          {
-            "title": "福袋 (복주머니)",
-            "content": "각 아울렛에서는 새해를 맞아 특별한 복주머니(福袋)를 판매합니다. 어떤 상품이 들어있을지는 열어보기 전까지 몰라요!",
-            "alt_text": "다양한 종류의 복주머니 이미지"
-          },
-          {
-            "title": "御殿場 특별 이벤트",
-            "content": "특히御殿場(고텐바) 프리미엄 아웃렛에서는 10만엔 상당의 쇼핑 상품권을 받을 수 있는 추첨 행사도 진행됩니다. 행운의 주인공이 되어보세요!",
-            "alt_text": "고텐바 아울렛 전경"
-          },
-          {
-            "title": "참여 아울렛",
-            "content": "참여 아울렛은 御殿場, 佐野, あみ, 酒々井, ふかや花園, 仙台泉, りんくう, 神戸三田, 土岐, 鳥栖입니다. (仙台泉은 1월 2일~3일 진행)",
-            "alt_text": "일본 지도에 표시된 아울렛 위치"
-          },
-          {
-            "title": "쇼핑 팁",
-            "content": "인기 상품은 조기 품절될 수 있으니, 오픈 시간에 맞춰 방문하는 것을 추천합니다. 복주머니는 인기 브랜드 위주로 빠르게 소진될 수 있습니다.",
-            "alt_text": "아울렛 쇼핑백을 들고 즐거워하는 쇼핑객"
-          }
-        ],
-        "caption": "✨2027년 일본 여행 계획 중이라면 주목!✨\n새해 첫날, 일본 전국의 프리미엄 아울렛에서 역대급 신년 세일이 시작됩니다! 10만엔 쇼핑 상품권 추첨 기회까지! 득템 찬스를 놓치지 마세요! 🛍️\n\n#일본여행 #플라잉재팬 #일본쇼핑 #아울렛세일 #새해맞이 #쇼핑찬스 #일본직구 #해외여행 #2027년 #복주머니 #득템 #일본여행정보 #여행스타그램 #쇼핑스타그램 #일본아울렛",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#일본쇼핑",
-          "#아울렛세일",
-          "#새해맞이",
-          "#쇼핑찬스",
-          "#일본직구",
-          "#해외여행",
-          "#2027년",
-          "#복주머니",
-          "#득템",
-          "#일본여행정보",
-          "#여행스타그램",
-          "#쇼핑스타그램",
-          "#일본아울렛"
-        ],
-        "alt_texts": [
-          "새해 첫날 아울렛에서 쇼핑하는 사람들",
-          "다양한 종류의 복주머니 이미지",
-          "고텐바 아울렛 전경",
-          "일본 지도에 표시된 아울렛 위치",
-          "아울렛 쇼핑백을 들고 즐거워하는 쇼핑객"
-        ]
-      },
-      "marketer_analysis": "타겟: 2027년 초 일본 여행 예정인 2030 한국인 / 최적 게시 시간: 평일 오후 6시~8시 / 기대 반응: 정보 공유 및 여행 계획 문의 증가 / 이 콘텐츠의 강점: 구체적인 날짜, 장소, 이벤트 정보 포함으로 실질적인 여행 계획에 도움",
-      "image": {
-        "keyword": "Japan outlet new year sale 2027",
-        "unsplash_url": "https://unsplash.com/s/photos/Japan-outlet-new-year-sale-2027",
-        "pexels_url": "https://www.pexels.com/search/Japan%20outlet%20new%20year%20sale%202027/"
-      }
-    },
-    {
-      "id": "plan_9099d61d",
-      "created_at": "2026-12-29T06:55:49.086189",
-      "category": "event",
-      "priority": "high",
-      "status": "new",
-      "source": {
-        "title": "コスパ最強の肉弁当・海鮮丼まで、グランスタ東京の人気No.1駅弁が集結「TOKYO BENTO EXPO（駅すぽ）」開催中",
-        "url": "https://travel.watch.impress.co.jp/docs/news/2167089.html",
-        "date": ""
-      },
-      "relevance": {
-        "interest": "상",
-        "appeal": "도쿄역에서 즐기는 역대급 도시락 팝업!"
-      },
-      "content": {
-        "thumbnail_title": "도쿄역 🍱 역대급 도시락 팝업!",
-        "cards": [
-          {
-            "title": "역대급 도시락 팝업",
-            "content": "JR 도쿄역 에키나카 '그란스타 도쿄'에서 'TOKYO BENTO EXPO'가 2027년 1월 31일까지 열립니다. 37개 매장의 인기 도시락이 한자리에 모였어요.",
-            "alt_text": "도쿄역 그란스타 내부의 도시락 팝업 행사 조감도"
-          },
-          {
-            "title": "인기 메뉴 집합",
-            "content": "2024년 2월 1일부터 9월 30일까지 실제 판매 데이터를 바탕으로 선정된 최고의 도시락들을 만나볼 수 있습니다. 코스파(가성비) 최강 도시락부터 해산물 덮밥까지 다양해요.",
-            "alt_text": "다양한 종류의 먹음직스러운 일본 도시락들이 진열된 모습"
-          },
-          {
-            "title": "놓치면 후회!",
-            "content": "평소 가고 싶었던 역이나 맛집의 도시락을 한곳에서 맛볼 수 있는 절호의 기회입니다. 여행 중 식사 고민을 한 번에 해결하세요!",
-            "alt_text": "사람들이 도시락 팝업 행사장에서 도시락을 고르고 있는 모습"
-          },
-          {
-            "title": "현지인 추천템",
-            "content": "인기 No.1 역대급 도시락들이 총출동하니, 현지인들이 사랑하는 맛을 그대로 경험할 수 있습니다. 여행의 즐거움을 더해줄 특별한 미식 경험을 선사할 거예요.",
-            "alt_text": "도시락을 들고 만족스러운 표정을 짓고 있는 젊은 여행객"
-          },
-          {
-            "title": "꿀팁",
-            "content": "인기 도시락은 조기 품절될 수 있으니, 방문 시간을 미리 계획하는 것이 좋습니다. 도쿄역 이용 시 꼭 들러보세요!",
-            "alt_text": "도쿄역 내부 안내 표지판과 도시락 팝업 행사 안내 현수막"
-          }
-        ],
-        "caption": "🇯🇵 도쿄역에서 역대급 도시락 축제 열린대요! 🍱\n\n2027년 1월 31일까지 JR 도쿄역 '그란스타 도쿄'에서 'TOKYO BENTO EXPO'가 개최됩니다.\n\n올 상반기 인기 도시락 37종이 한자리에 모여 가성비 최고 도시락부터 신선한 해산물 덮밥까지 모두 맛볼 수 있어요.\n\n도쿄 여행 중 맛집 고민 끝! 현지인 추천 도시락 맛집 탐방 놓치지 마세요!\n\n📍지금 바로 도쿄역으로 GOGO!",
-        "hashtags": [
-          "#일본여행",
-          "#플라잉재팬",
-          "#도쿄여행",
-          "#도쿄역",
-          "#도쿄맛집",
-          "#일본도시락",
-          "#에키벤",
-          "#도쿄가볼만한곳",
-          "#일본현지",
-          "#그란스타도쿄",
-          "#TOKYOBENTOEXPO",
-          "#일본음식",
-          "#여행스타그램",
-          "#일본정보",
-          "#도쿄"
-        ],
-        "alt_texts": [
-          "도쿄역 그란스타 내부의 도시락 팝업 행사 조감도",
-          "다양한 종류의 먹음직스러운 일본 도시락들이 진열된 모습",
-          "사람들이 도시락 팝업 행사장에서 도시락을 고르고 있는 모습",
-          "도시락을 들고 만족스러운 표정을 짓고 있는 젊은 여행객",
-          "도쿄역 내부 안내 표지판과 도시락 팝업 행사 안내 현수막"
-        ]
-      },
-      "marketer_analysis": "타겟: 도쿄 여행을 계획 중인 20-40대 한국인 여행객 / 최적 게시 시간: 평일 오후 5-7시 / 기대 반응: 높은 관심과 공유, 도쿄 여행 계획에 직접적인 영향 / 이 콘텐츠의 강점: 구체적인 기간, 장소, 메뉴 정보를 담아 실질적인 여행 계획 수립에 도움을 줌",
-      "image": {
-        "keyword": "Tokyo Station, bento expo, Japanese bento, food court, travel, delicious, limited time offer",
-        "unsplash_url": "https://unsplash.com/s/photos/Tokyo-Station,-bento-expo,-Japanese-bento,-food-court,-travel,-delicious,-limited-time-offer",
-        "pexels_url": "https://www.pexels.com/search/Tokyo%20Station,%20bento%20expo,%20Japanese%20bento,%20food%20court,%20travel,%20delicious,%20limited%20time%20offer/"
       }
     }
   ]
